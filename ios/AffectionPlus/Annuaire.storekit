@@ -11,7 +11,23 @@
   },
   "identifier": "A1F00001",
   "nonRenewingSubscriptions": [],
-  "products": [],
+  "products": [
+    {
+      "displayPrice": "1.00",
+      "familyShareable": false,
+      "internalID": "6831067711",
+      "localizations": [
+        {
+          "description": "Un dossier documentaire à télécharger",
+          "displayName": "Dossier documentaire",
+          "locale": "fr_FR"
+        }
+      ],
+      "productID": "com.affectionplus.app.dossier.unite",
+      "referenceName": "Dossier documentaire",
+      "type": "Consumable"
+    }
+  ],
   "settings": {
     "_applicationInternalID": "6822588681",
     "_developerTeamID": "",
