@@ -8,7 +8,7 @@
 // (com.affectionplus.app), qu'une autre appli peut déclarer ; avec un client public, elle obtiendrait sinon un code et un jeton sans que
 // la personne voie rien. Le serveur refuse donc à ce client un jeton dont l'authentification a plus de 5 minutes (compte_api.js routeOidc),
 // et l'appli n'en demande jamais d'autre. Plus de drapeau « reconnexion » après une déconnexion : c'est toujours le cas.
-// Les réseaux sociaux passent par les fournisseurs d'identité du realm (kc_idp_hint) : facebook, linkedin-openid-connect, google, snapchat
+// Les réseaux sociaux passent par les fournisseurs d'identité du realm (kc_idp_hint) : facebook, linkedin-openid-connect, google, snapchat, microsoft
 // (pont OIDC approuvé par Snap le 28/11/2026).
 //
 // Se connecter avec Apple (12/10/2026, règle App Store 4.8 : une appli qui propose Google doit proposer Apple) : Apple et Google sont
@@ -140,7 +140,8 @@ export function dejaPropose(): boolean { return propose; }
 export function marquerInvite(): void { invite = true; }
 
 /** Fournisseurs d'identité du realm capit (kc_idp_hint) pour un lancement direct depuis l'appli. */
-const IDP: Record<string, string> = { facebook: 'facebook', linkedin: 'linkedin-openid-connect', google: 'google', snapchat: 'snapchat' };
+// microsoft : ajouté le 30/11/2026 (fournisseur « microsoft » de la boîte de connexion, à côté de Google, Apple, Facebook, LinkedIn, Snapchat)
+const IDP: Record<string, string> = { facebook: 'facebook', linkedin: 'linkedin-openid-connect', google: 'google', snapchat: 'snapchat', microsoft: 'microsoft' };
 
 /** Paramètres Keycloak d'un écran demandé (remplacent l'ancien ecran=… de connect.capit.net), authentification toujours fraîche :
  *  'inscription' → prompt=create + max_age=0 ; réseau connu → kc_idp_hint + prompt=login ; sinon (connexion simple, écran inconnu) →

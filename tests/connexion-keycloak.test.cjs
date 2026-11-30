@@ -62,7 +62,7 @@ test('connexion simple : authentification toujours fraîche (prompt=login), PKCE
 });
 
 test('aucun chemin ne demande une connexion sans authentification fraîche (premier lancement, après un refus, une suppression, un 401)', async () => {
-  for (const ecran of [undefined, 'inscription', 'facebook', 'linkedin', 'google', 'snapchat', 'nimporte']) {
+  for (const ecran of [undefined, 'inscription', 'facebook', 'linkedin', 'google', 'snapchat', 'microsoft', 'nimporte']) {
     const { exp, appels } = charger();
     await exp.connexionOidc('fr', ecran);
     const { prompt, extraParams } = appels[0].cfg;
@@ -81,7 +81,7 @@ test('« Créer un compte » : prompt=create et max_age=0 (retour vers la connex
 });
 
 test('réseau social : kc_idp_hint du realm et prompt=login', async () => {
-  const attendu = { facebook: 'facebook', linkedin: 'linkedin-openid-connect', google: 'google', snapchat: 'snapchat' };
+  const attendu = { facebook: 'facebook', linkedin: 'linkedin-openid-connect', google: 'google', snapchat: 'snapchat', microsoft: 'microsoft' };
   for (const [ecran, idp] of Object.entries(attendu)) {
     const { exp, appels } = charger();
     await exp.connexionOidc('fr', ecran);
