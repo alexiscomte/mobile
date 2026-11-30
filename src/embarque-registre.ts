@@ -1522,6 +1522,11 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/conseils-animal-de-compagnie-2-800.webp": require("../assets/embarque/i/photos/conseils-animal-de-compagnie-2-800.webp"),
   "i/photos/conseils-animal-de-compagnie-3-800.webp": require("../assets/embarque/i/photos/conseils-animal-de-compagnie-3-800.webp"),
   "i/photos/conseils-animal-de-compagnie-4-800.webp": require("../assets/embarque/i/photos/conseils-animal-de-compagnie-4-800.webp"),
+  "i/photos/conseils-animal-de-compagnie-5-800.webp": require("../assets/embarque/i/photos/conseils-animal-de-compagnie-5-800.webp"),
+  "i/photos/conseils-animal-de-compagnie-6-800.webp": require("../assets/embarque/i/photos/conseils-animal-de-compagnie-6-800.webp"),
+  "i/photos/conseils-animal-de-compagnie-7-800.webp": require("../assets/embarque/i/photos/conseils-animal-de-compagnie-7-800.webp"),
+  "i/photos/conseils-animal-de-compagnie-8-800.webp": require("../assets/embarque/i/photos/conseils-animal-de-compagnie-8-800.webp"),
+  "i/photos/conseils-animal-de-compagnie-9-800.webp": require("../assets/embarque/i/photos/conseils-animal-de-compagnie-9-800.webp"),
   "i/photos/conseils-argent-du-couple-1-800.webp": require("../assets/embarque/i/photos/conseils-argent-du-couple-1-800.webp"),
   "i/photos/conseils-argent-du-couple-2-800.webp": require("../assets/embarque/i/photos/conseils-argent-du-couple-2-800.webp"),
   "i/photos/conseils-argent-du-couple-3-800.webp": require("../assets/embarque/i/photos/conseils-argent-du-couple-3-800.webp"),
@@ -3070,4 +3075,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-11-29T22:28:13Z";
+export const VERSION_EMBARQUEE = "2026-11-30T06:17:26Z";
