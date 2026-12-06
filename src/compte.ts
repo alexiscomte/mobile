@@ -52,9 +52,24 @@ export type Compte = { id?: number | string;   // numéro du compte (lot 7) : le
 export type Reponse = { ok?: boolean; erreur?: string; statut: number; [k: string]: unknown };
 type Score = { s?: number; n?: number; d?: string; t?: string; u?: string };
 type FavoriBrut = { url?: unknown; date?: unknown; [k: string]: unknown };
-type Donnees = { profil?: Record<string, unknown>; favoris?: FavoriBrut[]; scores?: Record<string, Score>; qdj?: unknown; jeu2?: unknown; compat?: unknown[] };
+export type ConsentementPerso = { date: string; version: 1 };
+export type DuoPersoLocal = { code: string; j?: string; role?: number; autrePrenom?: string; m: string; x?: number };
+export type HistoriquePerso = { d: string; mode: '34' | '124'; domaines: Record<string, number>; H: number | null };
+export type PersoSync = {
+  v: 1;
+  m: string;
+  mode: 'en_cours' | '34' | '124';
+  scores: Record<string, unknown> | null;
+  reponses: Record<string, number>;
+  qattach?: { style: string; rang?: number; d?: string };
+  historique: HistoriquePerso[];
+  duos: DuoPersoLocal[];
+  consentement: ConsentementPerso;
+};
+type Donnees = { profil?: Record<string, unknown>; favoris?: FavoriBrut[]; scores?: Record<string, Score>; qdj?: unknown; jeu2?: unknown; compat?: unknown[]; perso?: PersoSync | null };
 
 const K_COMPTE = 'ap.compte', K_PROFIL = 'ap.profil', K_FAVS = 'ap.favoris', K_SJ = 'ap.sondage.jeton', K_QDJ = 'ap.qdj', K_JEU2 = 'ap.jeu2';
+export const K_PERSO_PROFIL = 'ap.perso:profil', K_PERSO_QATTACH = 'ap.perso:qattach', K_PERSO_DUOS = 'ap.perso:duos';
 const DELAI = 15000;           // délai d'un appel à l'API
 const ATTENTE_POUSSER = 1500;  // regroupement des envois (comme le site)
 const ESSAIS = 6;              // nouveaux essais d'un envoi en échec : 30 s, 1, 2, 4, 8, 10 min, puis au prochain changement
@@ -213,10 +228,82 @@ export async function appelApi(chemin: string, corps?: unknown, methode?: string
   }
 }
 
-/* ---- état local envoyé au compte : { profil, favoris, scores (apq:*), qdj?, jeu2?, compat? } ---- */
+/* ---- module Personnalité (ap.perso:*, jamais apq: ; synchro uniquement après consentement explicite version 1) ---- */
+export function consentementPersoValide(c: unknown): c is ConsentementPerso {
+  if (!c || typeof c !== 'object' || Array.isArray(c)) return false;
+  const o = c as Record<string, unknown>;
+  return typeof o.date === 'string' && /^\d{4}-\d{2}-\d{2}T/.test(o.date) && !isNaN(Date.parse(o.date)) && o.version === 1;
+}
+
+export function fusionnerDuosPerso(a: unknown, b: unknown): DuoPersoLocal[] {
+  const par = new Map<string, DuoPersoLocal>();
+  for (const t of [...(Array.isArray(a) ? a : []), ...(Array.isArray(b) ? b : [])]) {
+    if (!t || typeof t !== 'object' || Array.isArray(t)) continue;
+    const o = t as Record<string, unknown>;
+    if (typeof o.code !== 'string' || !o.code) continue;
+    const c = o.code.toUpperCase();
+    const m = typeof o.m === 'string' ? o.m : '';
+    const exist = par.get(c);
+    if (!exist || m > String(exist.m || '')) {
+      par.set(c, { ...(o as DuoPersoLocal), code: c, m });
+    }
+  }
+  const limite = new Date(Date.now() - 180 * 86400000).toISOString();
+  return [...par.values()]
+    .filter((t) => !t.x || String(t.m || '') > limite)
+    .sort((p, q) => String(q.m || '').localeCompare(String(p.m || '')))
+    .slice(0, 50);
+}
+
+export function fusionnerHistoriquePerso(a: unknown, b: unknown): HistoriquePerso[] {
+  const par = new Map<string, HistoriquePerso>();
+  for (const h of [...(Array.isArray(a) ? a : []), ...(Array.isArray(b) ? b : [])]) {
+    if (!h || typeof h !== 'object' || Array.isArray(h)) continue;
+    const o = h as Record<string, unknown>;
+    if (typeof o.d !== 'string' || !o.d) continue;
+    const exist = par.get(o.d);
+    if (!exist || (o.mode === '124' && exist.mode !== '124')) {
+      par.set(o.d, o as HistoriquePerso);
+    }
+  }
+  return [...par.values()]
+    .sort((p, q) => String(q.d || '').localeCompare(String(p.d || '')))
+    .slice(0, 20);
+}
+
+function persoLocal(v: Map<string, string | null>): PersoSync | null {
+  const p = lireJson(v.get(K_PERSO_PROFIL));
+  if (!p || typeof p !== 'object' || Array.isArray(p)) return null;
+  const o = p as Record<string, unknown>;
+  if (!consentementPersoValide(o.consentement)) return null;
+  const out: PersoSync = {
+    v: 1,
+    m: typeof o.m === 'string' && o.m ? o.m : new Date().toISOString(),
+    mode: o.mode === '124' || o.mode === '34' || o.mode === 'en_cours' ? o.mode : 'en_cours',
+    scores: o.scores && typeof o.scores === 'object' && !Array.isArray(o.scores) ? (o.scores as Record<string, unknown>) : null,
+    reponses: o.reponses && typeof o.reponses === 'object' && !Array.isArray(o.reponses) ? (o.reponses as Record<string, number>) : {},
+    historique: Array.isArray(o.historique) ? (o.historique as HistoriquePerso[]).slice(0, 20) : [],
+    duos: fusionnerDuosPerso([], lireJson(v.get(K_PERSO_DUOS))),
+    consentement: { date: o.consentement.date, version: 1 },
+  };
+  const q = lireJson(v.get(K_PERSO_QATTACH));
+  if (q && typeof q === 'object' && !Array.isArray(q)) {
+    const qo = q as Record<string, unknown>;
+    if (typeof qo.style === 'string' && qo.style) {
+      out.qattach = {
+        style: qo.style,
+        ...(typeof qo.rang === 'number' ? { rang: qo.rang } : {}),
+        ...(typeof qo.d === 'string' ? { d: qo.d } : {}),
+      };
+    }
+  }
+  return out;
+}
+
+/* ---- état local envoyé au compte : { profil, favoris, scores (apq:*), qdj?, jeu2?, compat?, perso? } ---- */
 async function etatLocal(): Promise<Donnees> {
   const cles = (await AsyncStorage.getAllKeys()).filter((k) => k.startsWith('apq:'));
-  const paires = await AsyncStorage.multiGet([K_PROFIL, K_FAVS, K_QDJ, K_JEU2, K_CT, ...cles]);
+  const paires = await AsyncStorage.multiGet([K_PROFIL, K_FAVS, K_QDJ, K_JEU2, K_CT, K_PERSO_PROFIL, K_PERSO_QATTACH, K_PERSO_DUOS, ...cles]);
   const v = new Map(paires);
   const profil = lireJson(v.get(K_PROFIL));
   const favoris = lireJson(v.get(K_FAVS));
@@ -230,6 +317,7 @@ async function etatLocal(): Promise<Donnees> {
   const q = lireJson(v.get(K_QDJ)); if (q) o.qdj = q;
   const j = lireJson(v.get(K_JEU2)); if (j) o.jeu2 = j;
   const ct = lireJson(v.get(K_CT)); if (Array.isArray(ct) && ct.length) o.compat = ct;   // tests de compatibilité enregistrés (06/10/2026)
+  const ps = persoLocal(v); if (ps) o.perso = ps;                                       // profil Personnalité (uniquement après consentement explicite)
   return o;
 }
 
@@ -252,14 +340,14 @@ async function etatLocal(): Promise<Donnees> {
    appareil arrive à la connexion suivante. À la connexion, ce qui est « sale » garde la valeur locale (même vidée, même un favori retiré) ;
    le reste est rempli par le compte comme avant. */
 const K_SALE = 'ap.compte.sale', K_BASE = 'ap.compte.base', K_EMPREINTE = 'ap.compte.empreinte', K_ESSAI = 'ap.compte.essai';
-const ENTIERES = ['favoris', 'compat', 'qdj', 'jeu2'] as const;     // comparées et envoyées en entier (profil, scores : champ par champ)
-type Forme = { profil: Record<string, unknown>; scores: Record<string, unknown>; favoris?: unknown; compat?: unknown; qdj?: unknown; jeu2?: unknown };
-type Marqueur = { profil?: Record<string, number>; scores?: Record<string, number>; favoris?: number; compat?: number; qdj?: number; jeu2?: number };
-type Envoi = { profil?: Record<string, unknown>; scores?: Record<string, unknown>; favoris?: unknown; compat?: unknown; qdj?: unknown; jeu2?: unknown };
+const ENTIERES = ['favoris', 'compat', 'qdj', 'jeu2', 'perso'] as const;     // comparées et envoyées en entier (profil, scores : champ par champ)
+type Forme = { profil: Record<string, unknown>; scores: Record<string, unknown>; favoris?: unknown; compat?: unknown; qdj?: unknown; jeu2?: unknown; perso?: unknown };
+type Marqueur = { profil?: Record<string, number>; scores?: Record<string, number>; favoris?: number; compat?: number; qdj?: number; jeu2?: number; perso?: number };
+type Envoi = { profil?: Record<string, unknown>; scores?: Record<string, unknown>; favoris?: unknown; compat?: unknown; qdj?: unknown; jeu2?: unknown; perso?: unknown };
 
 let minuteriePousser: ReturnType<typeof setTimeout> | null = null;
 let minuterieReessai: ReturnType<typeof setTimeout> | null = null;
-let enCours = false, echecs = 0;
+let enCours = false, echecs = 0, effacePersoEnAttente = false;
 
 function objet(v: unknown): Record<string, unknown> { return v && typeof v === 'object' && !Array.isArray(v) ? (v as Record<string, unknown>) : {}; }
 function propre(o: object, k: string): boolean { return Object.prototype.hasOwnProperty.call(o, k); }
@@ -281,7 +369,14 @@ function forme(o: unknown): Forme {
     const a = objet(e[p]);
     for (const k of Object.keys(a)) if (k !== '__proto__' && !nul(a[k])) r[p][k] = a[k];
   }
-  for (const p of ENTIERES) if (!nul(e[p])) r[p] = e[p];
+  for (const p of ENTIERES) {
+    if (p === 'perso') {
+      const ps = e.perso;
+      if (ps && typeof ps === 'object' && !Array.isArray(ps) && consentementPersoValide((ps as Record<string, unknown>).consentement)) r.perso = ps;
+      continue;
+    }
+    if (!nul(e[p])) r[p] = e[p];
+  }
   return r;
 }
 /** Empreinte (hachage de 64 bits, cyrb53 à deux moitiés) du JSON canonique : la même que compte.js. */
@@ -329,9 +424,9 @@ const K_PROPRIO = 'ap.compte.proprio';
 type Instantane = { p?: Record<string, string>; s?: Record<string, string>; f?: string[]; c?: string[] };
 type Proprio = { id: string; a?: string; d?: Instantane };
 type Saisies = { profil: Record<string, unknown>; scores: Record<string, unknown>; favoris: unknown[]; compat: unknown[] };
-/** Données de l'appareil liées à une personne (synchronisées ou non), effacées quand elles appartiennent à un autre compte (plus apq:*
- *  et ap.sondage:*). */
-const DONNEES_PERSO = [K_PROFIL, K_FAVS, K_QDJ, K_JEU2, K_CT, K_SJ, K_SALE, K_ESSAI, K_BASE, K_EMPREINTE, 'ap.lettre', 'ap.messages'];
+/** Données de l'appareil liées à une personne (synchronisées ou non), effacées quand elles appartiennent à un autre compte (plus apq:*,
+ *  ap.sondage:* et ap.perso:*). */
+const DONNEES_PERSO = [K_PROFIL, K_FAVS, K_QDJ, K_JEU2, K_CT, K_PERSO_PROFIL, K_PERSO_QATTACH, K_PERSO_DUOS, K_SJ, K_SALE, K_ESSAI, K_BASE, K_EMPREINTE, 'ap.lettre', 'ap.messages'];
 let proprioMem = '', proprioAdr = '';
 /** Empreinte de l'adresse d'un compte (jamais l'adresse en clair) ; '' sans adresse. Même calcul que compte.js idDe. */
 export function idDe(courriel: unknown): string { const s = String(courriel || '').trim().toLowerCase(); return s ? empreinte('ap:' + s) : ''; }
@@ -414,7 +509,7 @@ function saisiesHorsCompte(f: Forme, d: unknown): Saisies {
 }
 async function viderDonnees() {
   try {
-    const cles = (await AsyncStorage.getAllKeys()).filter((k) => k.startsWith('apq:') || k.startsWith('ap.sondage:'));
+    const cles = (await AsyncStorage.getAllKeys()).filter((k) => k.startsWith('apq:') || k.startsWith('ap.sondage:') || k.startsWith('ap.perso:'));
     await AsyncStorage.multiRemove([...DONNEES_PERSO, ...cles]);
   } catch { /* stockage indisponible */ }
 }
@@ -463,8 +558,16 @@ function noter(): Promise<boolean> {
     }
     const f = forme(await etatLocal());
     const b = baseDe(lireJson(v.get(K_BASE)), c), s = marqueurDe(lireJson(v.get(K_SALE)));
-    if (!b) { await garderBase(c, f); return Object.keys(s).length > 0; }   // session ouverte avant cette version : l'état local devient la base
-    if (empreinte(f) === lireJson(v.get(K_EMPREINTE))) { if (Object.keys(s).length) await AsyncStorage.removeItem(K_SALE); return false; }
+    if (!b) {
+      await garderBase(c, f);
+      if (effacePersoEnAttente && !propre(f, 'perso')) {
+        s.perso = Number(s.perso) || Date.now();
+        await AsyncStorage.setItem(K_SALE, JSON.stringify(s));
+        return true;
+      }
+      return Object.keys(s).length > 0;
+    }   // session ouverte avant cette version : l'état local devient la base
+    if (!effacePersoEnAttente && empreinte(f) === lireJson(v.get(K_EMPREINTE))) { if (Object.keys(s).length) await AsyncStorage.removeItem(K_SALE); return false; }
     const n: Marqueur = {}, t = Date.now();
     for (const p of ['profil', 'scores'] as const) {
       const a = f[p], z = objet(b[p]), m0 = objet(s[p]), m: Record<string, number> = {};
@@ -474,6 +577,7 @@ function noter(): Promise<boolean> {
       if (Object.keys(m).length) n[p] = m;
     }
     for (const p of ENTIERES) if (canon(f[p]) !== canon(nul(b[p]) ? undefined : b[p])) n[p] = Number(s[p]) || t;
+    if (effacePersoEnAttente && !propre(f, 'perso')) n.perso = Number(s.perso) || t;
     const reste = Object.keys(n).length > 0;
     if (canon(n) !== canon(s)) { if (reste) await AsyncStorage.setItem(K_SALE, JSON.stringify(n)); else await AsyncStorage.removeItem(K_SALE); }
     return reste;
@@ -499,7 +603,12 @@ function baseApres(b: Forme, d: Envoi): Forme {
     const x = d[p];
     if (x) for (const k of Object.keys(x)) { if (x[k] === null) delete r[p][k]; else r[p][k] = x[k]; }
   }
-  for (const p of ENTIERES) { const v = propre(d, p) ? d[p] : b[p]; if (!nul(v)) r[p] = v; }
+  for (const p of ENTIERES) {
+    const v = propre(d, p) ? d[p] : b[p];
+    if (p === 'perso') {
+      if (v && typeof v === 'object' && !Array.isArray(v) && consentementPersoValide((v as Record<string, unknown>).consentement)) r.perso = v;
+    } else if (!nul(v)) r[p] = v;
+  }
   return r;
 }
 
@@ -512,6 +621,7 @@ async function finEssais() { noterEchecs(0); try { await AsyncStorage.removeItem
 function arreterEnvois() {
   if (minuteriePousser) { clearTimeout(minuteriePousser); minuteriePousser = null; }
   if (minuterieReessai) { clearTimeout(minuterieReessai); minuterieReessai = null; }
+  effacePersoEnAttente = false;
   noterEchecs(0);
 }
 /** Session refusée (401) ou déconnexion : le compte est oublié sur l'appareil, avec la base, l'empreinte et le calendrier des essais (la
@@ -530,6 +640,14 @@ async function oublierCompteLocal() {
  *  doivent pas effacer le compte à la prochaine connexion). */
 export async function oublierSynchro(): Promise<void> {
   try { await AsyncStorage.multiRemove([K_SALE, K_BASE, K_EMPREINTE, K_ESSAI]); } catch { /* stockage indisponible */ }
+}
+
+/** Effacement explicite du profil Personnalité côté compte (`perso: null`) après suppression locale en 1 clic. */
+export function effacerPersoCompte(): void {
+  if (!charge) { chargerCompte().then((c) => { if (c) effacerPersoCompte(); }).catch(() => undefined); return; }
+  if (!actuel) return;
+  effacePersoEnAttente = true;
+  pousser();
 }
 
 /** À appeler après chaque changement local : le marqueur est posé tout de suite (il survit à une fermeture immédiate), l'envoi part
@@ -591,6 +709,7 @@ async function pousserMaintenant(): Promise<void> {
       const b = baseDe(lireJson(await AsyncStorage.getItem(K_BASE)), moi) || forme(await etatLocal());
       await garderBase(nouvelId !== undefined ? { ...moi, id: nouvelId } : moi, baseApres(b, dn));
     });
+    if (propre(dn, 'perso') && dn.perso === null) effacePersoEnAttente = false;
     await finEssais();
     if (actuel && actuel.session === c.session) await garderCompte({ ...actuel, ...(nouvelId !== undefined && actuel.id === undefined ? { id: nouvelId } : {}), sync: new Date().toISOString() });
     // un changement arrivé PENDANT l'envoi est resté marqué : il repart (jamais deux fois le même envoi)
@@ -621,7 +740,7 @@ async function appliquer(j: Reponse) {
   const dn = (j.donnees && typeof j.donnees === 'object' ? j.donnees : {}) as Donnees;
   const sc = dn.scores && typeof dn.scores === 'object' && !Array.isArray(dn.scores) ? dn.scores : {};
   const clesScores = Object.keys(sc).map((id) => 'apq:' + id);
-  const v = new Map(await AsyncStorage.multiGet([K_PROFIL, K_FAVS, K_QDJ, K_JEU2, K_CT, K_SALE, ...clesScores]));
+  const v = new Map(await AsyncStorage.multiGet([K_PROFIL, K_FAVS, K_QDJ, K_JEU2, K_CT, K_PERSO_PROFIL, K_PERSO_QATTACH, K_PERSO_DUOS, K_SALE, ...clesScores]));
   const s = marqueurDe(lireJson(v.get(K_SALE))), sp = objet(s.profil), ss = objet(s.scores);
   const ecrire: [string, string][] = [];
   // profil : fusion, le compte gagne quand il sait… sauf pour ce qui a été modifié ici (même vidé)
@@ -650,6 +769,35 @@ async function appliquer(j: Reponse) {
   if (dn.jeu2 && !lireJson(v.get(K_JEU2)) && !s.jeu2) ecrire.push([K_JEU2, JSON.stringify(dn.jeu2)]);
   // tests de compatibilité : fusion par test, la version la plus récente gagne (comme le serveur et le site)
   if (Array.isArray(dn.compat)) ecrire.push([K_CT, JSON.stringify(fusionnerCompat(dn.compat, lireJson(v.get(K_CT))))]);
+  // profil Personnalité (ap.perso:*) : uniquement si le serveur porte un consentement valide et qu'un effacement local n'est pas en attente
+  if (dn.perso && typeof dn.perso === 'object' && !Array.isArray(dn.perso) && consentementPersoValide(dn.perso.consentement)) {
+    const locP = lireJson(v.get(K_PERSO_PROFIL)) as Record<string, unknown> | null;
+    const locQ = lireJson(v.get(K_PERSO_QATTACH)) as Record<string, unknown> | null;
+    const locD = lireJson(v.get(K_PERSO_DUOS));
+    const effaceLocal = !!(s.perso && !locP);
+    if (!effaceLocal && (!locP || consentementPersoValide(locP.consentement))) {
+      const srvPlusRecent = !locP || String(dn.perso.m || '') >= String(locP.m || '');
+      const src = (srvPlusRecent ? dn.perso : locP) as Record<string, unknown>;
+      const profilFusion = {
+        v: 1,
+        m: typeof src.m === 'string' && src.m ? src.m : new Date().toISOString(),
+        mode: src.mode === '124' || src.mode === '34' || src.mode === 'en_cours' ? src.mode : 'en_cours',
+        reponses: src.reponses && typeof src.reponses === 'object' && !Array.isArray(src.reponses) ? src.reponses : {},
+        scores: src.scores || null,
+        historique: fusionnerHistoriquePerso(dn.perso.historique, locP?.historique),
+        consentement: consentementPersoValide(src.consentement) ? src.consentement : dn.perso.consentement,
+      };
+      ecrire.push([K_PERSO_PROFIL, JSON.stringify(profilFusion)]);
+      if (dn.perso.qattach && typeof dn.perso.qattach === 'object' && typeof dn.perso.qattach.style === 'string') {
+        if (!locQ || String(dn.perso.qattach.d || '') >= String(locQ.d || '')) {
+          ecrire.push([K_PERSO_QATTACH, JSON.stringify({ v: 1, style: dn.perso.qattach.style, rang: dn.perso.qattach.rang, d: dn.perso.qattach.d })]);
+        }
+      }
+      if (Array.isArray(dn.perso.duos)) {
+        ecrire.push([K_PERSO_DUOS, JSON.stringify(fusionnerDuosPerso(dn.perso.duos, locD))]);
+      }
+    }
+  }
   // sondages : le jeton de vote du compte, puis les votes (index du choix, en chaîne)
   if (typeof j.sondage_jeton === 'string' && j.sondage_jeton) ecrire.push([K_SJ, j.sondage_jeton]);
   const so = j.sondages && typeof j.sondages === 'object' ? (j.sondages as Record<string, unknown>) : {};

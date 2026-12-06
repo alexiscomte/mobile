@@ -1,4 +1,5 @@
 // Quiz et tests, natifs : la liste (avec vos scores), puis le questionnaire (paramètre id).
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Stack, useLocalSearchParams, useRouter } from 'expo-router';
 import React, { useEffect, useMemo, useState } from 'react';
 import { ActivityIndicator, Pressable, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
@@ -84,6 +85,42 @@ function Jeu({ quiz, langue, onFin }: { quiz: Quiz; langue: string; onFin: () =>
   const ordre = useMemo(() => ordreMelange(quiz.id + ':' + i, d.questions[i]?.r.length ?? 0), [quiz.id, d, i]);
   const [fini, setFini] = useState(false);
   useEffect(() => { if (fini && qcm) memoriserScore(quiz.id, bons, d.questions.length, quiz.t, SITE + quiz.u).then(onFin); }, [fini]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Croisement attachement -> Personnalité (personnalite_contrat.json) : clé dédiée ap.perso:qattach, jamais apq:, sans pousser().
+  useEffect(() => {
+    if (!fini || qcm || (quiz.id !== 'qattach' && quiz.id !== 'qattach-def')) return;
+    const rs = d.resultats || [];
+    let idx = rs.findIndex((x) => teste(x, score));
+    if (idx < 0) idx = Math.max(0, rs.length - 1);
+    const rang = idx + 1;
+    const res = rs[idx];
+    const stylesMap: Record<string, 'sec' | 'anx' | 'evit' | 'craint'> = {
+      sec: 'sec', anx: 'anx', evi: 'evit', evit: 'evit', des: 'craint', craint: 'craint',
+    };
+    let style: 'sec' | 'anx' | 'evit' | 'craint' | null = null;
+    if (res && res.si && res.si.length && res.si[0][0] === '@max') {
+      const m = stylesMap[String(res.si[0][2])];
+      if (m) style = m;
+    }
+    if (!style) {
+      const parRang: (null | 'sec' | 'anx' | 'evit' | 'craint')[] = [null, 'sec', 'anx', 'evit', 'craint'];
+      if (parRang[rang]) style = parRang[rang];
+      else {
+        const cles = ['sec', 'anx', 'evi', 'des'];
+        let best = 'sec', bestV = -1;
+        for (const c of cles) {
+          const sv = score[c] || 0;
+          if (sv > bestV) { bestV = sv; best = c; }
+        }
+        style = stylesMap[best] || 'sec';
+      }
+    }
+    AsyncStorage.setItem('ap.perso:qattach', JSON.stringify({
+      v: 1,
+      style,
+      rang,
+      d: new Date().toISOString().slice(0, 10),
+    })).catch(() => undefined);
+  }, [fini]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const recommencer = () => { setI(qcm ? 0 : utile(0, {})); setBons(0); setRates([]); setCorrection(null); setScore({}); setNotes([]); setPile([]); setFini(false); };
   const q = d.questions[i];

@@ -13,6 +13,9 @@
     "primaryColor": "#580378",
     "ios": {
       "bundleIdentifier": "com.affectionplus.app",
+      "associatedDomains": [
+        "applinks:affectionplus.com"
+      ],
       "usesAppleSignIn": true,
       "supportsTablet": true,
       "icon": "./assets/images/icon.png",
