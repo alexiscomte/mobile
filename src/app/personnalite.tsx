@@ -4,6 +4,7 @@
 // Synchronisation compte uniquement après case de consentement explicite non précochée (personnalite_contrat.json).
 // Déblocage abonné lu sur « personality_premium_access » ; achat natif via annuaire.tsx (StoreKit / Google Play Billing, zéro lien externe de paiement).
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { Image } from 'expo-image';
 import { Stack, useFocusEffect, useLocalSearchParams, useRouter } from 'expo-router';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Alert, Pressable, ScrollView, Share, StyleSheet, Switch, Text, TextInput, View } from 'react-native';
@@ -21,7 +22,7 @@ import {
   type DuoPersoLocal,
   type HistoriquePerso,
 } from '@/compte';
-import { jsonEmbarque } from '@/embarque';
+import { imageLocale, jsonEmbarque } from '@/embarque';
 import { choix, succes } from '@/haptique';
 import { estLangue, type Langue } from '@/i18n';
 import { SECTIONS_PERSONNALITE, urlInvitationDuo } from '@/nav';
@@ -126,6 +127,24 @@ const COULEURS_TRAITS: Record<Trait, string> = {
   N: '#5E60D8',
   H: '#8B4F9E',
 };
+
+const FAMILLES_PORTRAITS: Record<string, string> = {
+  explorateur: 'https://images.affectionplus.com/assets/photos/perso-fam-explorateur-800.webp',
+  batisseur: 'https://images.affectionplus.com/assets/photos/perso-fam-batisseur-800.webp',
+  elan: 'https://images.affectionplus.com/assets/photos/perso-fam-elan-800.webp',
+  refuge: 'https://images.affectionplus.com/assets/photos/perso-fam-refuge-800.webp',
+  equilibre: 'https://images.affectionplus.com/assets/photos/perso-fam-equilibre-800.webp',
+};
+
+function normaliserFamillePortrait(fam: string | null | undefined): string {
+  const k = String(fam || '').toLowerCase();
+  return Object.prototype.hasOwnProperty.call(FAMILLES_PORTRAITS, k) ? k : 'equilibre';
+}
+
+function portraitFamilleSource(fam: string | null | undefined): { uri: string } {
+  const k = normaliserFamillePortrait(fam);
+  return { uri: imageLocale(FAMILLES_PORTRAITS[k]) };
+}
 
 function estReponseValide(v: unknown): v is number {
   return typeof v === 'number' && Number.isFinite(v) && Math.floor(v) === v && v >= 1 && v <= 5;
@@ -968,6 +987,29 @@ export default function EcranPersonnalite() {
 
                 {/* Portrait complet « Vous en amour » */}
                 <Text style={F.h2}>{uiStr('titre_portrait')}</Text>
+                {(() => {
+                  const sc = profilLocal.scores;
+                  const famCle = normaliserFamillePortrait(sc.equilibre ? 'equilibre' : sc.famille);
+                  const famObj = donnees.familles[famCle];
+                  const nuanceObj = (sc.nuance && donnees.nuances[sc.nuance]) || null;
+                  const altTxt = famObj ? famObj.nom : famCle;
+                  return (
+                    <View style={styles.portraitCadre}>
+                      <Image
+                        source={portraitFamilleSource(famCle)}
+                        style={styles.portraitImg}
+                        contentFit="cover"
+                        transition={150}
+                        accessible
+                        accessibilityLabel={altTxt}
+                      />
+                      <Text style={styles.portraitLegende}>
+                        {altTxt}
+                        {nuanceObj?.sous_titre ? ` · ${nuanceObj.sous_titre}` : ''}
+                      </Text>
+                    </View>
+                  );
+                })()}
                 {profilLocal.scores.nuance && donnees.nuances[profilLocal.scores.nuance] ? (
                   <Text style={F.texte}>{donnees.nuances[profilLocal.scores.nuance].description}</Text>
                 ) : null}
@@ -1324,6 +1366,57 @@ export default function EcranPersonnalite() {
 
                 {duoActif.data.etat === 'complet' && duoActif.data.apercu ? (
                   <>
+                    {(() => {
+                      let f0 = '';
+                      let f1 = '';
+                      if (duoActif.data.rapport_complet?.axes?.length) {
+                        const domA: Partial<Record<Domaine, number>> = {};
+                        const domB: Partial<Record<Domaine, number>> = {};
+                        for (const ax of duoActif.data.rapport_complet.axes) {
+                          domA[ax.trait] = ax.a;
+                          domB[ax.trait] = ax.b;
+                        }
+                        f0 = classifierProfil(domA).famille || '';
+                        f1 = classifierProfil(domB).famille || '';
+                      }
+                      const moiFam = profilLocal.scores?.equilibre ? 'equilibre' : profilLocal.scores?.famille || '';
+                      if (!f0 && duoActif.data.moi === 0 && moiFam) f0 = moiFam;
+                      if (!f1 && duoActif.data.moi === 1 && moiFam) f1 = moiFam;
+                      const k0 = normaliserFamillePortrait(f0);
+                      const k1 = normaliserFamillePortrait(f1);
+                      const nom0 = duoActif.data.joueurs[0]?.prenom || exStr('hoteLabel');
+                      const nom1 = duoActif.data.joueurs[1]?.prenom || exStr('inviteLabel');
+                      const fam0Nom = donnees.familles[k0]?.nom || k0;
+                      const fam1Nom = donnees.familles[k1]?.nom || k1;
+                      return (
+                        <View style={styles.duoPortraitsRow}>
+                          <View style={styles.duoPortraitCarte}>
+                            <Image
+                              source={portraitFamilleSource(k0)}
+                              style={styles.duoPortraitImg}
+                              contentFit="cover"
+                              transition={150}
+                              accessible
+                              accessibilityLabel={`${nom0} — ${fam0Nom}`}
+                            />
+                            <Text style={styles.duoPortraitNom} numberOfLines={1}>{nom0}</Text>
+                            <Text style={styles.duoPortraitFam} numberOfLines={1}>{fam0Nom}</Text>
+                          </View>
+                          <View style={styles.duoPortraitCarte}>
+                            <Image
+                              source={portraitFamilleSource(k1)}
+                              style={styles.duoPortraitImg}
+                              contentFit="cover"
+                              transition={150}
+                              accessible
+                              accessibilityLabel={`${nom1} — ${fam1Nom}`}
+                            />
+                            <Text style={styles.duoPortraitNom} numberOfLines={1}>{nom1}</Text>
+                            <Text style={styles.duoPortraitFam} numberOfLines={1}>{fam1Nom}</Text>
+                          </View>
+                        </View>
+                      );
+                    })()}
                     {typeof duoActif.data.apercu.proximite === 'number' && Number.isFinite(duoActif.data.apercu.proximite) ? (
                       <View style={styles.proximiteBox}>
                         <Text style={styles.proximiteVal}>
@@ -1498,4 +1591,12 @@ const styles = StyleSheet.create({
   proximiteVal: { fontSize: 18, fontWeight: '800', color: COULEURS.primaireFonce, marginBottom: 6 },
   proximiteAvertBox: { backgroundColor: '#FFF8E6', borderWidth: 1, borderColor: '#D9B870', borderRadius: 8, padding: 10, marginTop: 8 },
   proximiteAvertTxt: { color: '#5C4209', fontSize: 13, lineHeight: 19 },
+  portraitCadre: { borderRadius: 12, overflow: 'hidden', borderWidth: 1, borderColor: COULEURS.bordure, backgroundColor: COULEURS.fondDoux, marginVertical: 10 },
+  portraitImg: { width: '100%', aspectRatio: 1.5, backgroundColor: COULEURS.fondDoux },
+  portraitLegende: { fontSize: 13, lineHeight: 18, color: COULEURS.texteMuet, textAlign: 'center', paddingVertical: 8, paddingHorizontal: 10 },
+  duoPortraitsRow: { flexDirection: 'row', gap: 10, marginBottom: 12 },
+  duoPortraitCarte: { flex: 1, borderRadius: 12, overflow: 'hidden', borderWidth: 1, borderColor: COULEURS.bordure, backgroundColor: COULEURS.fondDoux, paddingBottom: 8 },
+  duoPortraitImg: { width: '100%', aspectRatio: 1.5, backgroundColor: COULEURS.fondDoux },
+  duoPortraitNom: { fontSize: 14, fontWeight: '700', color: COULEURS.primaireFonce, textAlign: 'center', marginTop: 6, paddingHorizontal: 6 },
+  duoPortraitFam: { fontSize: 12, color: COULEURS.texteMuet, textAlign: 'center', marginTop: 2, paddingHorizontal: 6 },
 });

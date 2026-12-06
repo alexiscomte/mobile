@@ -46,6 +46,7 @@ type Cible = { route: string; params?: Record<string, string> } | null;   // nul
 const ECRANS: Record<string, { sf: string; cible: Cible }> = {
   infos: { sf: 'person.text.rectangle.fill', cible: { route: '/mes-infos' } },
   favoris: { sf: 'hand.thumbsup.fill', cible: { route: '/favoris' } },
+  personnalite: { sf: 'person.crop.circle.badge.checkmark', cible: { route: '/personnalite' } },
   outils: { sf: 'wrench.and.screwdriver.fill', cible: { route: '/outils' } },
 };
 

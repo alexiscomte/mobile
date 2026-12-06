@@ -48,6 +48,7 @@ const CIBLES: Record<string, { route?: string; params?: Record<string, string>; 
   compatibilite: { route: '/compat', sf: 'heart.fill', image: TUILES.compat },
   'signe-chinois': { route: '/chinois', sf: 'hare.fill', image: CHINOIS[4] },
   lune: { route: '/lune', sf: 'moon.fill', image: VIGNETTES.lune },
+  personnalite: { route: '/personnalite', sf: 'person.crop.circle.badge.checkmark' },
   maternite: { route: '/maternite', sf: 'cross.case.fill', image: VIGNETTES.maternite },
   distance: { route: '/distance', sf: 'globe', image: VIGNETTES.distance },
   compteur: { route: '/compteur', sf: 'heart.circle.fill', image: VIGNETTES.compteur },
