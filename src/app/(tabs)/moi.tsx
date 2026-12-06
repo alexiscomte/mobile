@@ -79,6 +79,7 @@ export default function Moi() {
     await deconnecter();
     marquerInvite();   // pas de connexion proposée d'office juste après, pendant ce lancement (comme l'écran du compte)
     setMsg({ t: TC.deconnecte, ok: true });
+    router.navigate('/');
   };
 
   const telecharger = async () => {
