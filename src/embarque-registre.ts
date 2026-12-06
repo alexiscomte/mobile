@@ -778,7 +778,12 @@ export const REGISTRE: Record<string, number> = {
   "i/comptes/cec38597c705.jpg": require("../assets/embarque/i/comptes/cec38597c705.jpg"),
   "i/comptes/cec7e4cc2670.jpg": require("../assets/embarque/i/comptes/cec7e4cc2670.jpg"),
   "i/comptes/cf1900fdafc4.jpg": require("../assets/embarque/i/comptes/cf1900fdafc4.jpg"),
+  "i/comptes/compte-16personalities-94cb276d7a21.jpg": require("../assets/embarque/i/comptes/compte-16personalities-94cb276d7a21.jpg"),
+  "i/comptes/compte-5lovelanguages-35faf47f4a75.jpg": require("../assets/embarque/i/comptes/compte-5lovelanguages-35faf47f4a75.jpg"),
+  "i/comptes/compte-attachmentproject-71e8ff5645dc.jpg": require("../assets/embarque/i/comptes/compte-attachmentproject-71e8ff5645dc.jpg"),
+  "i/comptes/compte-idrlabs-166d7f905283.jpg": require("../assets/embarque/i/comptes/compte-idrlabs-166d7f905283.jpg"),
   "i/comptes/compte-jpdemocracia-005731559582.jpg": require("../assets/embarque/i/comptes/compte-jpdemocracia-005731559582.jpg"),
+  "i/comptes/compte-truity-ad7c2fd4d60c.jpg": require("../assets/embarque/i/comptes/compte-truity-ad7c2fd4d60c.jpg"),
   "i/comptes/d043381fb935.jpg": require("../assets/embarque/i/comptes/d043381fb935.jpg"),
   "i/comptes/d049ff6be573.jpg": require("../assets/embarque/i/comptes/d049ff6be573.jpg"),
   "i/comptes/d08778dec862.jpg": require("../assets/embarque/i/comptes/d08778dec862.jpg"),
@@ -3003,4 +3008,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-06T19:11:37Z";
+export const VERSION_EMBARQUEE = "2026-12-06T20:06:21Z";
