@@ -6,7 +6,8 @@ const w = {};
    et React Native (module ES via outils/gen/app_moteurs.py).
    Bareme : IPIP-NEO-120 (Johnson 2014, https://ipip.ori.org/30FacetNEO-PI-RItems.htm)
    + 4 items H du Mini-IPIP6 (Sibley et al. 2011, https://ipip.ori.org/MiniIPIP6Key.htm).
-   Aucun pourcentage global d'harmonie en Duo (Dyrenforth et al. 2010 ; Malouff et al. 2010). */
+   Proximite Duo : round(100 - moyenne(|a_i - b_i|) sur O,C,E,A,N, hors H), affichee
+   avec avertissement scientifique obligatoire (Dyrenforth et al. 2010 ; Malouff et al. 2010). */
 (function (w) {
   "use strict";
 
@@ -430,17 +431,38 @@ const w = {};
     return "contraste";
   }
 
-  function comparerDuo(scoresA, scoresB) {
+  function calculerProximite(scoresA, scoresB) {
     if (!scoresA || !scoresB || !scoresA.domaines || !scoresB.domaines) {
       return null;
     }
-    var axes = [], ressemblance = null, ecartMajeur = null;
+    var sommeEcarts = 0;
     for (var i = 0; i < DOMAINES.length; i++) {
       var t = DOMAINES[i];
       var a = scoresA.domaines[t];
       var b = scoresB.domaines[t];
-      if (typeof a !== "number" || typeof b !== "number") { return null; }
+      if (typeof a !== "number" || !isFinite(a) || typeof b !== "number" || !isFinite(b)) {
+        return null;
+      }
+      sommeEcarts += Math.abs(a - b);
+    }
+    var pct = Math.round(100 - (sommeEcarts / DOMAINES.length));
+    if (pct < 0) { return 0; }
+    if (pct > 100) { return 100; }
+    return pct;
+  }
+
+  function comparerDuo(scoresA, scoresB) {
+    if (!scoresA || !scoresB || !scoresA.domaines || !scoresB.domaines) {
+      return null;
+    }
+    var axes = [], ressemblance = null, ecartMajeur = null, sommeEcarts = 0;
+    for (var i = 0; i < DOMAINES.length; i++) {
+      var t = DOMAINES[i];
+      var a = scoresA.domaines[t];
+      var b = scoresB.domaines[t];
+      if (typeof a !== "number" || !isFinite(a) || typeof b !== "number" || !isFinite(b)) { return null; }
       var ecart = Math.abs(a - b);
+      sommeEcarts += ecart;
       var axe = {
         trait: t,
         a: a,
@@ -494,7 +516,12 @@ const w = {};
       };
     }
 
+    var proximite = Math.round(100 - (sommeEcarts / DOMAINES.length));
+    if (proximite < 0) { proximite = 0; }
+    if (proximite > 100) { proximite = 100; }
+
     return {
+      proximite: proximite,
       ressemblance: ressemblance,
       ecartMajeur: ecartMajeur,
       comparaisonH: comparaisonH,
@@ -589,7 +616,15 @@ const w = {};
     var rTrait = comp.ressemblance.trait;
     var rTend = comp.ressemblance.tendance;
     var eTrait = comp.ecartMajeur.trait;
+    var proximiteVal = (typeof comp.proximite === "number" && isFinite(comp.proximite)) ? comp.proximite : null;
+    var libProximite = (dt.proximite_libelle && proximiteVal !== null)
+      ? String(dt.proximite_libelle).replace(/\{pct\}/g, String(proximiteVal))
+      : "";
+    var avertProximite = dt.proximite_avertissement || dt.note_methode || "";
     var apercu = {
+      proximite: proximiteVal,
+      proximite_libelle: libProximite,
+      proximite_avertissement: avertProximite,
       ressemblance: {
         trait: rTrait,
         tendance: rTend,
@@ -632,6 +667,9 @@ const w = {};
         }
       }
       rapportComplet = {
+        proximite: proximiteVal,
+        proximite_libelle: libProximite,
+        proximite_avertissement: avertProximite,
         intro: dt.rapport_complet_intro || "",
         axes: axesTxt,
         comparaison_h: hTxt,
@@ -665,6 +703,7 @@ const w = {};
     calculerScores: calculerScores,
     normaliserQattach: normaliserQattach,
     croiserAttachement: croiserAttachement,
+    calculerProximite: calculerProximite,
     comparerDuo: comparerDuo,
     composerBlocsGratuits: composerBlocsGratuits,
     composerRapportAbonne: composerRapportAbonne,

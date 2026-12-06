@@ -273,4 +273,49 @@ test('conformité Lot 9 : quiz.tsx, personnalite.tsx et _layout.tsx respectent l
   for (const marque of ['MBTI', 'Myers-Briggs', 'NEO-PI-R', '5 Love Languages', 'Five Love Languages', 'RHETI', 'HEXACO-PI-R', 'ECR-R', 'BFI-2']) {
     assert.ok(!persoSansCom.includes(marque), 'marque déposée absente : ' + marque);
   }
+
+  // Modification 1 : aucune mention de purge à 30 jours en FR/EN ; affichage visible de la proximité et de son avertissement
+  assert.doesNotMatch(persoSansCom, /purg[eé]\s+apr[eè]s\s+30\s+jours/i, 'aucune purge 30 jours en FR');
+  assert.doesNotMatch(persoSansCom, /purged\s+after\s+30\s+days/i, 'aucune purge 30 jours en EN');
+  assert.match(persoSansCom, /proximite_libelle/, 'personnalite.tsx affiche proximite_libelle');
+  assert.match(persoSansCom, /proximite_avertissement/, 'personnalite.tsx affiche proximite_avertissement');
+  assert.match(persoSansCom, /Proximité de vos profils : \{pct\} %/, 'libellé FR de proximité présent');
+  assert.match(persoSansCom, /Profile similarity: \{pct\}%/, 'libellé EN de proximité présent');
+  assert.match(persoSansCom, /Dyrenforth et al\., 2010/, 'avertissement scientifique Dyrenforth présent');
+  assert.match(persoSansCom, /Malouff et al\., 2010/, 'avertissement scientifique Malouff présent');
+});
+
+test('moteur embarqué (src/moteur/personnalite_moteur.js) : formule de proximité hors H et avertissement', () => {
+  const moteurSrc = fs.readFileSync(path.join(__dirname, '../src/moteur/personnalite_moteur.js'), 'utf8');
+  const transp = ts.transpileModule(moteurSrc, {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
+  }).outputText;
+  const mod = charger(transp, {});
+  const M = mod.AP_PERSO;
+  assert.ok(M && typeof M.comparerDuo === 'function' && typeof M.calculerProximite === 'function');
+
+  const a = { domaines: { O: 78, C: 42, E: 64, A: 70, N: 35 }, H: 75, qattach: 'sec' };
+  const b = { domaines: { O: 40, C: 44, E: 60, A: 68, N: 72 }, H: 30, qattach: 'anx' };
+  const comp = M.comparerDuo(a, b);
+  assert.equal(comp.proximite, 83);
+  assert.equal(M.calculerProximite({ ...a, H: 0 }, { ...b, H: 100 }), 83, 'H est exclu du calcul');
+  assert.equal(M.calculerProximite({ domaines: { O: 0, C: 0, E: 0, A: 0, N: 0 } }, { domaines: { O: 100, C: 100, E: 100, A: 100, N: 100 } }), 0);
+  assert.equal(M.calculerProximite(a, a), 100);
+
+  const rendu = M.composerDuoTexte(comp, {
+    duo: {
+      proximite_libelle: 'Proximité de vos profils : {pct} %',
+      proximite_avertissement: 'Moins de 0,5 % (Dyrenforth et al., 2010 ; Malouff et al., 2010).',
+      ressemblance_par_trait: { C: { equilibre: 'Proches.' } },
+      ecart_par_trait: { O: { texte: 'Écart.', conseil: 'Conseil.' } },
+      axes_relation: { proche: 'Proche', complementaire: 'Complémentaire', contraste: 'Contraste' },
+      comparaison_h: { contraste: 'H.' },
+      attachement_duo: { different: 'Diff.' },
+      rapport_complet_intro: 'Intro.',
+      note_methode: 'Note.',
+    },
+  }, true);
+  assert.equal(rendu.apercu.proximite, 83);
+  assert.equal(rendu.apercu.proximite_libelle, 'Proximité de vos profils : 83 %');
+  assert.ok(rendu.apercu.proximite_avertissement.includes('Dyrenforth'));
 });

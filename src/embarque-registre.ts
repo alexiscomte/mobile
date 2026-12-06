@@ -2243,6 +2243,8 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/sexualite-baisse-du-desir-5-800.webp": require("../assets/embarque/i/photos/sexualite-baisse-du-desir-5-800.webp"),
   "i/photos/sexualite-baisse-du-desir-6-800.webp": require("../assets/embarque/i/photos/sexualite-baisse-du-desir-6-800.webp"),
   "i/photos/sexualite-baisse-du-desir-7-800.webp": require("../assets/embarque/i/photos/sexualite-baisse-du-desir-7-800.webp"),
+  "i/photos/sexualite-baisse-du-desir-v20261204-1-800.webp": require("../assets/embarque/i/photos/sexualite-baisse-du-desir-v20261204-1-800.webp"),
+  "i/photos/sexualite-baisse-du-desir-v20261204-2-800.webp": require("../assets/embarque/i/photos/sexualite-baisse-du-desir-v20261204-2-800.webp"),
   "i/photos/sexualite-consentement-1-800.webp": require("../assets/embarque/i/photos/sexualite-consentement-1-800.webp"),
   "i/photos/sexualite-consentement-esclavage-1-800.webp": require("../assets/embarque/i/photos/sexualite-consentement-esclavage-1-800.webp"),
   "i/photos/sexualite-consentement-esclavage-2-800.webp": require("../assets/embarque/i/photos/sexualite-consentement-esclavage-2-800.webp"),
@@ -3088,4 +3090,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-06T02:29:59Z";
+export const VERSION_EMBARQUEE = "2026-12-06T12:19:23Z";

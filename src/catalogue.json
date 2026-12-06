@@ -1003,47 +1003,47 @@
    "fr": {
     "u": "fr/personnalite/couple.html",
     "t": "Comparer vos personnalités en Duo",
-    "d": "Comparez vos profils de personnalité à deux grâce à un code d'invitation court, sans pourcentage artificiel : ressemblances, écarts utiles et conseils concrets."
+    "d": "Comparez vos profils de personnalité à deux grâce à un code d'invitation court : pourcentage de proximité encadré scientifiquement, ressemblances, écarts utiles et conseils concrets."
    },
    "en": {
     "u": "en/personality/couple.html",
     "t": "Compare your personalities in Duo",
-    "d": "Compare your personality profiles together using a short invite code, with no artificial percentage: shared strengths, key differences, and practical advice."
+    "d": "Compare your personality profiles together using a short invite code: similarity percentage with clear scientific context, shared strengths, key differences, and practical advice."
    },
    "de": {
     "u": "de/persoenlichkeit/paar.html",
     "t": "Ihre Persönlichkeiten im Duo vergleichen",
-    "d": "Vergleichen Sie Ihre Persönlichkeitsprofile zu zweit über einen kurzen Einladungscode, ganz ohne künstlichen Prozentwert: Gemeinsamkeiten, hilfreiche Unterschiede und konkrete Impulse."
+    "d": "Vergleichen Sie Ihre Persönlichkeitsprofile zu zweit über einen kurzen Einladungscode: wissenschaftlich eingeordneter Ähnlichkeitsprozentsatz, Gemeinsamkeiten, hilfreiche Unterschiede und konkrete Imp"
    },
    "es": {
     "u": "es/personalidad/pareja.html",
     "t": "Comparar sus personalidades en Dúo",
-    "d": "Compare sus perfiles de personalidad en pareja con un código de invitación corto, sin porcentaje artificial: similitudes, diferencias útiles y consejos prácticos."
+    "d": "Compare sus perfiles de personalidad en pareja con un código de invitación corto: porcentaje de proximidad con contexto científico claro, similitudes, diferencias útiles y consejos prácticos."
    },
    "it": {
     "u": "it/personalita/coppia.html",
     "t": "Confrontate le vostre personalità in Duo",
-    "d": "Confrontate i vostri profili di personalità in due grazie a un breve codice di invito, senza percentuali artificiali: somiglianze, differenze utili e consigli concreti."
+    "d": "Confrontate i vostri profili di personalità in due grazie a un breve codice di invito: percentuale di vicinanza inquadrata scientificamente, somiglianze, differenze utili e consigli concreti."
    },
    "pt": {
     "u": "pt/personalidade/casal.html",
     "t": "Comparar as vossas personalidades em Duo",
-    "d": "Comparem os vossos perfis de personalidade a dois com um código de convite curto, sem percentagem artificial: semelhanças, diferenças úteis e conselhos concretos."
+    "d": "Comparem os vossos perfis de personalidade a dois com um código de convite curto: percentagem de proximidade enquadrada cientificamente, semelhanças, diferenças úteis e conselhos concretos."
    },
    "nl": {
     "u": "nl/persoonlijkheid/koppel.html",
     "t": "Uw persoonlijkheden vergelijken in Duo",
-    "d": "Vergelijk uw persoonlijkheidsprofielen samen met een korte uitnodigingscode, zonder kunstmatig percentage: overeenkomsten, nuttige verschillen en concreet advies."
+    "d": "Vergelijk uw persoonlijkheidsprofielen samen met een korte uitnodigingscode: wetenschappelijk geduid overeenkomstpercentage, gedeelde punten, nuttige verschillen en concreet advies."
    },
    "pl": {
     "u": "pl/osobowosc/para.html",
     "t": "Porównajcie swoje osobowości w Duo",
-    "d": "Porównajcie swoje profile osobowości we dwoje dzięki krótkiemu kodowi zaproszenia, bez sztucznego procentu: podobieństwa, ważne różnice i konkretne wskazówki."
+    "d": "Porównajcie swoje profile osobowości we dwoje dzięki krótkiemu kodowi zaproszenia: procent podobieństwa w jasnym kontekście naukowym, wspólne atuty, ważne różnice i konkretne wskazówki."
    },
    "tr": {
     "u": "tr/kisilik/cift.html",
     "t": "Kişiliklerinizi İkili (Duo) olarak karşılaştırın",
-    "d": "Yapay bir yüzde olmadan, kısa bir davet kodu ile kişilik profillerinizi birlikte karşılaştırın: benzerlikler, bilinmesi gereken farklar ve somut öneriler."
+    "d": "Kısa bir davet kodu ile kişilik profillerinizi birlikte karşılaştırın: bilimsel çerçeveyle sunulan yakınlık yüzdesi, benzerlikler, yararlı farklar ve somut öneriler."
    }
   },
   "coupleSolide": {
