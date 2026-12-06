@@ -128,6 +128,9 @@ const COULEURS_TRAITS: Record<Trait, string> = {
   H: '#8B4F9E',
 };
 
+const ILLU_SOLO_INTRO = 'https://images.affectionplus.com/assets/photos/perso-pub-decouverte-800.webp';
+const ILLU_DUO_INTRO = 'https://images.affectionplus.com/assets/photos/perso-pub-terrasse-800.webp';
+
 const FAMILLES_PORTRAITS: Record<string, string> = {
   explorateur: 'https://images.affectionplus.com/assets/photos/perso-fam-explorateur-800.webp',
   batisseur: 'https://images.affectionplus.com/assets/photos/perso-fam-batisseur-800.webp',
@@ -908,6 +911,16 @@ export default function EcranPersonnalite() {
               <>
                 <Text style={styles.h1}>{donnees.meta.h1_index}</Text>
                 <Text style={F.texte}>{donnees.meta.lead_index}</Text>
+                <View style={styles.portraitCadre}>
+                  <Image
+                    source={{ uri: imageLocale(ILLU_SOLO_INTRO) }}
+                    style={styles.portraitImg}
+                    contentFit="cover"
+                    transition={150}
+                    accessible
+                    accessibilityLabel={donnees.meta.h1_index}
+                  />
+                </View>
                 <View style={styles.bandeauLoyal}>
                   <Text style={F.texte}>{uiStr('bandeau_loyal')}</Text>
                   <Text style={styles.avertissement}>{uiStr('avertissement_non_medical')}</Text>
@@ -1208,6 +1221,16 @@ export default function EcranPersonnalite() {
               <>
                 <Text style={styles.h1}>{donnees.meta.h1_couple}</Text>
                 <Text style={F.texte}>{donnees.meta.lead_couple}</Text>
+                <View style={styles.portraitCadre}>
+                  <Image
+                    source={{ uri: imageLocale(ILLU_DUO_INTRO) }}
+                    style={styles.portraitImg}
+                    contentFit="cover"
+                    transition={150}
+                    accessible
+                    accessibilityLabel={donnees.meta.h1_couple}
+                  />
+                </View>
 
                 {!aProfilComplet ? (
                   <View style={F.encadre}>

@@ -1820,6 +1820,10 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/perso-pie-photo-800.webp": require("../assets/embarque/i/photos/perso-pie-photo-800.webp"),
   "i/photos/perso-pie-tunnel-800.webp": require("../assets/embarque/i/photos/perso-pie-tunnel-800.webp"),
   "i/photos/perso-por-photo-800.webp": require("../assets/embarque/i/photos/perso-por-photo-800.webp"),
+  "i/photos/perso-pub-bilan-800.webp": require("../assets/embarque/i/photos/perso-pub-bilan-800.webp"),
+  "i/photos/perso-pub-decouverte-800.webp": require("../assets/embarque/i/photos/perso-pub-decouverte-800.webp"),
+  "i/photos/perso-pub-familles-800.webp": require("../assets/embarque/i/photos/perso-pub-familles-800.webp"),
+  "i/photos/perso-pub-terrasse-800.webp": require("../assets/embarque/i/photos/perso-pub-terrasse-800.webp"),
   "i/photos/perso-sta-alliee-800.webp": require("../assets/embarque/i/photos/perso-sta-alliee-800.webp"),
   "i/photos/perso-sta-facettes-800.webp": require("../assets/embarque/i/photos/perso-sta-facettes-800.webp"),
   "i/photos/perso-sta-photo-800.webp": require("../assets/embarque/i/photos/perso-sta-photo-800.webp"),
@@ -3008,4 +3012,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-06T20:06:21Z";
+export const VERSION_EMBARQUEE = "2026-12-06T20:23:46Z";
