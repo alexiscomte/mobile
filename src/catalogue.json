@@ -202,47 +202,47 @@
   },
   "compat": {
    "fr": {
-    "u": "fr/conseils/compatibilite-amoureuse.html",
+    "u": "fr/se-connaitre/compatibilite-amoureuse.html",
     "t": "Compatibilité amoureuse : le test complet",
     "d": "Entrez deux prénoms et deux dates de naissance : compatibilité par signes, signe chinois, biorythmes, numérologie, chemin de vie, chaque lecture expliquée."
    },
    "en": {
-    "u": "en/advice/love-compatibility.html",
+    "u": "en/know-yourself/love-compatibility.html",
     "t": "Love compatibility: the full test",
     "d": "Enter two first names and two dates of birth: compatibility by zodiac sign, Chinese sign, biorhythms, numerology and life path, each reading explained."
    },
    "de": {
-    "u": "de/ratgeber/liebeskompatibilitaet.html",
+    "u": "de/selbsterkenntnis/liebeskompatibilitaet.html",
     "t": "Liebeskompatibilität: der große Test",
     "d": "Zwei Vornamen und zwei Geburtsdaten eingeben: Verträglichkeit nach Tierkreis, chinesischem Zeichen, Biorhythmus, Numerologie, Lebensweg, jeweils erklärt."
    },
    "es": {
-    "u": "es/consejos/compatibilidad-amorosa.html",
+    "u": "es/conocerse/compatibilidad-amorosa.html",
     "t": "Compatibilidad amorosa",
     "d": "Escriba dos nombres y dos fechas de nacimiento: compatibilidad por signo, signo chino, biorritmos, numerología y camino de vida, cada lectura explicada."
    },
    "it": {
-    "u": "it/consigli/compatibilita-amorosa.html",
+    "u": "it/conoscersi/compatibilita-amorosa.html",
     "t": "Compatibilità amorosa",
     "d": "Inserite due nomi e due date di nascita: affinità per segno zodiacale, segno cinese, bioritmi, numerologia e cammino di vita, ogni lettura spiegata."
    },
    "pt": {
-    "u": "pt/conselhos/compatibilidade-amorosa.html",
+    "u": "pt/conhecer-se/compatibilidade-amorosa.html",
     "t": "Compatibilidade amorosa",
     "d": "Indique dois nomes e duas datas de nascimento: compatibilidade por signo, signo chinês, biorritmos, numerologia, caminho de vida, cada leitura explicada."
    },
    "nl": {
-    "u": "nl/advies/liefdescompatibiliteit.html",
+    "u": "nl/jezelf-kennen/liefdescompatibiliteit.html",
     "t": "Liefdescompatibiliteit",
     "d": "Twee voornamen en twee geboortedata: compatibiliteit volgens sterrenbeeld, Chinees teken, bioritmen, numerologie en levenspad, elke lezing toegelicht."
    },
    "pl": {
-    "u": "pl/porady/zgodnosc-milosna.html",
+    "u": "pl/poznaj-siebie/zgodnosc-milosna.html",
     "t": "Zgodność miłosna",
     "d": "Wpisz dwa imiona i dwie daty urodzenia: zgodność według znaku zodiaku, znaku chińskiego, biorytmów, numerologii i drogi życia, z objaśnieniem odczytów."
    },
    "tr": {
-    "u": "tr/tavsiyeler/ask-uyumu.html",
+    "u": "tr/kendini-tani/ask-uyumu.html",
     "t": "Aşk uyumu",
     "d": "İki ad ve iki doğum tarihi girin: burca, Çin burcuna, bioritimlere, numerolojiye ve yaşam yoluna göre aşk uyumu, her okuma açıklamasıyla."
    }
@@ -578,47 +578,47 @@
   },
   "jeu2": {
    "fr": {
-    "u": "fr/jeux/nous-connaissons-nous.html",
+    "u": "fr/se-connaitre/nous-connaissons-nous.html",
     "t": "Nous connaissons-nous ?",
     "d": "Jeu à deux gratuit et sans inscription : quinze questions sur vous, puis devinez les réponses de votre partenaire. Envoyez-lui le lien et comparez vos résultats."
    },
    "en": {
-    "u": "en/games/how-well-do-we-know-each-other.html",
+    "u": "en/know-yourself/how-well-do-we-know-each-other.html",
     "t": "How well do we know each other?",
     "d": "A free two-player game with no sign-up: fifteen questions about you, then guess your partner’s answers. Send them the link and compare your results."
    },
    "de": {
-    "u": "de/spiele/wie-gut-kennen-wir-uns.html",
+    "u": "de/selbsterkenntnis/wie-gut-kennen-wir-uns.html",
     "t": "Wie gut kennen wir uns?",
     "d": "Kostenloses Spiel zu zweit ohne Anmeldung: fünfzehn Fragen über Sie, dann erraten Sie die Antworten Ihres Partners. Link schicken und Ergebnisse vergleichen."
    },
    "es": {
-    "u": "es/juegos/cuanto-nos-conocemos.html",
+    "u": "es/conocerse/cuanto-nos-conocemos.html",
     "t": "¿Cuánto nos conocemos?",
     "d": "Juego para dos gratuito y sin registro: quince preguntas sobre usted y luego adivine las respuestas de su pareja. Envíele el enlace y comparen resultados."
    },
    "it": {
-    "u": "it/giochi/quanto-ci-conosciamo.html",
+    "u": "it/conoscersi/quanto-ci-conosciamo.html",
     "t": "Quanto ci conosciamo?",
     "d": "Gioco a due gratuito e senza registrazione: quindici domande su di voi, poi indovinate le risposte del partner. Mandategli il link e confrontate i risultati."
    },
    "pt": {
-    "u": "pt/jogos/quanto-nos-conhecemos.html",
+    "u": "pt/conhecer-se/quanto-nos-conhecemos.html",
     "t": "Quanto nos conhecemos?",
     "d": "Jogo a dois gratuito e sem registo: quinze perguntas sobre si e depois adivinhe as respostas do seu parceiro. Envie-lhe a ligação e comparem os resultados."
    },
    "nl": {
-    "u": "nl/spellen/hoe-goed-kennen-we-elkaar.html",
+    "u": "nl/jezelf-kennen/hoe-goed-kennen-we-elkaar.html",
     "t": "Hoe goed kennen we elkaar?",
     "d": "Gratis spel voor twee zonder registratie: vijftien vragen over uzelf, raad dan de antwoorden van uw partner. Stuur de link en vergelijk de resultaten."
    },
    "pl": {
-    "u": "pl/gry/jak-dobrze-sie-znamy.html",
+    "u": "pl/poznaj-siebie/jak-dobrze-sie-znamy.html",
     "t": "Jak dobrze się znamy?",
     "d": "Darmowa gra dla dwojga bez rejestracji: piętnaście pytań o ciebie, a potem zgadnij odpowiedzi partnera. Wyślij mu link i porównajcie wyniki."
    },
    "tr": {
-    "u": "tr/oyunlar/birbirimizi-ne-kadar-taniyoruz.html",
+    "u": "tr/kendini-tani/birbirimizi-ne-kadar-taniyoruz.html",
     "t": "Birbirimizi ne kadar tanıyoruz?",
     "d": "Ücretsiz, üyeliksiz iki kişilik oyun: sizinle ilgili on beş soru, ardından partnerinizin cevaplarını tahmin edin. Bağlantıyı gönderin ve sonuçları karşılaştırın."
    }
@@ -907,47 +907,47 @@
   },
   "attachement": {
    "fr": {
-    "u": "fr/conseils/style-d-attachement.html",
+    "u": "fr/se-connaitre/style-d-attachement.html",
     "t": "Quel est votre style d’attachement ?",
     "d": "Test : quel est votre style d’attachement en amour — sécurisant, anxieux, évitant ou craintif ? Douze questions, un résultat expliqué, et ce qui aide pour chaque profil."
    },
    "en": {
-    "u": "en/advice/attachment-style.html",
+    "u": "en/know-yourself/attachment-style.html",
     "t": "What is your attachment style?",
     "d": "Test: what is your attachment style in love — secure, anxious, avoidant or fearful? Twelve questions, an explained result, and what helps for each profile."
    },
    "de": {
-    "u": "de/ratgeber/bindungsstil.html",
+    "u": "de/selbsterkenntnis/bindungsstil.html",
     "t": "Welcher Bindungsstil ist Ihrer?",
     "d": "Test: Welcher Bindungsstil in der Liebe ist Ihrer — sicher, ängstlich, vermeidend oder ängstlich-vermeidend? Zwölf Fragen, ein erklärtes Ergebnis, und was jedem Profil hilft."
    },
    "es": {
-    "u": "es/consejos/estilo-de-apego.html",
+    "u": "es/conocerse/estilo-de-apego.html",
     "t": "¿Cuál es su estilo de apego?",
     "d": "Test: ¿cuál es su estilo de apego en el amor — seguro, ansioso, evitativo o temeroso? Doce preguntas, un resultado explicado, y lo que ayuda para cada perfil."
    },
    "it": {
-    "u": "it/consigli/stile-di-attaccamento.html",
+    "u": "it/conoscersi/stile-di-attaccamento.html",
     "t": "Qual è il vostro stile di attaccamento?",
     "d": "Test: qual è il vostro stile di attaccamento in amore — sicuro, ansioso, evitante o timoroso? Dodici domande, un risultato spiegato, e ciò che aiuta per ogni profilo."
    },
    "pt": {
-    "u": "pt/conselhos/estilo-de-vinculacao.html",
+    "u": "pt/conhecer-se/estilo-de-vinculacao.html",
     "t": "Qual é o seu estilo de vinculação?",
     "d": "Teste: qual é o seu estilo de vinculação no amor — seguro, ansioso, evitante ou receoso? Doze perguntas, um resultado explicado, e o que ajuda para cada perfil."
    },
    "nl": {
-    "u": "nl/advies/hechtingsstijl.html",
+    "u": "nl/jezelf-kennen/hechtingsstijl.html",
     "t": "Wat is uw hechtingsstijl?",
     "d": "Test: wat is uw hechtingsstijl in de liefde — veilig, angstig, vermijdend of angstig-vermijdend? Twaalf vragen, een uitgelegd resultaat, en wat helpt voor elk profiel."
    },
    "pl": {
-    "u": "pl/porady/styl-przywiazania.html",
+    "u": "pl/poznaj-siebie/styl-przywiazania.html",
     "t": "Jaki jest twój styl przywiązania?",
     "d": "Test: jaki jest twój styl przywiązania w miłości — bezpieczny, lękowy, unikający czy lękowo-unikający? Dwanaście pytań, wyjaśniony wynik i co pomaga w każdym profilu."
    },
    "tr": {
-    "u": "tr/tavsiyeler/baglanma-stili.html",
+    "u": "tr/kendini-tani/baglanma-stili.html",
     "t": "Bağlanma stiliniz nedir?",
     "d": "Test: aşkta bağlanma stiliniz nedir — güvenli, kaygılı, kaçıngan ya da kaygılı-kaçıngan? On iki soru, açıklanmış bir sonuç ve her profil için yardımcı olan."
    }
@@ -1048,47 +1048,47 @@
   },
   "coupleSolide": {
    "fr": {
-    "u": "fr/conseils/couple-solide.html",
+    "u": "fr/se-connaitre/couple-solide.html",
     "t": "Votre couple est-il solide ?",
     "d": "Test : votre couple est-il solide ? Douze questions fondées sur la recherche (critique, mépris, réparation, amitié, projets), un résultat expliqué et les pages à lire ensuite."
    },
    "en": {
-    "u": "en/advice/strong-couple.html",
+    "u": "en/know-yourself/strong-couple.html",
     "t": "Is your relationship solid?",
     "d": "Test: is your relationship solid? Twelve research-based questions (criticism, contempt, repair, friendship, plans), an explained result and the pages to read next."
    },
    "de": {
-    "u": "de/ratgeber/stabile-beziehung.html",
+    "u": "de/selbsterkenntnis/stabile-beziehung.html",
     "t": "Ist Ihre Beziehung stabil?",
     "d": "Test: Ist Ihre Beziehung stabil? Zwölf Fragen auf Forschungsgrundlage (Kritik, Verachtung, Reparatur, Freundschaft, Pläne), ein erklärtes Ergebnis und die Seiten zum Weiterlesen."
    },
    "es": {
-    "u": "es/consejos/pareja-solida.html",
+    "u": "es/conocerse/pareja-solida.html",
     "t": "¿Es sólida su pareja?",
     "d": "Test: ¿es sólida su pareja? Doce preguntas basadas en la investigación (crítica, desprecio, reparación, amistad, proyectos), un resultado explicado y las páginas que leer después."
    },
    "it": {
-    "u": "it/consigli/coppia-solida.html",
+    "u": "it/conoscersi/coppia-solida.html",
     "t": "La vostra coppia è solida?",
     "d": "Test: la vostra coppia è solida? Dodici domande fondate sulla ricerca (critica, disprezzo, riparazione, amicizia, progetti), un risultato spiegato e le pagine da leggere poi."
    },
    "pt": {
-    "u": "pt/conselhos/casal-solido.html",
+    "u": "pt/conhecer-se/casal-solido.html",
     "t": "O seu casal é sólido?",
     "d": "Teste: o seu casal é sólido? Doze perguntas baseadas na investigação (crítica, desprezo, reparação, amizade, projetos), um resultado explicado e as páginas a ler a seguir."
    },
    "nl": {
-    "u": "nl/advies/stevige-relatie.html",
+    "u": "nl/jezelf-kennen/stevige-relatie.html",
     "t": "Is uw relatie stevig?",
     "d": "Test: is uw relatie stevig? Twaalf vragen gebaseerd op onderzoek (kritiek, minachting, herstel, vriendschap, plannen), een uitgelegd resultaat en de pagina's om daarna te lezen."
    },
    "pl": {
-    "u": "pl/porady/trwaly-zwiazek.html",
+    "u": "pl/poznaj-siebie/trwaly-zwiazek.html",
     "t": "Czy twój związek jest trwały?",
     "d": "Test: czy twój związek jest trwały? Dwanaście pytań opartych na badaniach (krytyka, pogarda, naprawa, przyjaźń, plany), wyjaśniony wynik i strony do przeczytania potem."
    },
    "tr": {
-    "u": "tr/tavsiyeler/saglam-iliski.html",
+    "u": "tr/kendini-tani/saglam-iliski.html",
     "t": "İlişkiniz sağlam mı?",
     "d": "Test: ilişkiniz sağlam mı? Araştırmaya dayanan on iki soru (eleştiri, aşağılama, onarım, dostluk, planlar), açıklanmış bir sonuç ve sonra okunacak sayfalar."
    }
