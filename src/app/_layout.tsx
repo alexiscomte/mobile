@@ -1,7 +1,6 @@
 // Données des écrans mises à jour sans nouvelle version (#162) : appliquées AVANT tout autre module de l'appli (premier import).
 import '@/maj/donnees';
-import * as Linking from 'expo-linking';
-import { DarkTheme, DefaultTheme, Stack, ThemeProvider, useRouter } from 'expo-router';
+import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import * as SystemUI from 'expo-system-ui';
@@ -10,16 +9,17 @@ import { AppState } from 'react-native';
 
 import { TEXTES } from '@/i18n';
 import { majArrierePlan } from '@/moteur/contenu';
-import { personnaliteDepuisUrl } from '@/nav';
 import { ProfilProvider, useProfil } from '@/profil';
 import { COULEURS, useCouleurs } from '@/theme';
 
 SplashScreen.preventAutoHideAsync();
 
+// Un écran ouvert par un lien garde les onglets dessous (bouton retour).
+export const unstable_settings = { anchor: '(tabs)' };
+
 
 function Pile() {
   const { pret, langue } = useProfil();
-  const router = useRouter();
   const T = TEXTES[langue];
   useEffect(() => { if (pret) SplashScreen.hideAsync(); }, [pret]);
   // tout le contenu est embarqué dans l'appli : le réseau ne sert qu'à la mise à jour, discrète, une fois par jour
@@ -29,18 +29,6 @@ function Pile() {
     const s = AppState.addEventListener('change', (e) => { if (e === 'active' && pret) majArrierePlan(langue); });
     return () => s.remove();
   }, [pret, langue]);
-  // Universal Links / App Links vers le module Personnalité & Couple (#duo=CODE / ?duo=CODE)
-  useEffect(() => {
-    if (!pret) return;
-    const ouvrirLien = (u: string | null) => {
-      if (!u) return;
-      const perso = personnaliteDepuisUrl(u);
-      if (perso) router.push({ pathname: '/personnalite', params: perso } as never);
-    };
-    Linking.getInitialURL().then(ouvrirLien).catch(() => undefined);
-    const sub = Linking.addEventListener('url', ({ url }) => ouvrirLien(url));
-    return () => sub.remove();
-  }, [pret, router]);
   if (!pret) return null;
   return (
     // en-têtes natifs (UINavigationBar) : titre au centre, retour avec le titre de l'écran précédent ou « Retour », balayage depuis le
