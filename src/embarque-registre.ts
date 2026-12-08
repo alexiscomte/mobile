@@ -1480,6 +1480,8 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/conseils-famille-adoption-6-800.webp": require("../assets/embarque/i/photos/conseils-famille-adoption-6-800.webp"),
   "i/photos/conseils-famille-adoption-7-800.webp": require("../assets/embarque/i/photos/conseils-famille-adoption-7-800.webp"),
   "i/photos/conseils-famille-adoption-8-800.webp": require("../assets/embarque/i/photos/conseils-famille-adoption-8-800.webp"),
+  "i/photos/conseils-famille-adoption-v20261207-1-800.webp": require("../assets/embarque/i/photos/conseils-famille-adoption-v20261207-1-800.webp"),
+  "i/photos/conseils-famille-adoption-v20261207-2-800.webp": require("../assets/embarque/i/photos/conseils-famille-adoption-v20261207-2-800.webp"),
   "i/photos/conseils-famille-devenir-parents-1-800.webp": require("../assets/embarque/i/photos/conseils-famille-devenir-parents-1-800.webp"),
   "i/photos/conseils-famille-devenir-parents-2-800.webp": require("../assets/embarque/i/photos/conseils-famille-devenir-parents-2-800.webp"),
   "i/photos/conseils-famille-formes-de-famille-1-800.webp": require("../assets/embarque/i/photos/conseils-famille-formes-de-famille-1-800.webp"),
@@ -1792,7 +1794,6 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/conseils-voyage-voyage-de-noces-2-800.webp": require("../assets/embarque/i/photos/conseils-voyage-voyage-de-noces-2-800.webp"),
   "i/photos/contact-1-800.webp": require("../assets/embarque/i/photos/contact-1-800.webp"),
   "i/photos/index-1-800.webp": require("../assets/embarque/i/photos/index-1-800.webp"),
-  "i/photos/perso-axes-apercu-800.webp": require("../assets/embarque/i/photos/perso-axes-apercu-800.webp"),
   "i/photos/perso-bie-facettes-800.webp": require("../assets/embarque/i/photos/perso-bie-facettes-800.webp"),
   "i/photos/perso-bie-limites-800.webp": require("../assets/embarque/i/photos/perso-bie-limites-800.webp"),
   "i/photos/perso-bie-photo-800.webp": require("../assets/embarque/i/photos/perso-bie-photo-800.webp"),
@@ -1806,7 +1807,6 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/perso-fam-explorateur-800.webp": require("../assets/embarque/i/photos/perso-fam-explorateur-800.webp"),
   "i/photos/perso-fam-refuge-800.webp": require("../assets/embarque/i/photos/perso-fam-refuge-800.webp"),
   "i/photos/perso-hero-duo-800.webp": require("../assets/embarque/i/photos/perso-hero-duo-800.webp"),
-  "i/photos/perso-hero-solo-800.webp": require("../assets/embarque/i/photos/perso-hero-solo-800.webp"),
   "i/photos/perso-met-confidentialite-800.webp": require("../assets/embarque/i/photos/perso-met-confidentialite-800.webp"),
   "i/photos/perso-met-continuum-800.webp": require("../assets/embarque/i/photos/perso-met-continuum-800.webp"),
   "i/photos/perso-met-photo-800.webp": require("../assets/embarque/i/photos/perso-met-photo-800.webp"),
@@ -1822,7 +1822,6 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/perso-por-photo-800.webp": require("../assets/embarque/i/photos/perso-por-photo-800.webp"),
   "i/photos/perso-pub-bilan-800.webp": require("../assets/embarque/i/photos/perso-pub-bilan-800.webp"),
   "i/photos/perso-pub-decouverte-800.webp": require("../assets/embarque/i/photos/perso-pub-decouverte-800.webp"),
-  "i/photos/perso-pub-familles-800.webp": require("../assets/embarque/i/photos/perso-pub-familles-800.webp"),
   "i/photos/perso-pub-terrasse-800.webp": require("../assets/embarque/i/photos/perso-pub-terrasse-800.webp"),
   "i/photos/perso-sta-alliee-800.webp": require("../assets/embarque/i/photos/perso-sta-alliee-800.webp"),
   "i/photos/perso-sta-facettes-800.webp": require("../assets/embarque/i/photos/perso-sta-facettes-800.webp"),
@@ -1902,6 +1901,9 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/sante-drogues-addictions-ecrans-histoire-d-un-diagnostic-2-800.webp": require("../assets/embarque/i/photos/sante-drogues-addictions-ecrans-histoire-d-un-diagnostic-2-800.webp"),
   "i/photos/sante-drogues-addictions-ecrans-histoire-d-un-diagnostic-3-800.webp": require("../assets/embarque/i/photos/sante-drogues-addictions-ecrans-histoire-d-un-diagnostic-3-800.webp"),
   "i/photos/sante-drogues-addictions-ecrans-histoire-d-un-diagnostic-4-800.webp": require("../assets/embarque/i/photos/sante-drogues-addictions-ecrans-histoire-d-un-diagnostic-4-800.webp"),
+  "i/photos/sante-drogues-addictions-ecrans-v20261206-1-800.webp": require("../assets/embarque/i/photos/sante-drogues-addictions-ecrans-v20261206-1-800.webp"),
+  "i/photos/sante-drogues-addictions-ecrans-v20261206-2-800.webp": require("../assets/embarque/i/photos/sante-drogues-addictions-ecrans-v20261206-2-800.webp"),
+  "i/photos/sante-drogues-addictions-ecrans-v20261206-3-800.webp": require("../assets/embarque/i/photos/sante-drogues-addictions-ecrans-v20261206-3-800.webp"),
   "i/photos/sante-drogues-alcool-1-800.webp": require("../assets/embarque/i/photos/sante-drogues-alcool-1-800.webp"),
   "i/photos/sante-drogues-alcool-2-800.webp": require("../assets/embarque/i/photos/sante-drogues-alcool-2-800.webp"),
   "i/photos/sante-drogues-amphetamines-1-800.webp": require("../assets/embarque/i/photos/sante-drogues-amphetamines-1-800.webp"),
@@ -3012,4 +3014,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-06T20:23:46Z";
+export const VERSION_EMBARQUEE = "2026-12-08T08:07:14Z";
