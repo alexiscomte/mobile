@@ -1895,6 +1895,10 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/sante-douleurs-rapports-1-800.webp": require("../assets/embarque/i/photos/sante-douleurs-rapports-1-800.webp"),
   "i/photos/sante-douleurs-rapports-2-800.webp": require("../assets/embarque/i/photos/sante-douleurs-rapports-2-800.webp"),
   "i/photos/sante-drogues-1-800.webp": require("../assets/embarque/i/photos/sante-drogues-1-800.webp"),
+  "i/photos/sante-drogues-addiction-couple-v20261208-1-800.webp": require("../assets/embarque/i/photos/sante-drogues-addiction-couple-v20261208-1-800.webp"),
+  "i/photos/sante-drogues-addiction-couple-v20261208-2-800.webp": require("../assets/embarque/i/photos/sante-drogues-addiction-couple-v20261208-2-800.webp"),
+  "i/photos/sante-drogues-addiction-couple-v20261208-3-800.webp": require("../assets/embarque/i/photos/sante-drogues-addiction-couple-v20261208-3-800.webp"),
+  "i/photos/sante-drogues-addiction-couple-v20261208-4-800.webp": require("../assets/embarque/i/photos/sante-drogues-addiction-couple-v20261208-4-800.webp"),
   "i/photos/sante-drogues-addictions-ecrans-1-800.webp": require("../assets/embarque/i/photos/sante-drogues-addictions-ecrans-1-800.webp"),
   "i/photos/sante-drogues-addictions-ecrans-2-800.webp": require("../assets/embarque/i/photos/sante-drogues-addictions-ecrans-2-800.webp"),
   "i/photos/sante-drogues-addictions-ecrans-histoire-d-un-diagnostic-1-800.webp": require("../assets/embarque/i/photos/sante-drogues-addictions-ecrans-histoire-d-un-diagnostic-1-800.webp"),
@@ -2455,6 +2459,7 @@ export const REGISTRE: Record<string, number> = {
   "i/vignettes/picto-256148fcef73.svg": require("../assets/embarque/i/vignettes/picto-256148fcef73.svg.dat"),
   "i/vignettes/picto-25eeb3f4ef29.svg": require("../assets/embarque/i/vignettes/picto-25eeb3f4ef29.svg.dat"),
   "i/vignettes/picto-267b996f7870.svg": require("../assets/embarque/i/vignettes/picto-267b996f7870.svg.dat"),
+  "i/vignettes/picto-26e908a095b0.svg": require("../assets/embarque/i/vignettes/picto-26e908a095b0.svg.dat"),
   "i/vignettes/picto-28267e09f48f.svg": require("../assets/embarque/i/vignettes/picto-28267e09f48f.svg.dat"),
   "i/vignettes/picto-28332de5eccb.svg": require("../assets/embarque/i/vignettes/picto-28332de5eccb.svg.dat"),
   "i/vignettes/picto-28b1a8f3a0a1.svg": require("../assets/embarque/i/vignettes/picto-28b1a8f3a0a1.svg.dat"),
@@ -2564,6 +2569,7 @@ export const REGISTRE: Record<string, number> = {
   "i/vignettes/picto-7e277a4524c1.svg": require("../assets/embarque/i/vignettes/picto-7e277a4524c1.svg.dat"),
   "i/vignettes/picto-7eb155953b65.svg": require("../assets/embarque/i/vignettes/picto-7eb155953b65.svg.dat"),
   "i/vignettes/picto-81a613849258.svg": require("../assets/embarque/i/vignettes/picto-81a613849258.svg.dat"),
+  "i/vignettes/picto-84013ae7036a.svg": require("../assets/embarque/i/vignettes/picto-84013ae7036a.svg.dat"),
   "i/vignettes/picto-84d7cd630731.svg": require("../assets/embarque/i/vignettes/picto-84d7cd630731.svg.dat"),
   "i/vignettes/picto-84f7adeac449.svg": require("../assets/embarque/i/vignettes/picto-84f7adeac449.svg.dat"),
   "i/vignettes/picto-8561176bdf27.svg": require("../assets/embarque/i/vignettes/picto-8561176bdf27.svg.dat"),
@@ -2579,6 +2585,7 @@ export const REGISTRE: Record<string, number> = {
   "i/vignettes/picto-8f22da795641.svg": require("../assets/embarque/i/vignettes/picto-8f22da795641.svg.dat"),
   "i/vignettes/picto-8fe1355fb1f1.svg": require("../assets/embarque/i/vignettes/picto-8fe1355fb1f1.svg.dat"),
   "i/vignettes/picto-90a2f3feb62a.svg": require("../assets/embarque/i/vignettes/picto-90a2f3feb62a.svg.dat"),
+  "i/vignettes/picto-90c69ef6f936.svg": require("../assets/embarque/i/vignettes/picto-90c69ef6f936.svg.dat"),
   "i/vignettes/picto-91b265c7619c.svg": require("../assets/embarque/i/vignettes/picto-91b265c7619c.svg.dat"),
   "i/vignettes/picto-920dc0d30d91.svg": require("../assets/embarque/i/vignettes/picto-920dc0d30d91.svg.dat"),
   "i/vignettes/picto-92bfa340ec7e.svg": require("../assets/embarque/i/vignettes/picto-92bfa340ec7e.svg.dat"),
@@ -2701,6 +2708,7 @@ export const REGISTRE: Record<string, number> = {
   "i/vignettes/picto-e9293ac5c122.svg": require("../assets/embarque/i/vignettes/picto-e9293ac5c122.svg.dat"),
   "i/vignettes/picto-e94271d1f8f7.svg": require("../assets/embarque/i/vignettes/picto-e94271d1f8f7.svg.dat"),
   "i/vignettes/picto-ea69f5a8eb6c.svg": require("../assets/embarque/i/vignettes/picto-ea69f5a8eb6c.svg.dat"),
+  "i/vignettes/picto-ea959e606b8f.svg": require("../assets/embarque/i/vignettes/picto-ea959e606b8f.svg.dat"),
   "i/vignettes/picto-ec342a134723.svg": require("../assets/embarque/i/vignettes/picto-ec342a134723.svg.dat"),
   "i/vignettes/picto-ec839640809a.svg": require("../assets/embarque/i/vignettes/picto-ec839640809a.svg.dat"),
   "i/vignettes/picto-ecd75690d329.svg": require("../assets/embarque/i/vignettes/picto-ecd75690d329.svg.dat"),
@@ -3014,4 +3022,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-08T08:07:14Z";
+export const VERSION_EMBARQUEE = "2026-12-08T16:38:58Z";
