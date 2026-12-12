@@ -2510,6 +2510,7 @@ export const REGISTRE: Record<string, number> = {
   "i/vignettes/picto-3d318ad059ff.svg": require("../assets/embarque/i/vignettes/picto-3d318ad059ff.svg.dat"),
   "i/vignettes/picto-3d57ba94f3cd.svg": require("../assets/embarque/i/vignettes/picto-3d57ba94f3cd.svg.dat"),
   "i/vignettes/picto-3d711da0f24f.svg": require("../assets/embarque/i/vignettes/picto-3d711da0f24f.svg.dat"),
+  "i/vignettes/picto-3e042cc9552d.svg": require("../assets/embarque/i/vignettes/picto-3e042cc9552d.svg.dat"),
   "i/vignettes/picto-3fb62f31784d.svg": require("../assets/embarque/i/vignettes/picto-3fb62f31784d.svg.dat"),
   "i/vignettes/picto-41da16b09e39.svg": require("../assets/embarque/i/vignettes/picto-41da16b09e39.svg.dat"),
   "i/vignettes/picto-423cf757eec0.svg": require("../assets/embarque/i/vignettes/picto-423cf757eec0.svg.dat"),
@@ -3049,4 +3050,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-12T01:46:01Z";
+export const VERSION_EMBARQUEE = "2026-12-12T01:57:11Z";
