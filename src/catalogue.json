@@ -719,49 +719,49 @@
   },
   "seTenirAJour": {
    "fr": {
-    "u": "fr/conseils/se-tenir-a-jour.html",
-    "t": "Se tenir à jour",
-    "d": "Actualités, réseaux sociaux et lettre d’information : tout ce qu’il faut pour suivre les nouveautés d’AffectionPlus et de nos sujets."
+    "u": "fr/veille/index.html",
+    "t": "Veille documentaire",
+    "d": "Veille documentaire AffectionPlus : études scientifiques vérifiées, veille IA, dossiers de fond, vidéos et comptes officiels."
    },
    "en": {
-    "u": "en/advice/stay-up-to-date.html",
-    "t": "Stay up to date",
-    "d": "News, social media and newsletter: everything you need to follow what is new on AffectionPlus and our topics."
+    "u": "en/watch/index.html",
+    "t": "Documentary watch",
+    "d": "AffectionPlus documentary watch: peer-reviewed studies, AI intelligence watch, in-depth dossiers, videos and official accounts."
    },
    "de": {
-    "u": "de/ratgeber/auf-dem-laufenden-bleiben.html",
-    "t": "Auf dem Laufenden bleiben",
-    "d": "Nachrichten, soziale Medien und Newsletter: alles, um Neues von AffectionPlus und zu unseren Themen zu verfolgen."
+    "u": "de/beobachtung/index.html",
+    "t": "Dokumentarische Beobachtung",
+    "d": "Dokumentarische Beobachtung von AffectionPlus: geprüfte Studien, KI-Beobachtung, Dossiers, Videos und offizielle Kanäle."
    },
    "es": {
-    "u": "es/consejos/mantenerse-al-dia.html",
-    "t": "Mantenerse al día",
-    "d": "Noticias, redes sociales y boletín: todo lo necesario para seguir las novedades de AffectionPlus y de nuestros temas."
+    "u": "es/vigilancia/index.html",
+    "t": "Vigilancia documental",
+    "d": "Vigilancia documental de AffectionPlus: estudios científicos verificados, vigilancia IA, dosieres, vídeos y cuentas oficiales."
    },
    "it": {
-    "u": "it/consigli/restare-aggiornati.html",
-    "t": "Restare aggiornati",
-    "d": "Notizie, social e newsletter: tutto ciò che serve per seguire le novità di AffectionPlus e dei nostri temi."
+    "u": "it/osservatorio/index.html",
+    "t": "Osservatorio documentale",
+    "d": "Osservatorio documentale di AffectionPlus: studi scientifici verificati, osservatorio IA, dossier, video e account ufficiali."
    },
    "pt": {
-    "u": "pt/conselhos/manter-se-atualizado.html",
-    "t": "Manter-se atualizado",
-    "d": "Notícias, redes sociais e newsletter: tudo o que precisa para acompanhar as novidades da AffectionPlus e dos nossos temas."
+    "u": "pt/vigilancia/index.html",
+    "t": "Vigilância documental",
+    "d": "Vigilância documental da AffectionPlus: estudos científicos verificados, vigilância IA, dossiês, vídeos e contas oficiais."
    },
    "nl": {
-    "u": "nl/advies/op-de-hoogte-blijven.html",
-    "t": "Op de hoogte blijven",
-    "d": "Nieuws, sociale media en nieuwsbrief: alles om het nieuws van AffectionPlus en onze onderwerpen te volgen."
+    "u": "nl/monitoring/index.html",
+    "t": "Documentaire monitoring",
+    "d": "Documentaire monitoring van AffectionPlus: wetenschappelijke studies, AI-monitoring, dossiers, video’s en officiële kanalen."
    },
    "pl": {
-    "u": "pl/porady/badz-na-biezaco.html",
-    "t": "Bądź na bieżąco",
-    "d": "Aktualności, media społecznościowe i newsletter: wszystko, by śledzić nowości AffectionPlus i naszych tematów."
+    "u": "pl/monitoring/index.html",
+    "t": "Monitoring dokumentacyjny",
+    "d": "Monitoring dokumentacyjny AffectionPlus: badania naukowe, monitoring AI, opracowania, filmy i oficjalne konta."
    },
    "tr": {
-    "u": "tr/tavsiyeler/guncel-kalin.html",
-    "t": "Güncel kalın",
-    "d": "Haberler, sosyal medya ve bülten: AffectionPlus’taki ve konularımızdaki yenilikleri takip etmek için ihtiyacınız olan her şey."
+    "u": "tr/izleme/index.html",
+    "t": "Belgesel izleme",
+    "d": "AffectionPlus belgesel izleme: doğrulanmış bilimsel çalışmalar, yapay zekâ izleme, dosyalar, videolar ve resmî hesaplar."
    }
   },
   "quiz": {
