@@ -1680,6 +1680,8 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/conseils-securite-arnaques-sites-anti-arnaque-4-800.webp": require("../assets/embarque/i/photos/conseils-securite-arnaques-sites-anti-arnaque-4-800.webp"),
   "i/photos/conseils-securite-arnaques-sites-anti-arnaque-5-800.webp": require("../assets/embarque/i/photos/conseils-securite-arnaques-sites-anti-arnaque-5-800.webp"),
   "i/photos/conseils-securite-arnaques-urgence-800.webp": require("../assets/embarque/i/photos/conseils-securite-arnaques-urgence-800.webp"),
+  "i/photos/conseils-securite-deepfake-appel-video-800.webp": require("../assets/embarque/i/photos/conseils-securite-deepfake-appel-video-800.webp"),
+  "i/photos/conseils-securite-deepfake-verification-800.webp": require("../assets/embarque/i/photos/conseils-securite-deepfake-verification-800.webp"),
   "i/photos/conseils-seduction-1-800.webp": require("../assets/embarque/i/photos/conseils-seduction-1-800.webp"),
   "i/photos/conseils-seduction-2-800.webp": require("../assets/embarque/i/photos/conseils-seduction-2-800.webp"),
   "i/photos/conseils-seduction-et-beaute-selon-les-cultures-1-800.webp": require("../assets/embarque/i/photos/conseils-seduction-et-beaute-selon-les-cultures-1-800.webp"),
@@ -2558,6 +2560,7 @@ export const REGISTRE: Record<string, number> = {
   "i/vignettes/picto-9cd25ee284f9.svg": require("../assets/embarque/i/vignettes/picto-9cd25ee284f9.svg.dat"),
   "i/vignettes/picto-9cf275173339.svg": require("../assets/embarque/i/vignettes/picto-9cf275173339.svg.dat"),
   "i/vignettes/picto-9d002c686e41.svg": require("../assets/embarque/i/vignettes/picto-9d002c686e41.svg.dat"),
+  "i/vignettes/picto-9eddc7b6bb3c.svg": require("../assets/embarque/i/vignettes/picto-9eddc7b6bb3c.svg.dat"),
   "i/vignettes/picto-9f32dd3851c4.svg": require("../assets/embarque/i/vignettes/picto-9f32dd3851c4.svg.dat"),
   "i/vignettes/picto-a007830c43ee.svg": require("../assets/embarque/i/vignettes/picto-a007830c43ee.svg.dat"),
   "i/vignettes/picto-a12f97817acd.svg": require("../assets/embarque/i/vignettes/picto-a12f97817acd.svg.dat"),
@@ -2973,4 +2976,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-13T22:51:27Z";
+export const VERSION_EMBARQUEE = "2026-12-13T23:00:34Z";
