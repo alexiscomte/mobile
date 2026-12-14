@@ -1167,7 +1167,17 @@ export const REGISTRE: Record<string, number> = {
   "i/img/preservatif/etape-10.gif": require("../assets/embarque/i/img/preservatif/etape-10.gif"),
   "i/img/preservatif/etape-11.gif": require("../assets/embarque/i/img/preservatif/etape-11.gif"),
   "i/img/preservatif/etape-12.gif": require("../assets/embarque/i/img/preservatif/etape-12.gif"),
-  "i/img/securite/fausse-annonce-3349460-floutee.webp": require("../assets/embarque/i/img/securite/fausse-annonce-3349460-floutee.webp"),
+  "i/img/securite/fausse-annonce-138-visage-floute.webp": require("../assets/embarque/i/img/securite/fausse-annonce-138-visage-floute.webp"),
+  "i/img/securite/fausse-annonce-3347723-visage-floute.webp": require("../assets/embarque/i/img/securite/fausse-annonce-3347723-visage-floute.webp"),
+  "i/img/securite/fausse-annonce-3348874-visage-floute.webp": require("../assets/embarque/i/img/securite/fausse-annonce-3348874-visage-floute.webp"),
+  "i/img/securite/fausse-annonce-3349176-visage-floute.webp": require("../assets/embarque/i/img/securite/fausse-annonce-3349176-visage-floute.webp"),
+  "i/img/securite/fausse-annonce-3349266-visage-floute.webp": require("../assets/embarque/i/img/securite/fausse-annonce-3349266-visage-floute.webp"),
+  "i/img/securite/fausse-annonce-3349331-visage-floute.webp": require("../assets/embarque/i/img/securite/fausse-annonce-3349331-visage-floute.webp"),
+  "i/img/securite/fausse-annonce-3349422-visage-floute.webp": require("../assets/embarque/i/img/securite/fausse-annonce-3349422-visage-floute.webp"),
+  "i/img/securite/fausse-annonce-3349469-visage-floute.webp": require("../assets/embarque/i/img/securite/fausse-annonce-3349469-visage-floute.webp"),
+  "i/img/securite/fausse-annonce-3349500-visage-floute.webp": require("../assets/embarque/i/img/securite/fausse-annonce-3349500-visage-floute.webp"),
+  "i/img/securite/fausse-annonce-3349508-visage-floute.webp": require("../assets/embarque/i/img/securite/fausse-annonce-3349508-visage-floute.webp"),
+  "i/img/securite/fausse-annonce-3349515-visage-floute.webp": require("../assets/embarque/i/img/securite/fausse-annonce-3349515-visage-floute.webp"),
   "i/noces/agate.webp": require("../assets/embarque/i/noces/agate.webp"),
   "i/noces/alabaster.webp": require("../assets/embarque/i/noces/alabaster.webp"),
   "i/noces/alexandrite.webp": require("../assets/embarque/i/noces/alexandrite.webp"),
@@ -2979,4 +2989,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-14T21:00:18Z";
+export const VERSION_EMBARQUEE = "2026-12-14T22:19:51Z";
