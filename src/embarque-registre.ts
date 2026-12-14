@@ -2397,6 +2397,7 @@ export const REGISTRE: Record<string, number> = {
   "i/vignettes/picto-1ee2749ea944.svg": require("../assets/embarque/i/vignettes/picto-1ee2749ea944.svg.dat"),
   "i/vignettes/picto-1f488868424a.svg": require("../assets/embarque/i/vignettes/picto-1f488868424a.svg.dat"),
   "i/vignettes/picto-1fcf74d0fe3e.svg": require("../assets/embarque/i/vignettes/picto-1fcf74d0fe3e.svg.dat"),
+  "i/vignettes/picto-21548b7e641f.svg": require("../assets/embarque/i/vignettes/picto-21548b7e641f.svg.dat"),
   "i/vignettes/picto-218551c887fa.svg": require("../assets/embarque/i/vignettes/picto-218551c887fa.svg.dat"),
   "i/vignettes/picto-235ee095974a.svg": require("../assets/embarque/i/vignettes/picto-235ee095974a.svg.dat"),
   "i/vignettes/picto-23cd49149aee.svg": require("../assets/embarque/i/vignettes/picto-23cd49149aee.svg.dat"),
@@ -2536,6 +2537,7 @@ export const REGISTRE: Record<string, number> = {
   "i/vignettes/picto-8aed2c91b32e.svg": require("../assets/embarque/i/vignettes/picto-8aed2c91b32e.svg.dat"),
   "i/vignettes/picto-8b1e387114d5.svg": require("../assets/embarque/i/vignettes/picto-8b1e387114d5.svg.dat"),
   "i/vignettes/picto-8d1235c84dcc.svg": require("../assets/embarque/i/vignettes/picto-8d1235c84dcc.svg.dat"),
+  "i/vignettes/picto-8d23698e8cac.svg": require("../assets/embarque/i/vignettes/picto-8d23698e8cac.svg.dat"),
   "i/vignettes/picto-8e29cbb12869.svg": require("../assets/embarque/i/vignettes/picto-8e29cbb12869.svg.dat"),
   "i/vignettes/picto-8f22da795641.svg": require("../assets/embarque/i/vignettes/picto-8f22da795641.svg.dat"),
   "i/vignettes/picto-8fe1355fb1f1.svg": require("../assets/embarque/i/vignettes/picto-8fe1355fb1f1.svg.dat"),
@@ -2977,4 +2979,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-14T19:07:52Z";
+export const VERSION_EMBARQUEE = "2026-12-14T21:00:18Z";
