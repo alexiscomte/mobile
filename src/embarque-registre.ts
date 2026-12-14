@@ -1167,6 +1167,7 @@ export const REGISTRE: Record<string, number> = {
   "i/img/preservatif/etape-10.gif": require("../assets/embarque/i/img/preservatif/etape-10.gif"),
   "i/img/preservatif/etape-11.gif": require("../assets/embarque/i/img/preservatif/etape-11.gif"),
   "i/img/preservatif/etape-12.gif": require("../assets/embarque/i/img/preservatif/etape-12.gif"),
+  "i/img/securite/fausse-annonce-3349460-floutee.webp": require("../assets/embarque/i/img/securite/fausse-annonce-3349460-floutee.webp"),
   "i/noces/agate.webp": require("../assets/embarque/i/noces/agate.webp"),
   "i/noces/alabaster.webp": require("../assets/embarque/i/noces/alabaster.webp"),
   "i/noces/alexandrite.webp": require("../assets/embarque/i/noces/alexandrite.webp"),
@@ -2976,4 +2977,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-13T23:29:43Z";
+export const VERSION_EMBARQUEE = "2026-12-14T19:07:52Z";
