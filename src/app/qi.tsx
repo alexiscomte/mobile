@@ -211,6 +211,16 @@ function Cloche({ qi, U, largeur }: { qi: number; U: Ui; largeur: number }) {
 /* ---------------------------------------------------------------- écran */
 type Etat = { s: number; items: ItemQi[]; r: number[]; t: number[]; i: number; debut: number; vu: number };
 
+/** Date du dernier résultat écrite dans la langue de l'écran (« 20 décembre 2026 »), jamais AAAA-MM-JJ ; date brute si Intl manque. */
+function dateLisible(iso: string, langue: string): string {
+  try {
+    const d = new Date(iso + 'T12:00:00');
+    return isNaN(d.getTime()) ? iso : d.toLocaleDateString(langue, { day: 'numeric', month: 'long', year: 'numeric' });
+  } catch {
+    return iso;
+  }
+}
+
 export default function EcranQi() {
   const { langue, compte } = useProfil();
   const c = useCouleurs();
@@ -377,7 +387,7 @@ export default function EcranQi() {
           <Text style={[F.texte, { color: c.texte }]}>{U.intro}</Text>
           {U.accueil_pts.map((p) => <Text key={p} style={[F.texte, { color: c.texte }]}>• {p}</Text>)}
           <Bouton titre={U.commencer} onPress={commencer} />
-          {gardee ? <Bouton secondaire titre={tpl(U.revoir, { qi: gardee.qi, date: gardee.d })} onPress={() => montrerResultat(gardee, false)} /> : null}
+          {gardee ? <Bouton secondaire titre={tpl(U.revoir, { qi: gardee.qi, date: dateLisible(gardee.d, langue) })} onPress={() => montrerResultat(gardee, false)} /> : null}
           <Note>{U.note}</Note>
         </>
       ) : null}
@@ -457,7 +467,7 @@ export default function EcranQi() {
                 {compte ? (
                   <>
                     <Bouton titre={prix ? U.acheter : U.indispo} disabled={occupe || !prix} onPress={acheter} />
-                    <Note>{prix ? U.mention : ACHAT_POSSIBLE ? U.hors : U.indispo}</Note>
+                    <Note>{prix ? U.mention : ACHAT_POSSIBLE ? U.plus_tard : U.indispo}</Note>
                     <Note>{U.mois}</Note>
                     <Bouton secondaire titre={U.restaurer} disabled={occupe || !ACHAT_POSSIBLE} onPress={restaurer} />
                   </>
