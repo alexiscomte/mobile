@@ -43,6 +43,7 @@ function Pile() {
       <Stack.Screen name="jeu2" options={{ title: '' }} />
       <Stack.Screen name="quiz" options={{ title: '' }} />
       <Stack.Screen name="personnalite" options={{ title: '' }} />
+      <Stack.Screen name="qi" options={{ title: '' }} />
       <Stack.Screen name="theme" options={{ title: '' }} />
       <Stack.Screen name="article" options={{ title: '' }} />
       <Stack.Screen name="chinois" options={{ title: '' }} />

@@ -1,8 +1,10 @@
 // Vue web d'une page du site en mode application : profil, favoris et compte injectés, retour du profil, des favoris et du compte tenus par le site,
 // liens externes ouverts dans le navigateur du téléphone, hors-ligne, barre de progression. Sur le web (aperçu), un iframe.
+import { useRouter } from 'expo-router';
 import React, { useCallback, useRef, useState } from 'react';
 import { ActivityIndicator, Linking, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import { WebView, type WebViewMessageEvent, type WebViewNavigation } from 'react-native-webview';
+import { qiDepuisUrl } from '../nav';
 import { adopterCompte, memeProprioPage, proprioLocal, proprioLocalAdresse } from '../compte';
 import { TEXTES } from '../i18n';
 import { profilPourSite, useProfil } from '../profil';
@@ -26,6 +28,7 @@ const APRES: Record<string, string> = {
 export const VueSite = React.forwardRef<VueSiteRef, Props>(function VueSite({ url, apres, onTitre, onNavigation }, ref) {
   const { profil, favoris, compte, langue, fusionnerProfil, setFavoris } = useProfil();
   const T = TEXTES[langue];
+  const router = useRouter();
   const web = useRef<WebView>(null);
   const peutRevenir = useRef(false);
   const [chargement, setChargement] = useState(true);
@@ -87,6 +90,8 @@ export const VueSite = React.forwardRef<VueSiteRef, Props>(function VueSite({ ur
           onError={() => { setChargement(false); setErreur(true); }}
           onShouldStartLoadWithRequest={(req) => {
             if (estExterne(req.url)) { Linking.openURL(req.url).catch(() => undefined); return false; }
+            // page du test de QI (lien du comparatif, du hub…) : l'écran natif de l'appli, jamais la page web et son paiement du site
+            if (qiDepuisUrl(req.url) === 'test' && qiDepuisUrl(url) !== 'test') { router.push('/qi' as never); return false; }
             return true;
           }}
           allowsBackForwardNavigationGestures

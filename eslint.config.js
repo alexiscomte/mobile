@@ -5,7 +5,8 @@ const expoConfig = require('eslint-config-expo/flat');
 module.exports = defineConfig([
   expoConfig,
   {
-    ignores: ['dist/*'],
+    // src/qi/qi_gen.js : copie conforme du générateur du site (ES5), jamais retouchée pour le style
+    ignores: ['dist/*', 'src/qi/qi_gen.js'],
   },
   {
     // Copies générées des moteurs du site : conserver leur syntaxe d'origine.

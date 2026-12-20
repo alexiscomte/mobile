@@ -15,8 +15,9 @@ import { CHINOIS, TUILES, VIGNETTES, type Img } from '@/images';
 import type { Connexion } from '@/connexions-api';
 import { paysParCode } from '@/moteur/lieux';
 import ui from '@/moteur/ui.json';
-import { ouvrir } from '@/nav';
+import { cheminQi, ouvrir } from '@/nav';
 import { useProfil } from '@/profil';
+import qiJson from '@/qi/qi.json';
 import { url } from '@/site';
 import { COULEURS } from '@/theme';
 
@@ -49,6 +50,7 @@ const CIBLES: Record<string, { route?: string; params?: Record<string, string>; 
   'signe-chinois': { route: '/chinois', sf: 'hare.fill', image: CHINOIS[4] },
   lune: { route: '/lune', sf: 'moon.fill', image: VIGNETTES.lune },
   personnalite: { route: '/personnalite', sf: 'person.crop.circle.badge.checkmark' },
+  qi: { route: '/qi', sf: 'brain.head.profile' },
   maternite: { route: '/maternite', sf: 'cross.case.fill', image: VIGNETTES.maternite },
   distance: { route: '/distance', sf: 'globe', image: VIGNETTES.distance },
   compteur: { route: '/compteur', sf: 'heart.circle.fill', image: VIGNETTES.compteur },
@@ -59,6 +61,18 @@ const CIBLES: Record<string, { route?: string; params?: Record<string, string>; 
   compat: { route: '/mes-compat', sf: 'heart.text.square.fill', image: VIGNETTES['amour-signes'] },
   connexions: { route: '/connexions', sf: 'clock.arrow.circlepath' },                        // toujours affichée : l'écran invite à se connecter
 };
+/** Carte du test de QI (20/12/2026) : écran natif de l'appli, rangé après les cartes de la personnalité (la page « Mes outils » du site ne l'a pas). */
+const LANGUES_QI = Object.keys((qiJson as { langues: Record<string, unknown> }).langues) as (keyof typeof qiJson.langues)[];
+const CARTE_QI: CarteEspace = {
+  c: 'qi',
+  u: Object.fromEntries(LANGUES_QI.map((lg) => [lg, cheminQi(lg)])),
+  t: Object.fromEntries(LANGUES_QI.map((lg) => [lg, qiJson.langues[lg].ui.titre])),
+};
+function avecQi(cartes: CarteEspace[]): CarteEspace[] {
+  if (cartes.some((k) => k.c === 'qi')) return cartes;
+  const i = cartes.reduce((n, k, j) => (k.c.startsWith('personnalite') ? j + 1 : n), 0);
+  return [...cartes.slice(0, i), CARTE_QI, ...cartes.slice(i)];
+}
 /** Cartes retirées de l'appli (messagerie interne supprimée le 14/10/2026) : jamais affichées, même si ui.json les contient encore. */
 const SANS = new Set(['messages']);
 
@@ -85,7 +99,7 @@ export function PageOutils() {
           </View>
         ) : null}
         {GROUPES.map((g) => {
-          const cartes = (CARTES_ESPACE[g] || []).filter((k) => !!k.u[langue] && !SANS.has(k.c));
+          const cartes = (g === 'outils' ? avecQi(CARTES_ESPACE[g] || []) : CARTES_ESPACE[g] || []).filter((k) => !!k.u[langue] && !SANS.has(k.c));
           if (!cartes.length) return null;
           const titre = (P as Record<string, string | undefined>)['h2_' + g];
           return (

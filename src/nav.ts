@@ -3,7 +3,7 @@ import type { useRouter } from 'expo-router';
 
 import { choixDepuisUrl } from './moteur/comparateur';
 import type { Langue } from './i18n';
-import { page, SITE, urlPage, type Cle } from './site';
+import { page, SITE, url, urlPage, type Cle } from './site';
 
 type Router = ReturnType<typeof useRouter>;
 
@@ -68,9 +68,48 @@ export function personnaliteDepuisUrl(u: string): ChoixPersonnalite | null {
   }
 }
 
+/** Test de QI (20/12/2026) : page du test (écran natif /qi de l'appli) et comparatif des tests payants (page web seule : app_contenu.py l'exclut
+ *  du contenu embarqué, comme la page du test). Chemins de outils/gen/qi.py (SECTION, TEST, ETUDE). */
+const PAGES_QI: Record<Langue, [string, string, string]> = {
+  fr: ['se-connaitre', 'test-de-qi', 'tests-de-qi-payants-comparatif'],
+  en: ['know-yourself', 'iq-test', 'paid-iq-tests-compared'],
+  de: ['selbsterkenntnis', 'iq-test', 'kostenpflichtige-iq-tests-im-vergleich'],
+  es: ['conocerse', 'test-de-ci', 'tests-de-ci-de-pago-comparativa'],
+  it: ['conoscersi', 'test-del-qi', 'test-del-qi-a-pagamento-confronto'],
+  pt: ['conhecer-se', 'teste-de-qi', 'testes-de-qi-pagos-comparados'],
+  nl: ['jezelf-kennen', 'iq-test', 'betaalde-iq-tests-vergeleken'],
+  pl: ['poznaj-siebie', 'test-iq', 'platne-testy-iq-porownanie'],
+  tr: ['kendini-tani', 'iq-testi', 'ucretli-iq-testleri-karsilastirmasi'],
+};
+
+/** 'test' : page du test de QI ; 'etude' : comparatif des tests payants ; null : autre page. Accepte une URL du site ou un chemin « fr/… ». */
+export function qiDepuisUrl(u: string): 'test' | 'etude' | null {
+  try {
+    const p = new URL(u, SITE);
+    if (p.origin !== 'https://affectionplus.com') return null;
+    const segs = p.pathname.replace(/^\/+/, '').split('/');
+    const d = PAGES_QI[segs[0] as Langue];
+    if (!d || segs.length !== 3 || segs[1] !== d[0]) return null;
+    const nom = segs[2].replace(/\.html$/, '');
+    return nom === d[1] ? 'test' : nom === d[2] ? 'etude' : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Chemin de la page du test de QI dans une langue (« fr/se-connaitre/test-de-qi.html »). */
+export function cheminQi(lg: string): string {
+  const d = PAGES_QI[lg as Langue] || PAGES_QI.fr;
+  return `${lg in PAGES_QI ? lg : 'fr'}/${d[0]}/${d[1]}.html`;
+}
+
+/** Adresse de la page du site en mode application (vue web), pour un chemin « fr/… » ou une URL du site. */
+const enLigneQi = (u: string) => url(new URL(u, SITE).pathname.replace(/^\/+/, ''));
+
 export function ouvrir(router: Router, url: string, titre: string, apres?: string) {
   const perso = personnaliteDepuisUrl(url);
   if (perso) { router.push({ pathname: '/personnalite', params: perso } as never); return; }
+  if (qiDepuisUrl(url) === 'test') { router.push('/qi' as never); return; }
   const comparaison = choixDepuisUrl(url);
   if (comparaison) { router.push({ pathname: '/comparateur', params: comparaison }); return; }
   router.push({ pathname: '/page', params: { url, titre, ...(apres ? { apres } : {}) } });
@@ -94,6 +133,9 @@ export function resoudre(base: string, rel: string): string {
 export function ouvrirArticle(router: Router, u: string) {
   const perso = personnaliteDepuisUrl(u);
   if (perso) { router.push({ pathname: '/personnalite', params: perso } as never); return; }
+  const qi = qiDepuisUrl(u);
+  if (qi === 'test') { router.push('/qi' as never); return; }
+  if (qi === 'etude') { router.push({ pathname: '/page', params: { url: enLigneQi(u), titre: '' } }); return; }
   const comparaison = choixDepuisUrl(u);
   if (comparaison) { router.push({ pathname: '/comparateur', params: comparaison }); return; }
   router.push({ pathname: '/article', params: { u } });

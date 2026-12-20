@@ -25,7 +25,7 @@ import { TEXTES5 } from '@/i18n5';
 import { dossiersDeLaPage } from '@/dossiers-api';
 import { TEXTES9 } from '@/i18n9';
 import { ancreDe, ancreRedirigee, article, cheminDe, type Article } from '@/moteur/contenu';
-import { ouvrir } from '@/nav';
+import { ouvrir, qiDepuisUrl } from '@/nav';
 import { choixDepuisUrl } from '@/moteur/comparateur';
 import { useProfil } from '@/profil';
 import sondages from '@/moteur/sondages.json';
@@ -50,7 +50,12 @@ const BLOCS_ANCRE = ['section', 'h2', 'h3', 'h4', 'nav', 'details', 'p', 'ol', '
 export default function EcranArticle() {
   const { u } = useLocalSearchParams<{ u: string }>();
   const choix = choixDepuisUrl(u || '');
-  return choix ? <Redirect href={{ pathname: '/comparateur', params: choix }} /> : <AffichageArticle />;
+  if (choix) return <Redirect href={{ pathname: '/comparateur', params: choix }} />;
+  // test de QI (20/12/2026) : la page du test ouvre l'écran natif ; le comparatif des tests payants, page web seule, la vue web
+  const qi = qiDepuisUrl(u || '');
+  if (qi === 'test') return <Redirect href={'/qi' as never} />;
+  if (qi === 'etude') return <Redirect href={{ pathname: '/page', params: { url: url(String(u).split('#')[0]), titre: '' } }} />;
+  return <AffichageArticle />;
 }
 
 function AffichageArticle() {

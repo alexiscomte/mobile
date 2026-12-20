@@ -26,6 +26,21 @@
       "productID": "com.affectionplus.app.dossier.unite",
       "referenceName": "Dossier documentaire",
       "type": "Consumable"
+    },
+    {
+      "displayPrice": "12.00",
+      "familyShareable": false,
+      "internalID": "6831067712",
+      "localizations": [
+        {
+          "description": "Profil par domaine, correction et attestation",
+          "displayName": "Rapport détaillé du test de QI",
+          "locale": "fr_FR"
+        }
+      ],
+      "productID": "com.affectionplus.app.qi",
+      "referenceName": "Rapport detaille test de QI",
+      "type": "NonConsumable"
     }
   ],
   "settings": {
