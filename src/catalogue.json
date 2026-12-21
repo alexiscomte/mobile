@@ -8,7 +8,9 @@
   "pt",
   "nl",
   "pl",
-  "tr"
+  "tr",
+  "uk",
+  "mg"
  ],
  "site": "https://affectionplus.com/",
  "pages": {
@@ -57,6 +59,16 @@
     "u": "tr/index.html",
     "t": "AffectionPlus'a hoş geldiniz",
     "d": "İki kişilik hayat evre evre anlatılıyor, Türkçe ve Türkiye ile Türklerin yaşadığı ülkeler için: biriyle tanışmak, birlikte yaşamak, evlenmek, aile kurmak, ayrılmak — sağlıkla, cinsellikle, her ülkenin"
+   },
+   "uk": {
+    "u": "uk/index.html",
+    "t": "Ласкаво просимо на AffectionPlus",
+    "d": "AffectionPlus супроводжує життя в парі етап за етапом: знайомство, спільне проживання, шлюб, створення сім’ї, розставання"
+   },
+   "mg": {
+    "u": "mg/index.html",
+    "t": "Tonga soa eto amin'ny AffectionPlus",
+    "d": "Manaraka ny fiainam-pivady isaky ny dingana ny AffectionPlus: fihaonana, fiarahana mipetraka, fanambadiana, fanorenana fianakaviana, fisarahana"
    }
   },
   "maSituation": {
@@ -104,6 +116,16 @@
     "u": "tr/durumum.html",
     "t": "Durumum",
     "d": "Yirmi kadar somut durum — bir uygulamaya ilk kayıttan boşanmaya — ve her biri için yanıt veren sitenin sayfaları."
+   },
+   "uk": {
+    "u": "uk/moia-sytuatsiia.html",
+    "t": "Моя ситуація",
+    "d": "Близько двадцяти конкретних життєвих ситуацій — від першої реєстрації в застосунку до втрати партнера — і для кожної з них добірка сторінок із відповідями."
+   },
+   "mg": {
+    "u": "mg/ny-toe-javatra-misy-ahy.html",
+    "t": "Ny zava-misy iainako",
+    "d": "Toe-javatra mivaingana manodidina ny roapolo — manomboka amin'ny fisoratana anarana voalohany amin'ny fampiharana iray ka hatramin'ny fahafatesan'ny vady na olon-tiana — ary ho an'ny tsirairay, ireo p"
    }
   },
   "horoscope": {
@@ -151,6 +173,16 @@
     "u": "tr/astroloji/gunluk-burc-yorumu.html",
     "t": "Günlük burç yorumum (zodyak ve Çin burcu)",
     "d": "12 burç için ücretsiz günlük burç yorumları, her sabah Ay ve gezegenlerin gerçek konumlarından hesaplanır: aşk, enerji, tavsiye ve Çin burçları."
+   },
+   "uk": {
+    "u": "uk/astrolohiia/horoskop-na-den.html",
+    "t": "Мій гороскоп на сьогодні (зодіакальний і китайський)",
+    "d": "Безкоштовний щоденний гороскоп для всіх 12 знаків зодіаку, складений щоранку за реальним положенням Місяця та планет: кохання, енергія, порада, а також китайський гороскоп."
+   },
+   "mg": {
+    "u": "mg/fanandroana/horoskopy-isan-andro.html",
+    "t": "Ny horôskôpiko anio (zodiaka sy eva sinoa)",
+    "d": "Horôskôpy isan'andro maimaim-poana ho an'ny evan'ny zodiaka 12, kajiana isa-maraina avy amin'ny tena toeran'ny Volana sy ny planeta: fitiavana, hery, torohevitra, miampy ny eva sinoa."
    }
   },
   "themeAstral": {
@@ -198,6 +230,16 @@
     "u": "tr/astroloji/dogum-haritasi.html",
     "t": "Doğum haritası",
     "d": "Doğum tarihi, saati ve yeriyle doğum haritanızı ve yükselen burcunuzu ücretsiz hesaplayın: gezegenler, evler, açılar ve her birinin okuması."
+   },
+   "uk": {
+    "u": "uk/astrolohiia/natalna-karta.html",
+    "t": "Як читати натальну карту",
+    "d": "Розрахуйте свою натальну карту безплатно: планети, асцендент, доми та аспекти за датою, часом і місцем народження з тлумаченням кожного елемента."
+   },
+   "mg": {
+    "u": "mg/fanandroana/sarintany-nahaterahana.html",
+    "t": "Famakiana sarintany astraly",
+    "d": "Kajio maimaim-poana ny sarintany astralinao: planeta, ascendant, trano ary zoro astraly avy amin’ny daty, ora ary toerana nahaterahanao, miaraka amin’ny fanazavana ny singa tsirairay."
    }
   },
   "compat": {
@@ -245,6 +287,16 @@
     "u": "tr/kendini-tani/ask-uyumu.html",
     "t": "Aşk uyumu",
     "d": "İki ad ve iki doğum tarihi girin: burca, Çin burcuna, bioritimlere, numerolojiye ve yaşam yoluna göre aşk uyumu, her okuma açıklamasıyla."
+   },
+   "uk": {
+    "u": "uk/piznai-sebe/sumisnist-u-kokhanni.html",
+    "t": "Сумісність у коханні: повний тест",
+    "d": "Введіть два імені та дві дати народження: сумісність за знаком зодіаку, східним гороскопом, біоритмами, нумерологією та числом життєвого шляху — із поясненням кожного результату."
+   },
+   "mg": {
+    "u": "mg/fahafantarana-ny-tena/fifanarahana-am-pitiavana.html",
+    "t": "Fifankahazoana ara-pitiavana: ny fitsapana feno",
+    "d": "Ampidiro ny fanampin'anarana roa sy ny daty nahaterahana roa: fifankahazoana araka ny famantarana astrolojika, ny famantarana sinoa, ny biorhythme, ny numerolojia ary ny lalan'ny fiainana, miaraka ami"
    }
   },
   "biorythme": {
@@ -292,6 +344,16 @@
     "u": "tr/astroloji/bioritim.html",
     "t": "Bioritimler",
     "d": "Bioritim kuramı — doğumdan başlayan üç döngü: fiziksel, duygusal ve zihinsel —, nasıl hesaplandıkları ve çalışmaların bulduğu: hiçbir şey."
+   },
+   "uk": {
+    "u": "uk/astrolohiia/biorytmy.html",
+    "t": "Біоритми",
+    "d": "Фізичний, емоційний та інтелектуальний цикли — і що показали дослідження."
+   },
+   "mg": {
+    "u": "mg/fanandroana/gadona-biolojika.html",
+    "t": "Gadona biolojika",
+    "d": "Tsingerina ara-batana, ara-pihetseham-po ary ara-tsaina — ary izay hitan'ny fikarohana."
    }
   },
   "signeChinois": {
@@ -339,6 +401,16 @@
     "u": "tr/astroloji/cin-burclari.html",
     "t": "Çin burçları",
     "d": "Çin burçlarının on iki hayvanı ve yılları, onları renklendiren beş element, yakınlıklar — üçgenler ve gizli dostlar — ve geleneğe göre çatışmalar."
+   },
+   "uk": {
+    "u": "uk/astrolohiia/kytaiskyi-zodiak.html",
+    "t": "Китайська астрологія",
+    "d": "Визначте свій китайський знак за датою народження (місячний рік починається наприкінці січня або в лютому) та дізнайтеся про 12 тварин і п’ять стихій."
+   },
+   "mg": {
+    "u": "mg/fanandroana/zodiaka-sinoa.html",
+    "t": "Fanandroana sinoa",
+    "d": "Fantaro ny famantarana sinoa anao avy amin'ny daty nahaterahanao (ny taona manaraka ny volana dia manomboka amin'ny faran'ny volana Janoary na Febroary), avy eo vakio ny momba ireo biby 12 sy ireo sin"
    }
   },
   "amourSignes": {
@@ -386,6 +458,16 @@
     "u": "tr/astroloji/burca-gore-ask.html",
     "t": "Burca göre aşk",
     "d": "Astroloji geleneğinin on iki burcun her birinin sevme biçimini nasıl anlattığı, element element: ateş, toprak, hava, su."
+   },
+   "uk": {
+    "u": "uk/astrolohiia/kokhannia-za-znakamy-zodiaku.html",
+    "t": "Кохання за знаками зодіаку",
+    "d": "Кохання за дванадцятьма знаками зодіаку: очікування, точки тертя, зваблення та розставання в астрологічній традиції."
+   },
+   "mg": {
+    "u": "mg/fanandroana/fitiavana-isaky-ny-zodiaka.html",
+    "t": "Ny fitiavana, isaky ny zodiaka",
+    "d": "Ny fitiavana araka ireo famantarana roa ambin'ny folo ao amin'ny zodiaka: ny andrasana, ny fototry ny fifandonana, ny fomba fambaboana ary ny fisarahana, araka ny fomban'ny fanandroana."
    }
   },
   "lune": {
@@ -433,6 +515,16 @@
     "u": "tr/astroloji/ay-donguleri.html",
     "t": "Ay'ın döngüleri",
     "d": "Ay evreleri, geleneksel simgesellik, Kara Ay — ve bilimin gerçekten ölçtüğü. Tarayıcınızda hesaplanan bugünkü evreyle."
+   },
+   "uk": {
+    "u": "uk/astrolohiia/misiachni-tsykly.html",
+    "t": "Місячні цикли",
+    "d": "Фази Місяця, традиційна символіка та те, що насправді виміряла наука."
+   },
+   "mg": {
+    "u": "mg/fanandroana/dingan-ny-volana.html",
+    "t": "Tsingerin'ny Volana",
+    "d": "Ireo fizaram-bolana, ny hevitra ara-tandindona araka ny lovantsofina, ary izay tena norefesin'ny siansa."
    }
   },
   "tarot": {
@@ -480,6 +572,16 @@
     "u": "tr/astroloji/tarot.html",
     "t": "Tarot",
     "d": "Tarot nereden gelir — on beşinci yüzyıldan bir İtalyan kart oyunu —, bir aşk sorusunda yirmi iki büyük arkana ne söyler, en basit açılımlar ve öngördüğüne inanmadan onu bir ayna gibi nasıl kullanırsın"
+   },
+   "uk": {
+    "u": "uk/astrolohiia/taro.html",
+    "t": "Таро",
+    "d": "Походження таро, старші та молодші аркани та як побудовані розклади."
+   },
+   "mg": {
+    "u": "mg/fanandroana/tarot.html",
+    "t": "Tarot",
+    "d": "Ny niandohan’ny tarô, ny arkana lehibe sy kely, ary ny fizotry ny fisintonana karatra."
    }
   },
   "astrologie": {
@@ -527,6 +629,16 @@
     "u": "tr/astroloji/index.html",
     "t": "Astroloji",
     "d": "On iki burç ve tarihleri, burçlar arası uyum, burca göre aşk, doğum haritası ve yükselen, Ay ve Venüs, Çin burçları, tarot ve bioritimler — bir bilim olarak değil, bir gelenek olarak sunulmuştur."
+   },
+   "uk": {
+    "u": "uk/astrolohiia/index.html",
+    "t": "Астрологія",
+    "d": "Знаки зодіаку, асцендент, любовна сумісність, таро, нумерологія та натальні карти."
+   },
+   "mg": {
+    "u": "mg/fanandroana/index.html",
+    "t": "Astrolojia",
+    "d": "Famantarana ny zodiaka, ascendant, fifanarahana ara-pitiavana, tarot, nomerolojia ary sarin-danitra nahaterahana."
    }
   },
   "jeux": {
@@ -574,6 +686,16 @@
     "u": "tr/oyunlar/index.html",
     "t": "Oyunlar",
     "d": "AffectionPlus oyunları: birlikte oynayın (Birbirimizi ne kadar tanıyoruz?), çiftler için günün sorusu, okur anketleri, testler. Ücretsiz, üyeliksiz."
+   },
+   "uk": {
+    "u": "uk/ihry/index.html",
+    "t": "Ігри",
+    "d": "Ігри AffectionPlus: грайте вдвох («Наскільки добре ми знаємо одне одного?»), запитання дня для пар, опитування читачів, вікторини й тести. Безплатно та без реєстрації."
+   },
+   "mg": {
+    "u": "mg/lalao/index.html",
+    "t": "Lalao",
+    "d": "Lalao AffectionPlus: miara-milalao (Hatraiza no ifankafantarantsika?), ny fanontaniana anio ho an'ny mpifankatia, fitsapan-kevitry ny mpamaky, quiz ary fitsapana. Maimaim-poana, tsy mila fisoratana an"
    }
   },
   "jeu2": {
@@ -621,6 +743,16 @@
     "u": "tr/kendini-tani/birbirimizi-ne-kadar-taniyoruz.html",
     "t": "Birbirimizi ne kadar tanıyoruz?",
     "d": "Ücretsiz, üyeliksiz iki kişilik oyun: sizinle ilgili on beş soru, ardından partnerinizin cevaplarını tahmin edin. Bağlantıyı gönderin ve sonuçları karşılaştırın."
+   },
+   "uk": {
+    "u": "uk/piznai-sebe/naskilky-dobre-my-znaiemo-odne-odnoho.html",
+    "t": "Наскільки добре ми знаємо одне одного?",
+    "d": "Безплатна гра для двох без реєстрації: п’ятнадцять запитань про вас, а потім спроба вгадати відповіді партнера. Надішліть йому посилання та порівняйте результати."
+   },
+   "mg": {
+    "u": "mg/fahafantarana-ny-tena/tena-mifankahalala-ve-isika.html",
+    "t": "Mifankahalala tsara ve isika?",
+    "d": "Lalao maimaim-poana ho an'olona roa tsy mila fisoratana anarana: fanontaniana dimy ambin'ny folo momba anao, avy eo fantaro ny valin-tenin'ny olon-tianao. Alefaso aminy ny rohy ary ampitahao ny valin'"
    }
   },
   "qdj": {
@@ -668,6 +800,16 @@
     "u": "tr/oyunlar/gunun-sorusu.html",
     "t": "Çiftler için günün sorusu",
     "d": "Her gün birbirinize soracağınız yeni bir soru ve birlikte yapacağınız küçük bir görev. Ücretsiz, üyeliksiz; seriniz cihazınızda kalır."
+   },
+   "uk": {
+    "u": "uk/ihry/pytannia-dnia.html",
+    "t": "Питання дня для пар",
+    "d": "Щодня — нове запитання одне одному й невелике завдання, яке можна виконати разом. Безплатно та без реєстрації; ваша серія зберігається на вашому пристрої."
+   },
+   "mg": {
+    "u": "mg/lalao/fanontaniana-anio.html",
+    "t": "Ny fanontanian'ny andro ho an'ny mpifankatia",
+    "d": "Isan'andro, fanontaniana vaovao hifampanontaniana sy fanamby kely hatao miaraka. Maimaim-poana, tsy mila fisoratana anarana; mijanona ao amin'ny fitaovanao ihany ny isan'ny andro nifanesy vitanao."
    }
   },
   "sondages": {
@@ -715,6 +857,16 @@
     "u": "tr/oyunlar/anketler.html",
     "t": "Anketler",
     "d": "AffectionPlus “Ya siz?” anketlerinin tamamı ve canlı sonuçları: kıskançlık, para, aldatma, internetten tanışma, arzu, birlikte yaşam — tüm okurlar için ve sitenin diline göre."
+   },
+   "uk": {
+    "u": "uk/ihry/opytuvannia.html",
+    "t": "Опитування",
+    "d": "Усі опитування AffectionPlus «А як у вас?» та їхні результати наживо: ревнощі, гроші, зрада, онлайн-знайомства, потяг, спільне життя — для всіх читачів і за мовою сайту."
+   },
+   "mg": {
+    "u": "mg/lalao/fitsapan-kevitra.html",
+    "t": "Ny fitsapan-kevitra",
+    "d": "Ireo fitsapan-kevitra rehetra hoe «Ary ianao?» ao amin'ny AffectionPlus sy ny vokany mivantana: fialonana, vola, fampirafesana, fihaonana an-tserasera, faniriana, fiaraha-monina — ho an'ny mpamaky reh"
    }
   },
   "seTenirAJour": {
@@ -762,6 +914,16 @@
     "u": "tr/izleme/index.html",
     "t": "Belgesel izleme",
     "d": "AffectionPlus belgesel izleme: doğrulanmış bilimsel çalışmalar, yapay zekâ izleme, dosyalar, videolar ve resmî hesaplar."
+   },
+   "uk": {
+    "u": "uk/monitorynh/index.html",
+    "t": "Документальний моніторинг",
+    "d": "Документальний моніторинг AffectionPlus: рецензовані дослідження, ШІ-моніторинг, ґрунтовні досьє, відео та офіційні джерела."
+   },
+   "mg": {
+    "u": "mg/fanaraha-maso/index.html",
+    "t": "Fanaraha-maso ara-tahirin-kevitra",
+    "d": "Fanaraha-maso ara-tahirin-kevitra AffectionPlus : fanadihadiana nodinihin'ny manam-pahaizana, fanaraha-maso momba ny IA, dosie lalina, horonan-tsary ary kaonty ofisialy."
    }
   },
   "quiz": {
@@ -809,6 +971,16 @@
     "u": "tr/tavsiyeler/testler-ve-araclar.html",
     "t": "Testler ve araçlar",
     "d": "AffectionPlus'ın bütün testleri ve araçları: bilgi testleri, puanlarım, aşk uyumu, bağlanma stili, sağlam ilişki, günlük burç yorumu, doğum haritası, bioritimler, iki şehir arası uzaklık."
+   },
+   "uk": {
+    "u": "uk/porady/testy-ta-instrumenty.html",
+    "t": "Вікторини, тести та інструменти",
+    "d": "Усі вікторини, тести та інструменти AffectionPlus: вікторини на знання, мої результати, сумісність у коханні, тип прив’язаності, міцна пара, калькулятор овуляції, календар опіки, лічильник стосунків, "
+   },
+   "mg": {
+    "u": "mg/torohevitra/fitsapana-sy-fitaovana.html",
+    "t": "Kilalao fanontaniana, fitsapana ary fitaovana",
+    "d": "Ny kilalao famantarana, ny fitsapana ary ny fitaovana rehetra ao amin'ny AffectionPlus: kilalao fahalalana, ny isako, fifanarahana ara-pitiavana, fomba fifamatorana, mpivady mafy orina, mpanao kajy ny"
    }
   },
   "tests": {
@@ -856,6 +1028,16 @@
     "u": "tr/tavsiyeler/bilginizi-test-edin.html",
     "t": "Bilginizi test edin",
     "d": "AffectionPlus'ın testleri ve anketleri: tanışma, birlikte yaşam, aile, sağlık ve cinsellik üzerine beş büyük test, cinsel yolla bulaşan enfeksiyonlar hakkında doğru mu yanlış mı, ve puan vermeyen ama "
+   },
+   "uk": {
+    "u": "uk/porady/perevirte-svoi-znannia.html",
+    "t": "Перевірте свої знання",
+    "d": "Вікторини й опитувальники на AffectionPlus: сімейне право в різних країнах, інфекції, що передаються статевим шляхом, контрацепція, тестування, розлучення."
+   },
+   "mg": {
+    "u": "mg/torohevitra/tsapao-ny-fahalalanao.html",
+    "t": "Tsapao ny fahalalanao",
+    "d": "Ireo quiz sy fanontaniana ao amin’ny AffectionPlus: lalàna momba ny mpivady maneran-tany, aretina azo avy amin’ny firaisana ara-nofo, fanabeazana aizana, fitiliana, fisaraham-panambadiana."
    }
   },
   "scores": {
@@ -903,6 +1085,16 @@
     "u": "tr/tavsiyeler/bilginizi-test-edin/puanlarim.html",
     "t": "Test puanlarım",
     "d": "AffectionPlus testlerindeki puanlarınız: beş büyük test ve doğru-yanlış, sonucu paylaşma olanağıyla. Puanlar tarayıcınızda kalır."
+   },
+   "uk": {
+    "u": "uk/porady/perevirte-svoi-znannia/moi-rezultaty.html",
+    "t": "Мої результати вікторин",
+    "d": "Ваші результати вікторин на AffectionPlus: п’ять великих вікторин, тематичні тести й мінітести з можливістю поділитися. Результати зберігаються у вашому браузері."
+   },
+   "mg": {
+    "u": "mg/torohevitra/tsapao-ny-fahalalanao/ny-naotiko.html",
+    "t": "Ny naotiko tamin’ny quiz",
+    "d": "Ny naotinao amin’ireo fitsapana ao amin’ny AffectionPlus: ireo fitsapana lehibe dimy, ireo fitsapana araka ny lohahevitra ary ireo fitsapana fohy, miaraka amin’ny fizarana valiny. Mijanona ao amin’ny "
    }
   },
   "attachement": {
@@ -950,6 +1142,16 @@
     "u": "tr/kendini-tani/baglanma-stili.html",
     "t": "Bağlanma stiliniz nedir?",
     "d": "Test: aşkta bağlanma stiliniz nedir — güvenli, kaygılı, kaçıngan ya da kaygılı-kaçıngan? On iki soru, açıklanmış bir sonuç, kuram ve çalışmalar, ayrıca geçerli bir ölçeği nerede bulacağınız."
+   },
+   "uk": {
+    "u": "uk/piznai-sebe/typ-pryviazanosti.html",
+    "t": "Який у вас тип прив’язаності?",
+    "d": "Тест: який у вас тип прив’язаності в коханні — надійний, тривожний, уникливий чи тривожно-уникливий? Дванадцять запитань, розгорнутий результат, теорія та дослідження, а також де пройти валідований оп"
+   },
+   "mg": {
+    "u": "mg/fahafantarana-ny-tena/fomba-fifatohana.html",
+    "t": "Inona ny fomba fifamatoranao ara-pihetseham-po?",
+    "d": "Fitsapana: inona ny fomba fifikiranao ara-pitiavana (attachment style) — milamina, mitebiteby, manalavitra sa matahotra? Fanontaniana roa ambin'ny folo, valiny misy fanazavana, ny teoria sy ny fikaroh"
    }
   },
   "personnalite": {
@@ -997,6 +1199,16 @@
     "u": "tr/kisilik/index.html",
     "t": "Kişilik testi: profiliniz ve sevme biçiminiz",
     "d": "Big Five kişilik özellikleri ve Alçakgönüllülük ve lükse mesafe göstergesi üzerinden profilinizi keşfedin: 34 ücretsiz soru, e-posta gerekmez, sonuç hemen burada."
+   },
+   "uk": {
+    "u": "uk/osobystist/index.html",
+    "t": "Тест особистості: ваш профіль і стиль кохання",
+    "d": "Дослідіть свою особистість за рисами Великої п’ятірки (Big Five) та показником «Скромність і невибагливість до розкоші»: 34 безкоштовні запитання, без електронної пошти, повний портрет одразу."
+   },
+   "mg": {
+    "u": "mg/toetra/index.html",
+    "t": "Fitsapana ny toetra: ny mombamomba anao sy ny fomba fitiavanao",
+    "d": "Fantaro ny toetranao amin'ny alalan'ireo lafiny dimy Big Five sy ny tondro Fanetren-tena & tsy fahalianana amin'ny rendrarendra: fanontaniana 34 maimaim-poana, tsy mila mailaka, famaritana feno avy ha"
    }
   },
   "personnaliteCouple": {
@@ -1044,6 +1256,16 @@
     "u": "tr/kisilik/cift.html",
     "t": "Kişiliklerinizi İkili (Duo) olarak karşılaştırın",
     "d": "Kısa bir davet kodu ile kişilik profillerinizi birlikte karşılaştırın: bilimsel çerçeveyle sunulan yakınlık yüzdesi, benzerlikler, yararlı farklar ve somut öneriler."
+   },
+   "uk": {
+    "u": "uk/osobystist/para.html",
+    "t": "Порівняйте ваші особистості в парі",
+    "d": "Порівняйте свої профілі особистості разом за допомогою короткого коду-запрошення: відсоток схожості в зрозумілому науковому контексті, спільні сильні сторони, головні відмінності та практичні поради."
+   },
+   "mg": {
+    "u": "mg/toetra/mpifankatia.html",
+    "t": "Ampitahao an-droa ny toetranareo",
+    "d": "Ampitahao miaraka ny mombamomba ny toetranareo amin'ny alalan'ny kaody fanasana fohy: ny isan-jaton'ny fitoviana miaraka amin'ny fanazavana ara-tsiansa mazava, ny hery itambaranareo, ny fahasamihafana"
    }
   },
   "coupleSolide": {
@@ -1091,6 +1313,16 @@
     "u": "tr/kendini-tani/saglam-iliski.html",
     "t": "İlişkiniz sağlam mı?",
     "d": "Test: ilişkiniz sağlam mı? Araştırmaya dayanan on iki soru (eleştiri, aşağılama, onarım, dostluk, planlar), açıklanmış bir sonuç ve sonra okunacak sayfalar."
+   },
+   "uk": {
+    "u": "uk/piznai-sebe/mitsna-para.html",
+    "t": "Чи міцні ваші стосунки?",
+    "d": "Тест: чи міцні ваші стосунки? Дванадцять запитань на основі досліджень (критика, зневага, примирення, дружба, спільні плани), пояснення результату та сторінки, які варто прочитати далі."
+   },
+   "mg": {
+    "u": "mg/fahafantarana-ny-tena/mpivady-matanjaka.html",
+    "t": "Miorina mafy ve ny fifandraisanareo?",
+    "d": "Fitsapana: miorina mafy ve ny fifandraisanareo? Fanontaniana roa ambin'ny folo mifototra amin'ny fikarohana (fanakianana, fanamavoana, fanarenana, finamanana, tetikasa), valiny misy fanazavana ary ire"
    }
   },
   "compteur": {
@@ -1138,6 +1370,16 @@
     "u": "tr/tavsiyeler/iliski-sayaci.html",
     "t": "İlişki sayacı: ne zamandan beri birliktesiniz?",
     "d": "İlişki sayacı: kaç gündür birlikte olduğunuzu, sonraki yuvarlak sayılarınızı (1 000, 5 000, 10 000 gün), sonraki tanışma yıldönümünüzü ve sonraki evlilik yıldönümünüzün adını hesaplayın."
+   },
+   "uk": {
+    "u": "uk/porady/lichylnyk-stosunkiv.html",
+    "t": "Лічильник стосунків: скільки ви вже разом?",
+    "d": "Лічильник стосунків: дізнайтеся, скільки днів ви разом, найближчі круглі дати (1 000, 5 000, 10 000 днів), наступну річницю та назву наступної річниці весілля."
+   },
+   "mg": {
+    "u": "mg/torohevitra/fanisana-andro-niarahana.html",
+    "t": "Mpanisa faharetan'ny fiarahana: hafiriana izay no niarahanareo?",
+    "d": "Mpanisa faharetan'ny fiarahana: kajio ny isan'ny andro niarahanareo, ireo dingana manaraka (1 000, 5 000, 10 000 andro), ny tsingerin-taonanareo manaraka ary ny anaran'ny tsingerin-taonan'ny mariazina"
    }
   },
   "ovulation": {
@@ -1185,6 +1427,16 @@
     "u": "tr/saglik/yumurtlama-hesaplayici.html",
     "t": "Yumurtlama hesaplayıcı ve doğurgan dönem",
     "d": "Yumurtlama hesaplayıcı: son âdet tarihinden ve döngü uzunluğundan yumurtlama tarihinizi, doğurgan döneminizi ve sonraki âdetinizi, yöntemin sınırlarıyla birlikte tahmin edin."
+   },
+   "uk": {
+    "u": "uk/zdorovia/kalkuliator-ovuliatsii.html",
+    "t": "Калькулятор овуляції та фертильних днів",
+    "d": "Калькулятор овуляції: оцініть дату овуляції, фертильне вікно та наступні менструації за датою останньої менструації та тривалістю циклу, з урахуванням обмежень методу."
+   },
+   "mg": {
+    "u": "mg/fahasalamana/kajy-fotoana-mahalonaka.html",
+    "t": "Fitaovana fikajiana ny fivoahan'ny atodinaina sy ny vanim-potoana mahalonaka",
+    "d": "Fitaovana fanombanana ny fandrotsahana atody (ovulation) : tombano ny datin'ny fandrotsahana atody, ny vanim-potoana mahalonaka ary ny fadimbolana manaraka araka ny datin'ny fadimbolanao farany sy ny "
    }
   },
   "signes": {
@@ -1232,6 +1484,16 @@
     "u": "tr/astroloji/burclar.html",
     "t": "On iki burç",
     "d": "On iki burcun tarihleri, dört element ve üç nitelik; doğum bilgilerinizle güneş burcunuzu, Ay burcunuzu ve yükseleninizi ücretsiz hesaplayın."
+   },
+   "uk": {
+    "u": "uk/astrolohiia/znaky-zodiaku.html",
+    "t": "12 знаків зодіаку й асцендент",
+    "d": "Дати 12 знаків зодіаку та їхнє традиційне значення, а також безплатний калькулятор вашого сонячного знака, місячного знака й асцендента (висхідного знака)."
+   },
+   "mg": {
+    "u": "mg/fanandroana/famantarana-zodiaka.html",
+    "t": "Ireo evam-panandroana 12 sy ny ascendant",
+    "d": "Ny datin’ireo evam-panandroana 12 sy ny heviny araka ny fomba fijery, miaraka amin’ny fitaovana fikajiana maimaim-poana ahafantaranao ny evan’ny masoandro, ny evan’ny volana ary ny ascendant-nao."
    }
   },
   "vedique": {
@@ -1279,6 +1541,16 @@
     "u": "tr/astroloji/vedik-astroloji.html",
     "t": "Vedik astroloji (jyotish)",
     "d": "Vedik astroloji (jyotish): sideral burç, rashi, nakşatra ve lagna hesaplayıcısı; sideral zodyak ve ayanamsa, dokuz graha, 27 nakşatra, Vimshottari dasha'ları, Hindistan'daki kullanımlar, tarih ve değe"
+   },
+   "uk": {
+    "u": "uk/astrolohiia/vedychna-astrolohiia.html",
+    "t": "Ведична астрологія (джйотиш)",
+    "d": "Ведична астрологія (джйотіш): калькулятор сидеричного знака, раші, накшатри та лагни; сидеричний зодіак і аянамша, дев’ять грах, 27 накшатр, даші Вімшоттарі, застосування в Індії, історія та цінність."
+   },
+   "mg": {
+    "u": "mg/fanandroana/fanandroana-vedika.html",
+    "t": "Fanandroana vedika (jyotish)",
+    "d": "Astrolojia vedika (jyotish): fitaovana fikajiana ny famantarana sideraly, rashi, nakshatra ary lagna; zodiaka sideraly sy ayanamsa, graha sivy, nakshatra 27, Vimshottari dashas, fampiasana any India, "
    }
   },
   "maya": {
@@ -1326,6 +1598,16 @@
     "u": "tr/astroloji/maya-astrolojisi.html",
     "t": "Maya astrolojisi ve tzolk'in",
     "d": "Maya burcunuzu (tzolk&#x27;in sayısı ve gün işareti) hesaplayın; 20 gün işaretini, 13 sayıyı, Maya takvimlerini ve bu astrolojinin değerini okuyun."
+   },
+   "uk": {
+    "u": "uk/astrolohiia/astrolohiia-maia.html",
+    "t": "Астрологія мая та цолькін",
+    "d": "Визначте свій знак мая (число цолькін і знак дня), а також дізнайтеся про 20 знаків дня, 13 чисел, календарі та чого варта ця астрологія."
+   },
+   "mg": {
+    "u": "mg/fanandroana/astrolojia-maya.html",
+    "t": "Fanandroana maya sy ny tzolk’in",
+    "d": "Kajio ny evanao maya (isa sy evan'andro tzolk’in), avy eo vakio ny evan'andro 20, ny isa 13, ny tetiandro ary ny tena lanjan'ity fanandroana ity."
    }
   },
   "epoux": {
@@ -1373,6 +1655,16 @@
     "u": "tr/tavsiyeler/birlikte-yasam/adiniza-gore-evlilik-hayatiniz.html",
     "t": "Adınıza göre evlilik hayatınız",
     "d": "Adınıza göre evlilik hayatınız: ifade sayısının, ruh sayısının ve kişilik sayısının hesabı, ilişki ve evlilik için okuma, iki adla ilişki sayısı. Hiçbir şey gönderilmeyen bir numeroloji oyunu."
+   },
+   "uk": {
+    "u": "uk/porady/shliub/podruzhnie-zhyttia-za-imenem.html",
+    "t": "Ваше подружнє життя за вашим іменем",
+    "d": "Ваше подружнє життя за вашим іменем: числа вираження, пориву душі та особистості, витлумачені для життя в парі й шлюбу, а також число пари за двома іменами. Нумерологічна гра — жодні дані нікуди не на"
+   },
+   "mg": {
+    "u": "mg/torohevitra/fanambadiana/fiainam-panambadiana-araky-ny-anarana.html",
+    "t": "Ny fiainam-panambadianao araka ny fanampin'anaranao",
+    "d": "Ny fiainam-panambadianao araka ny fanampin'anaranao: ny isa fanehoana, ny isa fanirian'ny fanahy ary ny isa maha-izy azy, vakiana ho an'ny fiainam-pitiavana sy ny fanambadiana, miampy ny isan'ny mpiva"
    }
   },
   "garde": {
@@ -1420,6 +1712,16 @@
     "u": "tr/tavsiyeler/ayrilik/velayet-takvimi.html",
     "t": "Ortak velayet takvimi",
     "d": "Yazdırılabilir ortak velayet takvimi: haftalık, 2-2-3, 2-2-5-5 ya da iki haftada bir hafta sonu; ebeveyn başına gece sayısı ve .ics dışa aktarma."
+   },
+   "uk": {
+    "u": "uk/porady/rozstavannia/kalendar-opiky.html",
+    "t": "Календар спільної опіки",
+    "d": "Календар спільної опіки для друку: тиждень через тиждень, 2-2-3, 2-2-5-5 або кожні другі вихідні, підрахунок ночей для кожного з батьків, експорт у Google Календар, Outlook або iPhone (.ics)."
+   },
+   "mg": {
+    "u": "mg/torohevitra/fisarahana/kalandrie-fitaizana-zaza.html",
+    "t": "Kalandrie fitaizana mifandimby",
+    "d": "Kalandrie fitaizana ifampizarana azo atonta printy : herinandro mifandimby, 2-2-3, 2-2-5-5 na faran'ny herinandro mifandimby, kajy isan'alina isaky ny ray aman-dreny, fanondranana mankany amin'ny Goog"
    }
   },
   "maternite": {
@@ -1467,6 +1769,16 @@
     "u": "tr/saglik/en-yakin-dogum-hastanesi.html",
     "t": "Evime en yakın doğum hastanesini bulmak",
     "d": "Evinize en yakın doğum hastanesi: şehrinizi yazın ya da konumunuzu kullanın; en yakın doğum hastanelerini mesafe, tip 1, 2a, 2b ya da 3, kamu ya da özel statüsü ve yıllık doğum sayısıyla bulun (2024 r"
+   },
+   "uk": {
+    "u": "uk/zdorovia/naiblyzhchyi-polohovyi-budynok.html",
+    "t": "Знайти найближчий пологовий будинок",
+    "d": "Найближчий пологовий будинок: вкажіть своє місто або скористайтеся геолокацією, щоб побачити найближчі пологові відділення з відстанню, рівнем, державним чи приватним статусом і кількістю пологів на р"
+   },
+   "mg": {
+    "u": "mg/fahasalamana/toeram-piterahana-akaiky-indrindra.html",
+    "t": "Mitady ny toeram-piterahana akaiky indrindra",
+    "d": "Toeram-piterahana akaiky indrindra: ampidiro ny tanànanao na ampiasao ny toerana misy anao mba hahitana ireo toeram-piterahana akaiky indrindra miaraka amin'ny halavirana, ny ambaratonga, ny sata (fan"
    }
   },
   "callisthenie": {
@@ -1514,6 +1826,16 @@
     "u": "tr/tavsiyeler/yasam-tarzi/kalistenik-plani.html",
     "t": "Kalistenik antrenman planınız: on soru, bir program",
     "d": "Kişiselleştirilmiş kalistenik antrenman planı: on soruyu yanıtlayın (hedef, seviye, zaman, ekipman, ağrılar, tek başına ya da çift olarak) ve dört haftalık bir vücut ağırlığı egzersiz programı ile bes"
+   },
+   "uk": {
+    "u": "uk/porady/zdorovyi-sposib-zhyttia/plan-kalisteniky.html",
+    "t": "Ваш план тренувань із калістеніки: десять запитань — одна програма",
+    "d": "Персоналізований план тренувань із калістеніки: дайте відповіді на десять запитань (мета, рівень, час, інвентар, дискомфорт, наодинці чи в парі) та отримайте чотиритижневу програму вправ із власною ва"
+   },
+   "mg": {
+    "u": "mg/torohevitra/fiainana-ara-pahasalamana/fandaharana-kalistenika.html",
+    "t": "Ny fandaharam-panazaran-tenanao calisthenics : fanontaniana folo, fandaharana iray",
+    "d": "Fandaharam-panazaran-tena calisthenics namboarina manokana ho anao : valio ny fanontaniana folo (tanjona, haavo, fotoana, fitaovana, fanaintainana, irery na miaraka amin'ny olon-tiana) dia mahazo fand"
    }
   },
   "distance": {
@@ -1561,6 +1883,16 @@
     "u": "tr/tavsiyeler/uluslararasi-iliskiler.html",
     "t": "Uluslararası ilişkiler",
     "d": "Önemli olan farklar, uzak mesafeli çift, vize ve aile birleşimi, bir yabancıyla evlilik, ve iki uluslu bir çiftin günlük hayatı — Türkiye'de ve Türk diasporasının ülkelerinde."
+   },
+   "uk": {
+    "u": "uk/porady/mizhnarodni-znaiomstva.html",
+    "t": "Міжнародні знайомства",
+    "d": "Міжнародні знайомства: нерівність умов, родина, візи, визнання шлюбу, шахрайство та закони, які діють для вас за кордоном — а далі окрема сторінка для кожної країни."
+   },
+   "mg": {
+    "u": "mg/torohevitra/fiarahana-iraisam-pirenena.html",
+    "t": "Fifankatiavana iraisam-pirenena",
+    "d": "Fifankatiavana iraisam-pirenena: tsy fitoviana, fianakaviana, visa, fankatoavana ny fanambadiana, fisolokiana ary ny lalàna manaraka anao any ivelany — ary avy eo pejy iray isam-pirenena."
    }
   },
   "pension": {
@@ -1608,6 +1940,16 @@
     "u": "tr/tavsiyeler/ayrilik/nafaka-hesaplama.html",
     "t": "Nafaka hesaplama 2026: çocuk nafakası ülkeye göre tahmini",
     "d": "2026 çocuk nafakası için yol gösterici tahmin: Türk Medeni Kanunu ölçütleri, dört ülkenin resmi tabloları, satır satır hesap ve reşit çocuğa ilişkin kurallar."
+   },
+   "uk": {
+    "u": "uk/porady/rozstavannia/kalkuliator-alimentiv.html",
+    "t": "Калькулятор аліментів 2026: формула Великої Британії та інших країн",
+    "d": "Орієнтовний розрахунок аліментів на дитину на 2026 рік: формула CMS, офіційні таблиці Франції, Німеччини та Нідерландів, метод Іспанії та правила щодо повнолітніх дітей."
+   },
+   "mg": {
+    "u": "mg/torohevitra/fisarahana/kajy-fivelomana-zaza.html",
+    "t": "Fitaovana fikajiana ny vola fiveloman'ny ankizy 2026: raikipohy britanika sy firenena hafa",
+    "d": "Tombantombana fanondroana ho an'ny vola fiveloman'ny zaza amin'ny 2026: ny raikipohy CMS, ny tabilao ofisialy frantsay, alemà ary holandey, ny fomba fiasan'i Espaina, ary ny fitsipika ho an'ny zanaka "
    }
   },
   "conseils": {
@@ -1655,6 +1997,16 @@
     "u": "tr/tavsiyeler/index.html",
     "t": "Tavsiyeler",
     "d": "Birlikte yaşamın aşamaları, sırasıyla: biriyle tanışmak, birlikte yaşamak, aile kurmak, ayrılmak — Türkiye'nin ve Türklerin yaşadığı ülkelerin hukuku ayrı ülke sayfalarında."
+   },
+   "uk": {
+    "u": "uk/porady/index.html",
+    "t": "Поради",
+    "d": "Знайомства онлайн, флірт, перші побачення, як зберегти стосунки та подбати про безпеку."
+   },
+   "mg": {
+    "u": "mg/torohevitra/index.html",
+    "t": "Torohevitra",
+    "d": "Fifankahitana an-tserasera, fampiarahana, fihaonana voalohany, fampaharetana ny fifandraisana, ary fiarovana ny tena."
    }
   },
   "rencontreEnLigne": {
@@ -1702,6 +2054,16 @@
     "u": "tr/tavsiyeler/cevrimici-tanisma.html",
     "t": "Çevrimiçi tanışma",
     "d": "Size benzeyen bir profil, bir yere varan ilk mesajlar, romantik dolandırıcılığın işaretleri, ghosting ve uygulamalardaki haklarınız: veriler, ödemeler, üyelik iptali."
+   },
+   "uk": {
+    "u": "uk/porady/onlain-znaiomstva.html",
+    "t": "Онлайн-знайомства",
+    "d": "Сайти й застосунки, профілі, спілкування, романтичне шахрайство, право на зображення та персональні дані: досьє AffectionPlus про онлайн-знайомства."
+   },
+   "mg": {
+    "u": "mg/torohevitra/fihaonana-an-tserasera.html",
+    "t": "Fihaonana an-tserasera",
+    "d": "Tranonkala sy fampiharana, mombamomba, resaka, fisolokiana ara-pitiavana, zo amin'ny sary ary angon-drakitra manokana: ny antontan-taratasin'ny AffectionPlus momba ny fihaonana an-tserasera."
    }
   },
   "mariage": {
@@ -1749,6 +2111,16 @@
     "u": "tr/tavsiyeler/birlikte-yasam/index.html",
     "t": "Birlikte yaşam",
     "d": "Evlenmek ya da evlenmemek: resmî nikâh, birlikte yaşama ve kayıtlı birliktelik, mal rejimi ve düğün — her yerde geçerli olan, ve Türkiye ile Türklerin yaşadığı ülkelerin ülke sayfaları."
+   },
+   "uk": {
+    "u": "uk/porady/shliub/index.html",
+    "t": "Життя в парі",
+    "d": "Цивільний шлюб, цивільне партнерство, майно, розлучення, спадкування та підготовка до весілля."
+   },
+   "mg": {
+    "u": "mg/torohevitra/fanambadiana/index.html",
+    "t": "Fiainan'ny mpivady",
+    "d": "Fanambadiana ara-panjakana, fiaraha-monina ara-dalàna, fananana, fisaraham-panambadiana, lova ary fanomanana ny mariazy."
    }
   },
   "famille": {
@@ -1796,6 +2168,16 @@
     "u": "tr/tavsiyeler/aile.html",
     "t": "Aile",
     "d": "Hukukun eve girdiği yer: ayrılıktan sonra velayet, evlat edinme, yeniden kurulan aile ve miras — her yerde geçerli olan, ve ülke sayfaları."
+   },
+   "uk": {
+    "u": "uk/porady/simia.html",
+    "t": "Сім’я",
+    "d": "Як стати батьками: вибір імені для дитини, збереження стосунків у парі, усиновлення, сурогатне материнство, догляд за дітьми, змішані сім’ї, домашні улюбленці та спадщина"
+   },
+   "mg": {
+    "u": "mg/torohevitra/fianakaviana.html",
+    "t": "Fianakaviana",
+    "d": "Lasa ray aman-dreny: anaran-jaza, fitandroana ny fiainan'ny mpivady, fananganan-jaza, fananahan-jaza amin'ny alalan'ny reny mpitondra (GPA), fitaizana zaza, fianakaviana mitambatra, biby fiompy ary lo"
    }
   },
   "separation": {
@@ -1843,6 +2225,16 @@
     "u": "tr/tavsiyeler/ayrilik.html",
     "t": "Ayrılık",
     "d": "Boşanma ve usulleri, ayrılıktan sonra pratikte düzenlenecekler, sonrasındaki yalnızlık ve ilişkide şiddet — her yerde geçerli olan, ve ülke sayfaları."
+   },
+   "uk": {
+    "u": "uk/porady/rozstavannia.html",
+    "t": "Розлучення та розставання",
+    "d": "Розлучення і розставання: процедури та строки в різних країнах, що змінюється, якщо ви не перебували в шлюбі, опіка над дітьми, аліменти, поділ майна"
+   },
+   "mg": {
+    "u": "mg/torohevitra/fisarahana.html",
+    "t": "Fisaraham-panambadiana sy fisarahana",
+    "d": "Fisaraham-panambadiana sy fisarahana: dingana arahina sy fe-potoana isaky ny firenena, izay miova raha tsy nivady ara-dalàna ianareo, fitaizana ny ankizy, fivelomana, fizarana ny fananana"
    }
   },
   "sante": {
@@ -1890,6 +2282,16 @@
     "u": "tr/saglik/index.html",
     "t": "Sağlık",
     "d": "Birlikte yaşamı ilgilendiren sekiz sağlık konusu — cinsel yolla bulaşan enfeksiyonlar, doğum kontrolü, kürtaj, hamilelik, adet döngüsü, üremeye yardımcı tedavi, ruh sağlığı, uyuşturucu —, her yerde ge"
+   },
+   "uk": {
+    "u": "uk/zdorovia/index.html",
+    "t": "Здоров’я",
+    "d": "ІПСШ, контрацепція, вагітність, сон, психічне здоров’я та самопочуття — Сексуальне здоров’я, контрацепція, вагітність і щоденне самопочуття: надійні"
+   },
+   "mg": {
+    "u": "mg/fahasalamana/index.html",
+    "t": "Fahasalamana",
+    "d": "Aretina azo avy amin'ny firaisana (IST), fandrindram-piterahana, vohoka, torimaso, fahasalamana ara-tsaina ary fiadanam-po — Fahasalamana ara-pananahana, fandrindram-piterahana, vohoka ary fiadanam-po"
    }
   },
   "sexualite": {
@@ -1937,6 +2339,16 @@
     "u": "tr/cinsellik/index.html",
     "t": "Cinsellik",
     "d": "Bir sağlık ve çift konusu olarak cinsellik: arzu ve haz, öpüşme ve okşama, erojen bölgeler, kadın hazzı, pratikler, yönelimler, kayganlaştırıcılar, rıza, doğumdan sonra arzu, cinsellik ve yaş ve sık s"
+   },
+   "uk": {
+    "u": "uk/seksualnist/index.html",
+    "t": "Сексуальність",
+    "d": "Бажання, задоволення, анатомія, згода та поширені запитання про секс — бажання, задоволення, інтимність і запитання, які рідко ставлять уголос — чітко"
+   },
+   "mg": {
+    "u": "mg/firaisana-ara-nofo/index.html",
+    "t": "Fiainana ara-nofo",
+    "d": "Faniriana, fahafinaretana, firafitry ny vatana, fanekena ary fanontaniana mateti-pitranga momba ny firaisana ara-nofo — Faniriana, fahafinaretana, fifandraisana akaiky ary ireo fanontaniana mahalana v"
    }
   },
   "pays": {
@@ -1984,6 +2396,16 @@
     "u": "tr/tavsiyeler/ulkeler.html",
     "t": "Ülke ülke site",
     "d": "Evlilik, boşanma, miras, velayet, kürtaj, doğum kontrolü ve şiddet: AffectionPlus.com'un ele aldığı her ülkede yasa ne diyor?"
+   },
+   "uk": {
+    "u": "uk/porady/krainy.html",
+    "t": "Сайт за країнами",
+    "d": "Усі сторінки AffectionPlus, упорядковані за країнами: сімейне право, шлюб, розлучення, здоров’я, контрацепція, побачення — національні особливості, зібрані країна за країною."
+   },
+   "mg": {
+    "u": "mg/torohevitra/firenena.html",
+    "t": "Ny tranonkala isaky ny firenena",
+    "d": "Ny pejy AffectionPlus rehetra voasokajy isaky ny firenena: lalànan'ny fianakaviana, fanambadiana, fisaraham-panambadiana, fahasalamana, fanabeazana aizana, fifankatiavana — antsipiriany isaky ny firen"
    }
   },
   "recherche": {
@@ -2031,6 +2453,16 @@
     "u": "tr/ara.html",
     "t": "Ara",
     "d": "AffectionPlus sayfalarında arayın: sağlık, cinsellik, çift, haklar, tavsiyeler ve astroloji."
+   },
+   "uk": {
+    "u": "uk/poshuk.html",
+    "t": "Пошук на AffectionPlus",
+    "d": "Пошук серед 2 000 сторінок AffectionPlus: здоров’я, сексуальність, шлюб, права, поради, імена та астрологія."
+   },
+   "mg": {
+    "u": "mg/fikarohana.html",
+    "t": "Fikarohana ao amin'ny AffectionPlus",
+    "d": "Mikaroka ao amin'ireo pejy 2 000 an'ny AffectionPlus: fahasalamana, firaisana ara-nofo, fanambadiana, zo, torohevitra, anarana ary fanandroana."
    }
   },
   "newsletter": {
@@ -2078,6 +2510,16 @@
     "u": "tr/bulten.html",
     "t": "AffectionPlus bülteni",
     "d": "AffectionPlus bültenine kayıt: yeni sayfalar, ülke ülke hukuk değişiklikleri, testler ve araçlar. Ayda bir ya da iki kez, istediğiniz zaman abonelikten çıkma."
+   },
+   "uk": {
+    "u": "uk/rozsylka.html",
+    "t": "Розсилка AffectionPlus",
+    "d": "Підпишіться на розсилку AffectionPlus: нові сторінки, зміни в законодавстві різних країн, тести й інструменти. Раз або двічі на місяць, відписатися можна будь-коли."
+   },
+   "mg": {
+    "u": "mg/taratasy-vaovao.html",
+    "t": "Ny gazety an-mailaka AffectionPlus",
+    "d": "Misorata anarana amin'ny taratasim-baovao AffectionPlus : pejy vaovao, fanovana lalàna isaky ny firenena, fanontaniana fitsapana ary fitaovana. Indray mandeha na indroa isam-bolana, azo foanana amin'n"
    }
   },
   "apropos": {
@@ -2125,6 +2567,16 @@
     "u": "tr/hakkimizda.html",
     "t": "AffectionPlus hakkında",
     "d": "AffectionPlus nedir, sayfalar nasıl yazılır, kim yayımlar, site nasıl finanse edilir ve ne yapmaz."
+   },
+   "uk": {
+    "u": "uk/pro-nas.html",
+    "t": "Про сайт",
+    "d": "Редакційна методика AffectionPlus: що перевіряється, як датуються сторінки, хто видає сайт, як він фінансується та чого він не замінює."
+   },
+   "mg": {
+    "u": "mg/momba-anay.html",
+    "t": "Mombamomba",
+    "d": "Ny fomba fiasa fanoratana ao amin'ny AffectionPlus: izay hamarinina, ny fomba fametrahana daty ny pejy, iza no mamoaka ny tranonkala, ny fomba famatsiam-bola azy ary izay tsy soloiny."
    }
   },
   "contact": {
@@ -2172,6 +2624,16 @@
     "u": "tr/iletisim.html",
     "t": "Bize yazın",
     "d": "Bir soru, bir düzeltme, bir öneri, ticari bir teklif, bir iş birliği, bir bildirim: bize webmaster@affection.org adresinden yazın, hepsini okuyoruz."
+   },
+   "uk": {
+    "u": "uk/kontakty.html",
+    "t": "Зв’язатися з нами",
+    "d": "Запитання, виправлення, ідея, комерційна пропозиція, партнерство, повідомлення про порушення: пишіть нам на webmaster@affection.org, ми читаємо все."
+   },
+   "mg": {
+    "u": "mg/fifandraisana.html",
+    "t": "Hifandray aminay",
+    "d": "Fanontaniana, fanitsiana, soso-kevitra, tolotra ara-barotra, fiaraha-miasa, tatitra: manorata aminay ao amin'ny webmaster@affection.org, vakinay avokoa."
    }
   },
   "confidentialite": {
@@ -2219,6 +2681,16 @@
     "u": "tr/gizlilik.html",
     "t": "Gizlilik politikası",
     "d": "AffectionPlus hangi verileri işler, ne için, hangi araçlarla — ziyaretçi ölçümü (reddedilebilir) ve reklam (seçimlerinize göre kişiselleştirilir) — ve haklarınız nelerdir."
+   },
+   "uk": {
+    "u": "uk/konfidentsiinist.html",
+    "t": "Політика конфіденційності",
+    "d": "Політика конфіденційності AffectionPlus: аналітика, реклама, файли cookie, правові підстави, строки зберігання та порядок реалізації ваших прав."
+   },
+   "mg": {
+    "u": "mg/fiainana-manokana.html",
+    "t": "Politikan'ny tsiambaratelo",
+    "d": "Politikan'ny tsiambaratelon'ny AffectionPlus: fandrefesana ny fidirana, dokambarotra, cookies, fototra ara-dalàna, faharetan'ny fitahirizana ary ny fomba fampiharana ny zonao."
    }
   }
  }
