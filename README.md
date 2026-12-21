@@ -1,6 +1,6 @@
 # AffectionPlus — application iOS (et Android)
 
-Application mobile du site [affectionplus.com](https://affectionplus.com), 11 langues (fr en de es it pt nl pl tr uk mg) — ukrainien et malgache ajoutés le 21/12/2026.
+Application mobile du site [affectionplus.com](https://affectionplus.com), 9 langues (fr en de es it pt nl pl tr).
 Faite avec **Expo** (React Native, TypeScript, Expo Router). Depuis le 17/10/2026, iOS se compile sur le Mac avec
 Xcode (projet natif `ios/` versionné) ; Android reste sur EAS Build.
 

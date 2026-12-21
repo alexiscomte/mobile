@@ -1,9 +1,9 @@
-// Textes de l'interface de l'application AffectionPlus, 11 langues (ukrainien et malgache ajoutés le 21/12/2026) (les titres des pages du site viennent de catalogue.json).
-export const LANGUES = ['fr', 'en', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'tr', 'uk', 'mg'] as const;
+// Textes de l'interface de l'application AffectionPlus, 9 langues (les titres des pages du site viennent de catalogue.json).
+export const LANGUES = ['fr', 'en', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'tr'] as const;
 export type Langue = (typeof LANGUES)[number];
 
 export const NOMS_LANGUES: Record<Langue, string> = {
-  fr: 'Français', en: 'English', de: 'Deutsch', es: 'Español', it: 'Italiano', pt: 'Português', nl: 'Nederlands', pl: 'Polski', tr: 'Türkçe', uk: 'Українська', mg: 'Malagasy',
+  fr: 'Français', en: 'English', de: 'Deutsch', es: 'Español', it: 'Italiano', pt: 'Português', nl: 'Nederlands', pl: 'Polski', tr: 'Türkçe',
 };
 
 type Textes = {
@@ -266,67 +266,13 @@ const tr: Textes = {
   ouvrirNavigateur: 'Tarayıcıda aç', partager: 'Paylaş', partagerPage: 'Bu sayfayı paylaş', retour: 'Geri', version: 'Sürüm',
 };
 
-const uk: Textes = {
-  accueil: "Головна", astro: 'Astro', jeux: "Ігри", infos: "Інфо", moi: "Я",
-  bonjour: "Вітаємо", bonjourPrenom: "Вітаємо, %s", aujourdhui: "Сьогодні",
-  vosOutils: "Ваші інструменти", jouer: "Грати удвох", commencerIci: "З чого почати?",
-  commencerIciTxt: "Кілька запитань, щоб спрямувати вас на потрібні сторінки.", etapes: "Етапи стосунків", etapeRencontre: "Знайомства", etapeMariage: "Шлюб", etapeFamille: "Сім’я", etapeDivorce: "Розлучення",
-  horoscopeDuJour: "Ваш гороскоп на сьогодні", horoscopeDuJourTxt: "Знак зодіаку, східний знак, асцендент: розраховується для вас щодня.",
-  questionDuJour: "Запитання дня для пари", questionDuJourTxt: "Одне запитання одне одному та невеликий виклик.",
-  compatTxt: "Два імені, дві дати народження, сім тлумачень.", jeu2Txt: "Відповідайте, вгадуйте відповіді партнера, порівнюйте.",
-  themeTxt: "Положення планет, асцендент, доми.", bioTxt: "Ваші три цикли сьогодні та на тридцять днів.",
-  sondagesTxt: "Що думають читачі, наживо.", quizTxt: "Вікторини, тести, калькулятори.",
-  astroTitre: "Астрологія", astroIntro: "Усі розрахунки виконуються на вашому пристрої за вашими особистими даними.",
-  jeuxTitre: "Ігри", jeuxIntro: "Грайте удвох, ставте одне запитання на день, голосуйте та порівнюйте.",
-  infosTitre: "Інфо", infosIntro: "Усі сторінки сайту: стосунки, сім’я, здоров’я, сексуальність, право, країни.",
-  rechercher: "Пошук", recherchePlaceholder: "Шукати сторінку…", aucunResultat: "Нічого не знайдено.",
-  resultats: "Результати", rubriques: "Розділи", chargementIndex: "Завантаження індексу…", indexIndispo: "Індекс недоступний: перевірте підключення.",
-  moiTitre: "Мої дані", moiIntro: "Вони автоматично заповнюють інструменти сайту. Без облікового запису все залишається на пристрої; із необов’язковим обліковим записом ваші дані доступні всюди.",
-  prenom: "Ім’я", naissance: "Дата народження", heure: "Час народження", heureInconnue: "Час невідомий",
-  lieuNaissance: "Місце народження", lieuNaissanceTxt: "Для асцендента: вкажіть у формі на сайті (країна та місто).",
-  lieuBouton: "Заповнити на сайті", langue: "Мова", enregistrer: "Зберегти", enregistre: "Збережено.",
-  effacer: "Видалити мої дані", effacerConfirm: "Видалити ваші дані та вибране з цього пристрою?", oui: "Так", non: "Ні",
-  favoris: "Вибране", aucunFavori: "Поки немає вибраного: угорі статті натисніть палець угору, щоб вподобати її, і вона з’явиться тут.",
-  aPropos: "Про нас", aProposTxt: "AffectionPlus: сайт і застосунок безплатні, без нав’язливої реклами. Без облікового запису все залишається на пристрої; із необов’язковим обліковим записом ваші дані доступні всюди.",
-  siteWeb: "Сайт affectionplus.com", newsletter: "Розсилка", confidentialite: "Конфіденційність",
-  chargement: "Завантаження…", horsLigne: "Немає підключення. Для цієї сторінки потрібен інтернет.", reessayer: "Повторити",
-  ouvrirNavigateur: "Відкрити в браузері", partager: "Поділитися", partagerPage: "Поділитися цією сторінкою", retour: "Назад", version: "Версія",
-};
-
-const mg: Textes = {
-  accueil: "Fandraisana", astro: 'Astro', jeux: "Lalao", infos: "Torohay", moi: "Izaho",
-  bonjour: "Salama", bonjourPrenom: "Salama %s", aujourdhui: "Anio",
-  vosOutils: "Ny fitaovanao", jouer: "Milalao miaraka", commencerIci: "Aiza no hanombohana?",
-  commencerIciTxt: "Fanontaniana vitsivitsy hanoroana anao ireo pejy mahakasika anao.", etapes: "Ny dingana amin’ny fiainan’ny mpifankatia", etapeRencontre: "Fihaonana", etapeMariage: "Fanambadiana", etapeFamille: "Fianakaviana", etapeDivorce: "Fisaraham-panambadiana",
-  horoscopeDuJour: "Ny horoskopinao anio", horoscopeDuJourTxt: "Zodiaka, famantarana sinoa, ascendant: kajiana ho anao isan’andro.",
-  questionDuJour: "Ny fanontaniana anio ho an’ny mpifankatia", questionDuJourTxt: "Fanontaniana iray hifampanontaniana sy fanamby kely.",
-  compatTxt: "Fanampin’anarana roa, daty nahaterahana roa, famakiana fito.", jeu2Txt: "Valio, vinanio ny valin-tenin’ny ankilany, ary ampitahao.",
-  themeTxt: "Toeran’ny planeta, ascendant, trano astrolojika.", bioTxt: "Ny tsingerinao telo anio sy mandritra ny telopolo andro.",
-  sondagesTxt: "Ny hevitry ny mpamaky, mivantana.", quizTxt: "Kilalaon-tsaina, fitsapana, mpikajy.",
-  astroTitre: "Astrolojia", astroIntro: "Kajiana eo amin’ny fitaovanao avokoa ny zava-drehetra avy amin’ny mombamomba anao.",
-  jeuxTitre: "Lalao", jeuxIntro: "Milalao miaraka, mifampanontany fanontaniana iray isan’andro, mifidy ary mampitaha.",
-  infosTitre: "Torohay", infosIntro: "Ny pejy rehetra ao amin’ny tranonkala: mpifankatia, fianakaviana, fahasalamana, firaisana ara-nofo, lalàna, firenena.",
-  rechercher: "Hikaroka", recherchePlaceholder: "Hikaroka pejy…", aucunResultat: "Tsy misy valiny.",
-  resultats: "Valiny", rubriques: "Sokajy", chargementIndex: "Mampiditra ny tondro…", indexIndispo: "Tsy azo ampiasaina ny tondro: hamarino ny fifandraisanao amin’ny internet.",
-  moiTitre: "Ny mombamomba ahy", moiIntro: "Mameno mialoha ny fitaovan’ny tranonkala izy ireo. Raha tsy misy kaonty dia mijanona eo amin’ny fitaovana avokoa ny zava-drehetra; raha misy kaonty (tsy voatery) kosa dia manaraka anao ny mombamomba anao.",
-  prenom: "Fanampin’anarana", naissance: "Daty nahaterahana", heure: "Ora nahaterahana", heureInconnue: "Tsy fantatra ny ora",
-  lieuNaissance: "Toerana nahaterahana", lieuNaissanceTxt: "Ho an’ny ascendant: ampidiro ao amin’ny takelaky ny tranonkala (firenena sy tanàna).",
-  lieuBouton: "Fenoy ao amin’ny tranonkala", langue: "Fiteny", enregistrer: "Tehirizo", enregistre: "Voatahiry.",
-  effacer: "Fafao ny angon-drakitro", effacerConfirm: "Hofafana hiala amin’ity fitaovana ity ve ny mombamomba anao sy ny ankafizinao?", oui: "Eny", non: "Tsia",
-  favoris: "Ankafizina", aucunFavori: "Tsy mbola misy ankafizina: eo ambonin’ny lahatsoratra iray, tsindrio ny ankihibe miakatra mba hankafizana azy dia hitambatra eto izany.",
-  aPropos: "Mombamomba", aProposTxt: "AffectionPlus: maimaim-poana ny tranonkala sy ny fampiharana, ary tsy misy dokambarotra manelingelina. Raha tsy misy kaonty dia mijanona eo amin’ny fitaovana avokoa ny zava-drehetra; raha misy kaonty (tsy voatery) kosa dia manaraka anao ny mombamomba anao.",
-  siteWeb: "Ny tranonkala affectionplus.com", newsletter: "Taratasy fampahalalana", confidentialite: "Tsiambaratelo",
-  chargement: "Mampiditra…", horsLigne: "Tsy misy fifandraisana. Mila internet ity pejy ity.", reessayer: "Andramo indray",
-  ouvrirNavigateur: "Sokafy ao amin’ny mpitety tranonkala", partager: "Zarao", partagerPage: "Zarao ity pejy ity", retour: "Hiverina", version: "Kinova",
-};
-
-export const TEXTES: Record<Langue, Textes> = { fr, en, de, es, it, pt, nl, pl, tr, uk, mg };
+export const TEXTES: Record<Langue, Textes> = { fr, en, de, es, it, pt, nl, pl, tr };
 
 export function estLangue(x: unknown): x is Langue {
   return typeof x === 'string' && (LANGUES as readonly string[]).includes(x);
 }
 
-/** Langue de l'appareil si elle fait partie des onze, sinon l'anglais. */
+/** Langue de l'appareil si elle fait partie des neuf, sinon l'anglais. */
 export function langueAppareil(tags: string[]): Langue {
   for (const t of tags) {
     const code = String(t || '').slice(0, 2).toLowerCase();

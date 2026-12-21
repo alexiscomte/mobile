@@ -158,13 +158,11 @@ test('générateur : copie conforme du site, série déterministe', () => {
   assert.ok(sc.qi >= 55 && sc.qi <= 145);
 });
 
-test('textes : neuf langues au moins (onze une fois qi.py relancé), mêmes clés, aucun prix écrit', () => {
+test('textes : neuf langues, mêmes clés, aucun prix écrit', () => {
   const d = JSON.parse(fs.readFileSync(path.join(SRC, 'qi', 'qi.json'), 'utf8'));
   const cles = (o) => (o && typeof o === 'object' && !Array.isArray(o) ? Object.keys(o).sort().map((k) => k + ':' + cles(o[k])).join(',') : '');
   const lg = Object.keys(d.langues);
-  const base = ['de', 'en', 'es', 'fr', 'it', 'nl', 'pl', 'pt', 'tr'];
-  assert.deepEqual(lg.filter((l) => base.includes(l)).sort(), base);
-  assert.deepEqual(lg.filter((l) => !base.includes(l)).sort(), lg.length > base.length ? ['mg', 'uk'] : []);
+  assert.deepEqual(lg.sort(), ['de', 'en', 'es', 'fr', 'it', 'nl', 'pl', 'pt', 'tr']);
   for (const l of lg) assert.equal(cles(d.langues[l]), cles(d.langues.fr), l);
   assert.doesNotMatch(JSON.stringify(d), /\d\s?(€|\$|£|EUR|USD|zł|TL)|(€|\$|£)\s?\d/);
 });

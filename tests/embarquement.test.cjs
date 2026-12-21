@@ -17,7 +17,7 @@ function fixture(t) {
     entrees.push(`"${nom}": require("../assets/embarque/${nom}"),`);
     return cible;
   };
-  for (const lg of ['fr', 'en', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'tr', 'uk', 'mg']) {
+  for (const lg of ['fr', 'en', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'tr']) {
     const u = lg + '/index.html';
     ecrire('c/' + lg + '-index.json', { pv: { racine: 'v1' }, pages: [[u, 'Titre', '', '', 'racine']] });
     ecrire('c/' + lg + '-racine.json', { v: 'v1', pages: { [u]: { h: '<p>Article</p><img src="https://affectionplus.com/assets/photo.webp">' } } });
@@ -29,8 +29,8 @@ function fixture(t) {
   return root;
 }
 
-test('valide les onze langues sans serveur ni dépôt du site', (t) => {
-  assert.deepEqual(verifier(fixture(t), null), { pages: 11, fichiers: 45, langues: 11, siteCompare: false });
+test('valide les neuf langues sans serveur ni dépôt du site', (t) => {
+  assert.deepEqual(verifier(fixture(t), null), { pages: 9, fichiers: 37, langues: 9, siteCompare: false });
 });
 test('refuse un paquet physiquement absent', (t) => {
   const root = fixture(t);

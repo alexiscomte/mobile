@@ -27,7 +27,5 @@ export const TEXTES5: Record<Langue, T5> = {
   pl: { avisMedical: 'To informacje ogólne: nie zastępują porady lekarza, położnej ani farmaceuty. W nagłym wypadku zadzwoń pod numer 112.',
         contenuDu: 'Treści z %s', majEnCours: 'Aktualizacja treści…', majFaite: 'sprawdzono %s' },
   tr: { avisMedical: 'Bu bilgiler geneldir: bir doktorun, ebenin veya eczacının tavsiyesinin yerini tutmaz. Acil durumda 112\'yi arayın.',
-        contenuDu: '%s tarihli içerik', majEnCours: 'İçerik güncelleniyor…', majFaite: '%s tarihinde kontrol edildi' }, uk: { avisMedical: "Це загальна інформація: вона не замінює консультацію лікаря, акушерки чи фармацевта. У разі невідкладної ситуації телефонуйте за місцевим номером екстреної допомоги (112 в Європі).",
-        contenuDu: "Вміст від %s", majEnCours: "Оновлення вмісту…", majFaite: "перевірено %s" }, mg: { avisMedical: "Fampahalalana ankapobeny ireto: tsy misolo ny torohevitry ny dokotera, ny mpampivelona na ny farmasianina. Raha misy vonjy taitra, antsoy ny laharana vonjy taitra eo an-toerana (112 any Eoropa).",
-        contenuDu: "Votoatin'ny %s", majEnCours: "Fanavaozana ny votoaty…", majFaite: "voamarina tamin'ny %s" },
+        contenuDu: '%s tarihli içerik', majEnCours: 'İçerik güncelleniyor…', majFaite: '%s tarihinde kontrol edildi' },
 };

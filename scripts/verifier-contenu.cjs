@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
 
-const LANGUES = ['fr', 'en', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'tr', 'uk', 'mg'];
+const LANGUES = ['fr', 'en', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'tr'];
 
 function verifier(racine = path.resolve(__dirname, '..'), site = process.env.AP_SITE || path.resolve(racine, '../affection')) {
   const texte = fs.readFileSync(path.join(racine, 'src/embarque-registre.ts'), 'utf8');

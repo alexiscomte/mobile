@@ -16,7 +16,7 @@ export const SECTIONS_PERSONNALITE: Record<Langue, { slug: string; couple: strin
   pt: { slug: 'personalidade', couple: 'casal' },
   nl: { slug: 'persoonlijkheid', couple: 'koppel' },
   pl: { slug: 'osobowosc', couple: 'para' },
-  tr: { slug: 'kisilik', couple: 'cift' }, uk: { slug: 'osobystist', couple: 'para' }, mg: { slug: 'toetra', couple: 'mpifankatia' },
+  tr: { slug: 'kisilik', couple: 'cift' },
 };
 
 const RX_DUO_CODE = /^[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{6}$/;
@@ -79,7 +79,7 @@ const PAGES_QI: Record<Langue, [string, string, string]> = {
   pt: ['conhecer-se', 'teste-de-qi', 'testes-de-qi-pagos-comparados'],
   nl: ['jezelf-kennen', 'iq-test', 'betaalde-iq-tests-vergeleken'],
   pl: ['poznaj-siebie', 'test-iq', 'platne-testy-iq-porownanie'],
-  tr: ['kendini-tani', 'iq-testi', 'ucretli-iq-testleri-karsilastirmasi'], uk: ['piznai-sebe', 'test-na-iq', 'porivniannia-platnykh-testiv-iq'], mg: ['fahafantarana-ny-tena', 'fitsapana-iq', 'fampitahana-fitsapana-iq-andoavam-bola'],
+  tr: ['kendini-tani', 'iq-testi', 'ucretli-iq-testleri-karsilastirmasi'],
 };
 
 /** 'test' : page du test de QI ; 'etude' : comparatif des tests payants ; null : autre page. Accepte une URL du site ou un chemin « fr/… ». */

@@ -17,7 +17,7 @@ const DEMAIN: Record<Langue, Pick<T2, 'horoscopeDemain' | 'voirDemain'>> = {
   pt: { horoscopeDemain: 'Horóscopo de amanhã', voirDemain: 'Ver o horóscopo de amanhã' },
   nl: { horoscopeDemain: 'Horoscoop van morgen', voirDemain: 'De horoscoop van morgen bekijken' },
   pl: { horoscopeDemain: 'Horoskop na jutro', voirDemain: 'Zobacz horoskop na jutro' },
-  tr: { horoscopeDemain: 'Yarınki burç yorumu', voirDemain: 'Yarınki burç yorumunu görün' }, uk: { horoscopeDemain: "Гороскоп на завтра", voirDemain: "Переглянути гороскоп на завтра" }, mg: { horoscopeDemain: "Horoskopy rahampitso", voirDemain: "Jereo ny horoskopy rahampitso" },
+  tr: { horoscopeDemain: 'Yarınki burç yorumu', voirDemain: 'Yarınki burç yorumunu görün' },
 };
 // info-bulles et forme du jour (mêmes mots que le bandeau du site, espace.js)
 const RESUME: Record<Langue, Pick<T2, 'tipHoroscope' | 'tipBio' | 'forme' | 'niveaux'>> = {
@@ -29,7 +29,7 @@ const RESUME: Record<Langue, Pick<T2, 'tipHoroscope' | 'tipBio' | 'forme' | 'niv
   pt: { tipHoroscope: 'Consultar o seu horóscopo', tipBio: 'Ver os seus biorritmos de hoje', forme: 'forma', niveaux: ['boa', 'média', 'com calma', 'dia crítico'] },
   nl: { tipHoroscope: 'Uw horoscoop bekijken', tipBio: 'Uw bioritmen van vandaag', forme: 'vorm', niveaux: ['goed', 'gemiddeld', 'rustig aan', 'kritieke dag'] },
   pl: { tipHoroscope: 'Zobacz swój horoskop', tipBio: 'Twoje dzisiejsze biorytmy', forme: 'forma', niveaux: ['dobra', 'średnia', 'oszczędzaj się', 'dzień krytyczny'] },
-  tr: { tipHoroscope: 'Burç yorumunuzu görün', tipBio: 'Bugünkü biyoritimleriniz', forme: 'form', niveaux: ['iyi', 'orta', 'kendinizi koruyun', 'kritik gün'] }, uk: { tipHoroscope: "Переглянути ваш гороскоп", tipBio: "Переглянути біоритми на сьогодні", forme: "енергія", niveaux: ["добра", "середня", "бережіть сили", "критичний день"] }, mg: { tipHoroscope: "Jereo ny horoskopinao", tipBio: "Jereo ny bioritmanao androany", forme: "tanjaka", niveaux: ["tsara", "antonony", "mila mitsitsy hery", "andro sarotra"] },
+  tr: { tipHoroscope: 'Burç yorumunuzu görün', tipBio: 'Bugünkü biyoritimleriniz', forme: 'form', niveaux: ['iyi', 'orta', 'kendinizi koruyun', 'kritik gün'] },
 };
 
 const BASE2: Record<Langue, Omit<T2, 'tipHoroscope' | 'tipBio' | 'forme' | 'niveaux' | 'horoscopeDemain' | 'voirDemain'>> = {
@@ -68,13 +68,7 @@ const BASE2: Record<Langue, Omit<T2, 'tipHoroscope' | 'tipBio' | 'forme' | 'nive
   tr: { mesSignes: 'Burçlarınız', votreSigne: 'Burcunuz', signeChinois: 'Çin burcu', ascendant: 'Yükselen',
         sansDate: 'Burçlarınızı önce görmek için doğum tarihinizi girin.', renseigner: 'Bilgilerim',
         autresSignes: 'Diğer burçların yorumlarını göster', masquerAutres: 'Sadece benim burçlarımı tut', conseil: 'Günün tavsiyesi',
-        lesDouze: 'On iki burç', calculSurAppareil: 'Günün gerçek konumlarından cihazınızda hesaplandı.' }, uk: { mesSignes: "Ваші знаки", votreSigne: "Ваш знак", signeChinois: "Китайський знак", ascendant: "Асцендент",
-        sansDate: "Вкажіть дату народження, щоб бачити ваші знаки першими.", renseigner: "Мої дані",
-        autresSignes: "Показати гороскопи інших знаків", masquerAutres: "Залишити лише мої знаки", conseil: "Порада дня",
-        lesDouze: "Дванадцять знаків", calculSurAppareil: "Обчислено на вашому пристрої за реальними положеннями на сьогодні." }, mg: { mesSignes: "Ireo famantaranao", votreSigne: "Ny famantaranao", signeChinois: "Famantarana sinoa", ascendant: "Ascendant",
-        sansDate: "Ampidiro ny daty nahaterahanao mba hahitanao ireo famantaranao voalohany.", renseigner: "Ny mombamomba ahy",
-        autresSignes: "Asehoy ny horoskopin’ireo famantarana hafa", masquerAutres: "Tazony ny famantarako ihany", conseil: "Torohevitry ny andro",
-        lesDouze: "Ireo famantarana roa ambin’ny folo", calculSurAppareil: "Kajina ao amin’ny fitaovanao avy amin’ny tena toerana marina androany." },
+        lesDouze: 'On iki burç', calculSurAppareil: 'Günün gerçek konumlarından cihazınızda hesaplandı.' },
 };
 
 export const TEXTES2: Record<Langue, T2> = Object.fromEntries(

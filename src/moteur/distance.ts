@@ -16,8 +16,8 @@ const D = distance as unknown as Donnees;
 // [langues (codes), religions (codes), monnaie, indicatif, conduite r/l]
 const CULTURE = culture as unknown as Record<string, [string[], string[], string, string, string]>;
 const FAMILLE: Record<string, string> = { cat: 'chr', prot: 'chr', chr: 'chr', isl: 'isl', hin: 'hin', bud: 'bud', sik: 'sik', tao: 'tao', trad: 'trad', vod: 'vod', none: 'none' };
-const LOCALES: Record<string, string> = { fr: 'fr-FR', en: 'en-GB', de: 'de-DE', es: 'es-ES', it: 'it-IT', pt: 'pt-PT', nl: 'nl-NL', pl: 'pl-PL', tr: 'tr-TR', uk: "uk-UA", mg: "mg-MG" };
-const UNITE_H: Record<string, string> = { fr: ' h', en: ' h', de: ' Std.', es: ' h', it: ' h', pt: ' h', nl: ' u', pl: ' godz.', tr: ' sa', uk: " год", mg: " ora" };
+const LOCALES: Record<string, string> = { fr: 'fr-FR', en: 'en-GB', de: 'de-DE', es: 'es-ES', it: 'it-IT', pt: 'pt-PT', nl: 'nl-NL', pl: 'pl-PL', tr: 'tr-TR' };
+const UNITE_H: Record<string, string> = { fr: ' h', en: ' h', de: ' Std.', es: ' h', it: ' h', pt: ' h', nl: ' u', pl: ' godz.', tr: ' sa' };
 
 export function textesDistance(lg: Langue): TextesDistance { return D.TXT[lg] || D.TXT.en || D.TXT.fr; }
 export function slugsPays(lg: Langue): Record<string, string> { return D.PAYS_ACTUELS?.[lg] ? Object.fromEntries(D.PAYS_ACTUELS[lg]) : D.PAYS_SITE[lg] || {}; }

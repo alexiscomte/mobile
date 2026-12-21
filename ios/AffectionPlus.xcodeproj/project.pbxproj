@@ -11,8 +11,6 @@
 		1FD7F3E645C0494E8C9744D1 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = D2C52C1A35DA468E8A149799 /* InfoPlist.strings */; };
 		224586EBB90948ED9AC68EC1 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 969770D5B3764D7280076271 /* InfoPlist.strings */; };
 		25A0AE1369784FC28DDFA044 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = BAD47A703CFE430EB15B8E9B /* InfoPlist.strings */; };
-		DC4D96483B0B1FBF6CFD2BB6 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 03910F3799253F9FFD70F2B4 /* InfoPlist.strings */; };
-		C0F11D46C8B159DE416661AA /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = A40305755C3CA21D8E5D53D6 /* InfoPlist.strings */; };
 		2CD38ADD367C4607B8490457 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 19C2D8D86FB540AB91D0EE06 /* PrivacyInfo.xcprivacy */; };
 		33423A55216242E295B33E1A /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 15D58E3B44AE456780A5CD15 /* InfoPlist.strings */; };
 		3CB4CB14F9F1E149926AEC59 /* libPods-AffectionPlus.a in Frameworks */ = {isa = PBXBuildFile; fileRef = A9E1EB22BBA3B0804391FDBD /* libPods-AffectionPlus.a */; };
@@ -43,8 +41,6 @@
 		A9E1EB22BBA3B0804391FDBD /* libPods-AffectionPlus.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-AffectionPlus.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		AA286B85B6C04FC6940260E9 /* SplashScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = SplashScreen.storyboard; path = AffectionPlus/SplashScreen.storyboard; sourceTree = "<group>"; };
 		BAD47A703CFE430EB15B8E9B /* InfoPlist.strings */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 4; includeInIndex = 0; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = tr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
-		03910F3799253F9FFD70F2B4 /* InfoPlist.strings */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 4; includeInIndex = 0; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = mg.lproj/InfoPlist.strings; sourceTree = "<group>"; };
-		A40305755C3CA21D8E5D53D6 /* InfoPlist.strings */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 4; includeInIndex = 0; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = uk.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		BB2F792C24A3F905000567C9 /* Expo.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Expo.plist; sourceTree = "<group>"; };
 		D2C52C1A35DA468E8A149799 /* InfoPlist.strings */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 4; includeInIndex = 0; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = it.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		D492157DA3D544D6AA7FB9D2 /* InfoPlist.strings */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 4; includeInIndex = 0; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = es.lproj/InfoPlist.strings; sourceTree = "<group>"; };
@@ -142,24 +138,6 @@
 			path = "";
 			sourceTree = "<group>";
 		};
-		453FB8FBA6F8ECA4CE056BA7 /* mg.lproj */ = {
-			isa = PBXGroup;
-			children = (
-				03910F3799253F9FFD70F2B4 /* InfoPlist.strings */,
-			);
-			name = mg.lproj;
-			path = "";
-			sourceTree = "<group>";
-		};
-		D35A875CAEEC108947C847F6 /* uk.lproj */ = {
-			isa = PBXGroup;
-			children = (
-				A40305755C3CA21D8E5D53D6 /* InfoPlist.strings */,
-			);
-			name = uk.lproj;
-			path = "";
-			sourceTree = "<group>";
-		};
 		58B7F45102944BFAAFAD9301 /* it.lproj */ = {
 			isa = PBXGroup;
 			children = (
@@ -248,8 +226,6 @@
 				901DB4BA99464FB6A7CF2E85 /* nl.lproj */,
 				779CC80F044F4C9B9AE8A0E4 /* pl.lproj */,
 				461D31B2B7A548E5A3A0B3FC /* tr.lproj */,
-				D35A875CAEEC108947C847F6 /* uk.lproj */,
-				453FB8FBA6F8ECA4CE056BA7 /* mg.lproj */,
 			);
 			name = Supporting;
 			path = AffectionPlus/Supporting;
@@ -338,8 +314,6 @@
 				663C0A0864B34139A0E0EA7D /* InfoPlist.strings in Resources */,
 				33423A55216242E295B33E1A /* InfoPlist.strings in Resources */,
 				25A0AE1369784FC28DDFA044 /* InfoPlist.strings in Resources */,
-				C0F11D46C8B159DE416661AA /* InfoPlist.strings in Resources */,
-				DC4D96483B0B1FBF6CFD2BB6 /* InfoPlist.strings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

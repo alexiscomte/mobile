@@ -22,8 +22,8 @@ import { COULEURS } from '@/theme';
 
 type T = (typeof TEXTES8)['fr'];
 const PAGES_MONTREES = 20;
-const CONDITIONS: Record<Langue, string> = { fr: 'conditions.html', en: 'terms.html', de: 'nutzungsbedingungen.html', es: 'condiciones.html', it: 'condizioni.html', pt: 'condicoes.html', nl: 'voorwaarden.html', pl: 'regulamin.html', tr: 'kosullar.html', uk: "umovy-vykorystannia.html", mg: "fepetra-fampiasana.html" };
-const CONFIDENTIALITE: Record<Langue, string> = { fr: 'confidentialite.html', en: 'privacy.html', de: 'datenschutz.html', es: 'privacidad.html', it: 'privacy.html', pt: 'privacidade.html', nl: 'privacy.html', pl: 'prywatnosc.html', tr: 'gizlilik.html', uk: "konfidentsiinist.html", mg: "fiainana-manokana.html" };
+const CONDITIONS: Record<Langue, string> = { fr: 'conditions.html', en: 'terms.html', de: 'nutzungsbedingungen.html', es: 'condiciones.html', it: 'condizioni.html', pt: 'condicoes.html', nl: 'voorwaarden.html', pl: 'regulamin.html', tr: 'kosullar.html' };
+const CONFIDENTIALITE: Record<Langue, string> = { fr: 'confidentialite.html', en: 'privacy.html', de: 'datenschutz.html', es: 'privacidad.html', it: 'privacy.html', pt: 'privacidade.html', nl: 'privacy.html', pl: 'prywatnosc.html', tr: 'gizlilik.html' };
 const normaliser = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
 const dateLisible = (iso: string | null | undefined, lg: string) => { const d = iso ? new Date(iso) : null; return d && !isNaN(d.getTime()) ? d.toLocaleString(lg, { dateStyle: 'long', timeStyle: 'short' }) : ''; };

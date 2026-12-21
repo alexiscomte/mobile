@@ -7,7 +7,7 @@ import pays from './pays.json';
 type Pays = (string | number)[];
 const LISTE = pays as unknown as Pays[];
 // colonnes de pays.js : code, nom fr, en, de, lat, lon, (fiche), es, it, pt, nl, pl, tr
-const IDX: Record<Langue, number> = { fr: 1, en: 2, de: 3, es: 7, it: 8, pt: 9, nl: 10, pl: 11, tr: 12, uk: 2, mg: 2 };
+const IDX: Record<Langue, number> = { fr: 1, en: 2, de: 3, es: 7, it: 8, pt: 9, nl: 10, pl: 11, tr: 12 };
 
 export const plain = (s: string) => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 

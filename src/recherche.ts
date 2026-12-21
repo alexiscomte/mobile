@@ -13,7 +13,7 @@ export type Resultat = { u: string; t: string; d: string; fil: string; score: nu
 let memoire: Partial<Record<Langue, Ligne[]>> = {};
 surNouveauContenu(() => { memoire = {}; });
 // anciennes copies (avant le 26/10/2026) : effacées
-AsyncStorage.multiRemove(['fr', 'en', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'tr', 'uk', 'mg'].map((lg) => 'ap.index.' + lg)).catch(() => undefined);
+AsyncStorage.multiRemove(['fr', 'en', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'tr'].map((lg) => 'ap.index.' + lg)).catch(() => undefined);
 
 function normaliser(s: string): string {
   // Même normalisation que la recherche du site : accents, lettres non décomposées

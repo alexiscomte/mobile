@@ -78,7 +78,7 @@ const ECHECS_SIGNALES = 3;     // échec durable : signalé discrètement dans �
 /** Page « Confidentialité » du site par langue (section #compte), comme CONF de compte.js. */
 export const CONF: Record<string, string> = {
   fr: 'fr/confidentialite.html', en: 'en/privacy.html', de: 'de/datenschutz.html', es: 'es/privacidad.html', it: 'it/privacy.html',
-  pt: 'pt/privacidade.html', nl: 'nl/privacy.html', pl: 'pl/prywatnosc.html', tr: 'tr/gizlilik.html', uk: "uk/konfidentsiinist.html", mg: "mg/fiainana-manokana.html",
+  pt: 'pt/privacidade.html', nl: 'nl/privacy.html', pl: 'pl/prywatnosc.html', tr: 'tr/gizlilik.html',
 };
 export const RX_COURRIEL = /^[^\s@<>()[\]\\,;:"]+@[^\s@<>()[\]\\,;:"]+\.[a-z0-9-]{2,}$/i;
 

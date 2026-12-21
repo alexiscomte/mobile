@@ -1,4 +1,0 @@
-CFBundleDisplayName = "AffectionPlus";
-NSLocationWhenInUseUsageDescription = "Ваше місцезнаходження використовується один раз, щоб знайти найближчий пологовий будинок; воно не зберігається (за межами Франції його надсилають до OpenStreetMap для пошуку).";
-NSMotionUsageDescription = "AffectionPlus не використовує датчики руху пристрою.";
-"NSMicrophoneUsageDescription" = "Мікрофон записує аудіоповідомлення, коли ви про це просите.";
