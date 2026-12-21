@@ -54,7 +54,7 @@ const ES: LigneES[] = [[700, 1000, [190, 215], [165, 185], [140, 160]], [1000, 1
   [3500, 4000, [545, 600], [465, 515], [405, 450]]];
 
 /* ---------------- utilitaires ---------------- */
-const LOCS: Record<string, string> = { fr: 'fr-FR', en: 'en-GB', de: 'de-DE', es: 'es-ES', it: 'it-IT', pt: 'pt-PT', nl: 'nl-NL', pl: 'pl-PL', tr: 'tr-TR' };
+const LOCS: Record<string, string> = { fr: 'fr-FR', en: 'en-GB', de: 'de-DE', es: 'es-ES', it: 'it-IT', pt: 'pt-PT', nl: 'nl-NL', pl: 'pl-PL', tr: 'tr-TR', uk: "uk-UA", mg: "mg-MG" };
 /** « %s » / « %d » remplacés dans l'ordre, puis « %% » (style Python des textes) = « % ». */
 export const fmt = (s: string, args: (string | number)[]): string => { let i = 0; return String(s).replace(/%[sd]/g, () => String(args[i++])).replace(/%%/g, '%'); };
 const r2 = (x: number) => Math.round(x * 100) / 100;

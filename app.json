@@ -31,7 +31,9 @@
           "pt",
           "nl",
           "pl",
-          "tr"
+          "tr",
+          "uk",
+          "mg"
         ],
         "CFBundleDevelopmentRegion": "fr",
         "NSPhotoLibraryUsageDescription": "AffectionPlus utilise la photo que vous choisissez comme photo de profil.",
@@ -147,7 +149,9 @@
       "pt": "./locales/pt.json",
       "nl": "./locales/nl.json",
       "pl": "./locales/pl.json",
-      "tr": "./locales/tr.json"
+      "tr": "./locales/tr.json",
+      "uk": "./locales/uk.json",
+      "mg": "./locales/mg.json"
     },
     "extra": {
       "router": {},

@@ -98,7 +98,17 @@ const MESSAGES: Record<string, Record<'bloque' | 'adresse' | 'trop' | 'reseau' |
     trop: 'Çok fazla deneme. Birkaç dakika sonra yeniden deneyin.', reseau: 'İnternet bağlantısı yok. Yeniden deneyin.',
     indisponible: 'Giriş hizmeti geçici olarak kullanılamıyor. Birkaç dakika sonra yeniden deneyin.',
     relie: 'Bu giriş kimliği zaten başka bir hesaba bağlı. webmaster@affection.org adresine yazın.',
-    autre: 'Bu sosyal ağ başka bir AffectionPlus hesabına bağlı. Hiçbir şey değiştirilmedi.' },
+    autre: 'Bu sosyal ağ başka bir AffectionPlus hesabına bağlı. Hiçbir şey değiştirilmedi.' }, uk: { bloque: "Доступ призупинено: з цього облікового запису більше не можна увійти в AffectionPlus. Якщо вважаєте, що це помилка, напишіть на webmaster@affection.org.",
+    adresse: "Спочатку підтвердьте свою електронну адресу за посиланням, яке ми вам надіслали, а потім увійдіть знову.",
+    trop: "Забагато спроб. Спробуйте ще раз за кілька хвилин.", reseau: "Немає з’єднання з інтернетом. Спробуйте ще раз.",
+    indisponible: "Сервіс входу тимчасово недоступний. Спробуйте ще раз за кілька хвилин.",
+    relie: "Цей ідентифікатор входу вже прив’язано до іншого облікового запису. Напишіть на webmaster@affection.org.",
+    autre: "Ця соцмережа прив’язана до іншого облікового запису AffectionPlus. Нічого не змінено." }, mg: { bloque: "Nahantona ny fidirana: tsy afaka miditra ao amin'ny AffectionPlus intsony ity kaonty ity. Manorata any amin'ny webmaster@affection.org raha heverinao fa fahadisoana izany.",
+    adresse: "Hamarino aloha ny adiresy mailakao amin'ny alalan'ny rohy nalefanay taminao, dia midira indray avy eo.",
+    trop: "Be loatra ny fanandramana. Andramo indray afaka minitra vitsivitsy.", reseau: "Tsy misy fifandraisana amin'ny aterineto. Andramo indray azafady.",
+    indisponible: "Tsy azo ampiasaina vonjimaika ny tolotra fidirana. Andramo indray afaka minitra vitsivitsy.",
+    relie: "Efa mifamatotra amin'ny kaonty hafa ity famantarana fidirana ity. Manorata any amin'ny webmaster@affection.org.",
+    autre: "Mifamatotra amin'ny kaonty AffectionPlus hafa ity tambajotra sosialy ity. Tsy nisy zavatra novaina." },
 };
 
 /** Message d'une connexion qui n'a pas abouti : null si rien à dire (ok, invité, annulée par la personne), '' pour un échec sans cause

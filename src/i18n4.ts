@@ -48,5 +48,11 @@ export const TEXTES4: Record<Langue, T4> = {
   tr: { infosIci: 'Bu bilgiler bu cihazda kalır.',
         mesSondages: 'Anketlerim', mesSondagesTxt: 'Yanıtlarınız ve sonuçlar',
         mesCompte: 'Bir hesapla (“%s” sekmesi) yanıtlarınızı tüm cihazlarınızda bulursunuz.',
-        effacerCompte: 'Oturumunuz da kapatılacak: hesabınız bilgilerini korur.' },
+        effacerCompte: 'Oturumunuz da kapatılacak: hesabınız bilgilerini korur.' }, uk: { infosIci: "Ця інформація залишається на цьому пристрої.",
+        mesSondages: "Мої опитування", mesSondagesTxt: "Ваші відповіді та результати",
+        mesCompte: "З обліковим записом (вкладка «%s») ви знайдете свої відповіді на всіх своїх пристроях.",
+        effacerCompte: "Ви також вийдете з облікового запису: усі ваші дані в ньому збережуться." }, mg: { infosIci: "Mijanona eto amin'ity fitaovana ity ireo fampahalalana ireo.",
+        mesSondages: "Ny fitsapan-kevitro", mesSondagesTxt: "Ny valinteninao sy ny vokatra",
+        mesCompte: "Raha manana kaonty ianao (kiheba « %s »), dia ho hitanao amin'ny fitaovanao rehetra ny valinteninao.",
+        effacerCompte: "Ho tafavoaka amin'ny kaonty koa ianao : mitahiry ny fampahalalana ao aminy ny kaontinao." },
 };

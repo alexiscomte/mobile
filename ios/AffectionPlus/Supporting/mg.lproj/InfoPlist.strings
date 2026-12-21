@@ -1,0 +1,4 @@
+CFBundleDisplayName = "AffectionPlus";
+NSLocationWhenInUseUsageDescription = "Ampiasaina indray mandeha monja ny toerana misy anao mba hitadiavana ny tobim-pahasalamana fiterahana akaiky indrindra; tsy tehirizina izany (any ivelan’i Frantsa, alefa any amin’ny OpenStreetMap izany mba hanaovana ny fikarohana).";
+NSMotionUsageDescription = "Tsy mampiasa ny fitaovana mandrefy ny fihetsehan’ny finday ny AffectionPlus.";
+"NSMicrophoneUsageDescription" = "Mandrakitra hafatra feo ny mikrô rehefa angatahinao izany.";

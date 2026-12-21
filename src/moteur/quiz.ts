@@ -24,7 +24,7 @@ export type Score = { s: number; n: number; d: string; t: string; u: string };
 let memoire: Partial<Record<Langue, Quiz[]>> = {};
 surNouveauContenu(() => { memoire = {}; });
 // anciennes copies (avant le 26/10/2026, mises à jour à part) : effacées, le manifeste (maj/depot.ts, #162) les remplace
-AsyncStorage.multiRemove(['fr', 'en', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'tr'].map((lg) => 'ap.quiz.' + lg)).catch(() => undefined);
+AsyncStorage.multiRemove(['fr', 'en', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'tr', 'uk', 'mg'].map((lg) => 'ap.quiz.' + lg)).catch(() => undefined);
 
 export async function chargerQuiz(lg: Langue): Promise<Quiz[]> {
   if (memoire[lg]) return memoire[lg] as Quiz[];

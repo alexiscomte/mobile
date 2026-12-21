@@ -22,7 +22,7 @@ export function textesChinois(lg: Langue): TextesChinois | null {
 }
 export const TITRE_CHINOIS: Record<string, string> = {
   fr: 'L’horoscope chinois du jour', en: 'Today’s Chinese horoscope', de: 'Das chinesische Tageshoroskop', es: 'El horóscopo chino del día',
-  it: 'L’oroscopo cinese del giorno', pt: 'O horóscopo chinês do dia', nl: 'De Chinese daghoroscoop', pl: 'Chiński horoskop dnia', tr: 'Günün Çin burcu yorumu',
+  it: 'L’oroscopo cinese del giorno', pt: 'O horóscopo chinês do dia', nl: 'De Chinese daghoroscoop', pl: 'Chiński horoskop dnia', tr: 'Günün Çin burcu yorumu', uk: "Китайський гороскоп на сьогодні", mg: "Fanandroana sinoa androany",
 };
 
 type CarteProps = {

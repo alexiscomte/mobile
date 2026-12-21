@@ -20,7 +20,9 @@ const source = ts.transpileModule(fs.readFileSync(path.join(racine, 'src/moteur/
   compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
 }).outputText;
 
-for (const lg of ['fr', 'en', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'tr']) {
+// Les neuf langues d'origine sont obligatoires ; l'ukrainien et le malgache (21/12/2026) sont testés dès que app_embarquer.py
+// les a embarqués (scripts/verifier-contenu.cjs, lui, exige les onze avant toute publication).
+for (const lg of ['fr', 'en', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'tr', 'uk', 'mg'].filter((l) => !['uk', 'mg'].includes(l) || registre.has('c/' + l + '-index.json'))) {
   test(`${lg} : tous les articles réels sont lisibles au premier lancement hors ligne`, async () => {
     // Aucun cache téléchargé ; toutes les tentatives réseau échouent.
     class Directory { get exists() { return false; } }

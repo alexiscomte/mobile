@@ -42,5 +42,11 @@ export const TEXTES3: Record<Langue, T3> = {
   tr: { enLigne: 'Çevrimiçi sürümü gör', ouvrirOutil: 'Aracı aç', faireQuiz: 'Testi yap', etVous: 'Ya siz? Anketlerde oy verin',
         telecharger: 'İçeriği güncelle', telechargement: 'İndiriliyor…', horsLigneOk: 'İçerik güncel. Her şey çevrimdışı kullanılabilir.',
         horsLigneTxt: 'Tüm içerik zaten uygulamanın içinde ve çevrimdışı kullanılabilir. Güncellemeler otomatik indirilir; buradan da başlatabilirsiniz.', introuvable: 'Sayfa çevrimdışı kullanılamıyor.', maj: 'İçerik tarihi',
-        lirePage: 'Sayfayı oku', pays: 'Ülke', ville: 'Şehir' },
+        lirePage: 'Sayfayı oku', pays: 'Ülke', ville: 'Şehir' }, uk: { enLigne: "Переглянути онлайн-версію", ouvrirOutil: "Відкрити інструмент", faireQuiz: "Пройти вікторину", etVous: "А ви? Голосуйте в опитуваннях",
+        telecharger: "Оновити вміст", telechargement: "Завантаження…", horsLigneOk: "Вміст актуальний. Усе доступно офлайн.",
+        horsLigneTxt: "Увесь вміст уже є в застосунку та доступний офлайн. Оновлення завантажуються автоматично; ви також можете запустити їх тут.", introuvable: "Сторінка недоступна офлайн.", maj: "Вміст станом на",
+        lirePage: "Читати сторінку", pays: "Країна", ville: "Місто" }, mg: { enLigne: "Jereo ny endrika an-tserasera", ouvrirOutil: "Sokafy ny fitaovana", faireQuiz: "Ataovy ny fitsapana", etVous: "Ary ianao? Mifidiana amin’ny fitsapan-kevitra",
+        telecharger: "Havaozy ny votoatiny", telechargement: "Eo am-pampidinana…", horsLigneOk: "Efa vaovao ny votoatiny. Azo jerena tsy mila aterineto ny rehetra.",
+        horsLigneTxt: "Efa ato anatin’ny fampiharana avokoa ny votoatiny rehetra ary azo jerena tsy mila aterineto. Midina ho azy ny fanavaozana; azonao atomboka eto koa izany.", introuvable: "Tsy azo jerena tsy mila aterineto ity pejy ity.", maj: "Votoatiny tamin’ny",
+        lirePage: "Vakio ny pejy", pays: "Firenena", ville: "Tanàna" },
 };

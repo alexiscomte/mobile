@@ -169,7 +169,7 @@ export default function Sondages() {
 }
 
 function titre(lg: Langue): string {
-  return { fr: 'Les sondages', en: 'The polls', de: 'Die Umfragen', es: 'Las encuestas', it: 'I sondaggi', pt: 'As sondagens', nl: 'De peilingen', pl: 'Ankiety', tr: 'Anketler' }[lg];
+  return { fr: 'Les sondages', en: 'The polls', de: 'Die Umfragen', es: 'Las encuestas', it: 'I sondaggi', pt: 'As sondagens', nl: 'De peilingen', pl: 'Ankiety', tr: 'Anketler', uk: "Опитування", mg: "Ny fitsapan-kevitra" }[lg];
 }
 
 const styles = StyleSheet.create({
