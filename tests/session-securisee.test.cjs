@@ -299,9 +299,9 @@ test('refus du serveur : compte suspendu, adresse à confirmer, trop d’essais,
   for (const [rep, attendu] of cas) assert.equal(await connexion(rep).connexionOidc('fr'), attendu, JSON.stringify(rep));
 });
 
-test('messages de refus : neuf langues, « accès suspendu » clair, rien pour ok / invité / annulé', () => {
+test('messages de refus : onze langues, « accès suspendu » clair, rien pour ok / invité / annulé', () => {
   const { messageConnexion } = connexion({ ok: true });
-  for (const lg of ['fr', 'en', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'tr']) {
+  for (const lg of ['fr', 'en', 'de', 'es', 'it', 'pt', 'nl', 'pl', 'tr', 'uk', 'mg']) {
     for (const i of ['bloque', 'adresse', 'trop', 'reseau', 'indisponible', 'relie', 'autre']) assert.ok(messageConnexion(i, lg).length > 10, lg + ' ' + i);
     assert.match(messageConnexion('bloque', lg), /webmaster@affection\.org/);
   }

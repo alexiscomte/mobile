@@ -24,7 +24,7 @@ const LOCAL: Record<Langue, { code: string; rejoindre: string; ou: string }> = {
   de: { code: 'Erhaltener Einladungscode', rejoindre: 'Spiel beitreten', ou: 'oder' }, es: { code: 'Código de invitación recibido', rejoindre: 'Unirse a la partida', ou: 'o' },
   it: { code: 'Codice d’invito ricevuto', rejoindre: 'Unisciti alla partita', ou: 'oppure' }, pt: { code: 'Código de convite recebido', rejoindre: 'Entrar no jogo', ou: 'ou' },
   nl: { code: 'Ontvangen uitnodigingscode', rejoindre: 'Meedoen', ou: 'of' }, pl: { code: 'Otrzymany kod zaproszenia', rejoindre: 'Dołącz do gry', ou: 'lub' },
-  tr: { code: 'Alınan davet kodu', rejoindre: 'Oyuna katıl', ou: 'ya da' },
+  tr: { code: 'Alınan davet kodu', rejoindre: 'Oyuna katıl', ou: 'ya da' }, uk: { code: "Код запрошення отримано", rejoindre: "Приєднатися до гри", ou: "або" }, mg: { code: "Voaray ny kaody fanasana", rejoindre: "Midira amin'ny lalao", ou: "na" },
 };
 type Partie = { code: string; j: string; role: string; t: number };
 type EtatApi = { ok: boolean; etat: 'attente' | 'en_cours' | 'fini'; moi: number; joueurs: { prenom: string; fini: boolean }[]; resultats?: { moi: number[][]; devine: number[][] }; erreur?: string };

@@ -40,7 +40,7 @@ const UI = (ui as { compte: Record<string, TC> }).compte;
 const GOOGLE = conf as { googleIos?: string; googleWeb?: string; facebook?: boolean; linkedin?: boolean; snapchat?: boolean; microsoft?: boolean };
 // Libellé du bouton Microsoft (30/11/2026) : pris dans les textes reçus du site s'ils l'ont, sinon ici (les neuf langues de l'appli).
 const MICROSOFT: Record<string, string> = { fr: 'Se connecter avec Microsoft', en: 'Sign in with Microsoft', de: 'Mit Microsoft anmelden', es: 'Iniciar sesión con Microsoft',
-  it: 'Accedi con Microsoft', pt: 'Iniciar sessão com a Microsoft', nl: 'Inloggen met Microsoft', pl: 'Zaloguj się przez Microsoft', tr: 'Microsoft ile Giriş Yap' };
+  it: 'Accedi con Microsoft', pt: 'Iniciar sessão com a Microsoft', nl: 'Inloggen met Microsoft', pl: 'Zaloguj się przez Microsoft', tr: 'Microsoft ile Giriş Yap', uk: "Увійти через Microsoft", mg: "Midira amin'ny Microsoft" };
 // client Google de la plateforme (iOS : client iOS ; aperçu web : client web) ; aucun sur Android : pas de bouton
 const ID_GOOGLE = Platform.OS === 'ios' ? GOOGLE.googleIos || '' : Platform.OS === 'web' ? GOOGLE.googleWeb || '' : '';
 // iOS : retour de Google par le schéma d'URL inverse du client (déclaré dans app.json, ios.scheme)

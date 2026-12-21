@@ -206,7 +206,7 @@ test('compte.ts : à la connexion, un perso serveur sans consentement est ignor�
   assert.equal(lu('ap.perso:duos'), null, 'ap.perso:duos de l’ancien propriétaire vidé');
 });
 
-test('nav.ts : routage des 9 langues vers /personnalite (solo, Duo ?duo=/#duo=, 301) sans détourner les articles éditoriaux', () => {
+test('nav.ts : routage des 11 langues vers /personnalite (solo, Duo ?duo=/#duo=, 301) sans détourner les articles éditoriaux', () => {
   const appels = [];
   const router = { push: (arg) => appels.push(arg) };
   const nav = charger(SOURCE_NAV, {
@@ -219,7 +219,7 @@ test('nav.ts : routage des 9 langues vers /personnalite (solo, Duo ?duo=/#duo=, 
   });
 
   const sections = nav.SECTIONS_PERSONNALITE;
-  assert.equal(Object.keys(sections).length, 9);
+  assert.equal(Object.keys(sections).length, 11);
 
   for (const [lg, sec] of Object.entries(sections)) {
     const solo = nav.personnaliteDepuisUrl(`https://affectionplus.com/${lg}/${sec.slug}/`);

@@ -26,5 +26,7 @@ export const TEXTES6: Record<Langue, T6> = {
   pl: { appleKo: 'Logowanie przez Apple nie powiodło się.',
         appleCourriel: 'Apple nie przekazało adresu e-mail. Spróbuj ponownie i zgódź się na udostępnienie (lub ukrycie) adresu albo załóż konto na swój adres.' },
   tr: { appleKo: 'Apple ile giriş başarısız oldu.',
-        appleCourriel: 'Apple bir e-posta adresi iletmedi. E-postanızın paylaşılmasına (veya gizlenmesine) izin vererek tekrar deneyin ya da adresinizle bir hesap oluşturun.' },
+        appleCourriel: 'Apple bir e-posta adresi iletmedi. E-postanızın paylaşılmasına (veya gizlenmesine) izin vererek tekrar deneyin ya da adresinizle bir hesap oluşturun.' }, uk: { appleKo: "Не вдалося увійти через Apple.",
+        appleCourriel: "Apple не передала адресу електронної пошти. Спробуйте ще раз і дозвольте поділитися вашою адресою (або приховати її), або створіть обліковий запис зі своєю адресою." }, mg: { appleKo: "Tsy nahomby ny fidirana tamin'ny Apple.",
+        appleCourriel: "Tsy nizara adiresy mailaka i Apple. Andramo indray ka ekeo ny fizarana ny adiresinao (na ny fanafenana azy), na mamoròna kaonty amin'ny adiresinao." },
 };
