@@ -112,7 +112,9 @@ xcodebuild -workspace AffectionPlus.xcworkspace -scheme AffectionPlus -configura
   -derivedDataPath $HOME/Library/Developer/Xcode/DerivedData/AffectionPlus-device \
   -archivePath "$ARCHIVE" archive | tail -3
 
-xcodebuild -exportArchive -archivePath "$ARCHIVE" -exportOptionsPlist ExportOptions.plist \
+# /usr/bin/rsync (openrsync) lance le « rsync » trouvé dans le PATH ; celui de Homebrew (3.5) refuse l'option -E
+# d'Xcode (« Copy failed », 22/12/2026) : l'export se fait avec le PATH du système seulement.
+PATH=/usr/bin:/bin:/usr/sbin:/sbin xcodebuild -exportArchive -archivePath "$ARCHIVE" -exportOptionsPlist ExportOptions.plist \
   -exportPath "$ARCHIVE/../export-$BUILD" \
   -authenticationKeyPath "$CLE" -authenticationKeyID $CLE_ID -authenticationKeyIssuerID $EMETTEUR | tail -3
 
