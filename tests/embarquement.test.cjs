@@ -30,7 +30,7 @@ function fixture(t) {
 }
 
 test('valide les onze langues sans serveur ni dépôt du site', (t) => {
-  assert.deepEqual(verifier(fixture(t), null), { pages: 11, fichiers: 45, langues: 11, siteCompare: false });
+  assert.deepEqual(verifier(fixture(t), null), { pages: 11, webSeul: 0, fichiers: 45, langues: 11, siteCompare: false });
 });
 test('refuse un paquet physiquement absent', (t) => {
   const root = fixture(t);
