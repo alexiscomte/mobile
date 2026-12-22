@@ -11,8 +11,6 @@
 		1FD7F3E645C0494E8C9744D1 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = D2C52C1A35DA468E8A149799 /* InfoPlist.strings */; };
 		224586EBB90948ED9AC68EC1 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 969770D5B3764D7280076271 /* InfoPlist.strings */; };
 		25A0AE1369784FC28DDFA044 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = BAD47A703CFE430EB15B8E9B /* InfoPlist.strings */; };
-		DC4D96483B0B1FBF6CFD2BB6 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 03910F3799253F9FFD70F2B4 /* InfoPlist.strings */; };
-		C0F11D46C8B159DE416661AA /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = A40305755C3CA21D8E5D53D6 /* InfoPlist.strings */; };
 		2CD38ADD367C4607B8490457 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 19C2D8D86FB540AB91D0EE06 /* PrivacyInfo.xcprivacy */; };
 		33423A55216242E295B33E1A /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 15D58E3B44AE456780A5CD15 /* InfoPlist.strings */; };
 		3CB4CB14F9F1E149926AEC59 /* libPods-AffectionPlus.a in Frameworks */ = {isa = PBXBuildFile; fileRef = A9E1EB22BBA3B0804391FDBD /* libPods-AffectionPlus.a */; };
@@ -22,12 +20,15 @@
 		A1D2491BF6830DC816A7C402 /* ExpoModulesProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4940CC63B438E6E50B7558C4 /* ExpoModulesProvider.swift */; };
 		B5C0EF04BA49442C9C0ADC9B /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 0772C4012C724C8B979D84C5 /* InfoPlist.strings */; };
 		BB2F792D24A3F905000567C9 /* Expo.plist in Resources */ = {isa = PBXBuildFile; fileRef = BB2F792C24A3F905000567C9 /* Expo.plist */; };
+		C0F11D46C8B159DE416661AA /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = A40305755C3CA21D8E5D53D6 /* InfoPlist.strings */; };
+		DC4D96483B0B1FBF6CFD2BB6 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 03910F3799253F9FFD70F2B4 /* InfoPlist.strings */; };
 		DFA953F13402454D9979E420 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 59AF870A15174755A4B7BBDC /* InfoPlist.strings */; };
 		E51A5A0E834B43188D41EC6B /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = D492157DA3D544D6AA7FB9D2 /* InfoPlist.strings */; };
 		F11748422D0307B40044C1D9 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11748412D0307B40044C1D9 /* AppDelegate.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		03910F3799253F9FFD70F2B4 /* InfoPlist.strings */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 4; includeInIndex = 0; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = mg.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		0772C4012C724C8B979D84C5 /* InfoPlist.strings */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 4; includeInIndex = 0; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = fr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* AffectionPlus.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AffectionPlus.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = AffectionPlus/Images.xcassets; sourceTree = "<group>"; };
@@ -40,11 +41,10 @@
 		59AF870A15174755A4B7BBDC /* InfoPlist.strings */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 4; includeInIndex = 0; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = pt.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		6136EAE60F68B5060A77221E /* Pods-AffectionPlus.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AffectionPlus.debug.xcconfig"; path = "Target Support Files/Pods-AffectionPlus/Pods-AffectionPlus.debug.xcconfig"; sourceTree = "<group>"; };
 		969770D5B3764D7280076271 /* InfoPlist.strings */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 4; includeInIndex = 0; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		A40305755C3CA21D8E5D53D6 /* InfoPlist.strings */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 4; includeInIndex = 0; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = uk.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		A9E1EB22BBA3B0804391FDBD /* libPods-AffectionPlus.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-AffectionPlus.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		AA286B85B6C04FC6940260E9 /* SplashScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = SplashScreen.storyboard; path = AffectionPlus/SplashScreen.storyboard; sourceTree = "<group>"; };
 		BAD47A703CFE430EB15B8E9B /* InfoPlist.strings */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 4; includeInIndex = 0; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = tr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
-		03910F3799253F9FFD70F2B4 /* InfoPlist.strings */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 4; includeInIndex = 0; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = mg.lproj/InfoPlist.strings; sourceTree = "<group>"; };
-		A40305755C3CA21D8E5D53D6 /* InfoPlist.strings */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 4; includeInIndex = 0; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = uk.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		BB2F792C24A3F905000567C9 /* Expo.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Expo.plist; sourceTree = "<group>"; };
 		D2C52C1A35DA468E8A149799 /* InfoPlist.strings */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 4; includeInIndex = 0; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = it.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		D492157DA3D544D6AA7FB9D2 /* InfoPlist.strings */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 4; includeInIndex = 0; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = es.lproj/InfoPlist.strings; sourceTree = "<group>"; };
@@ -133,15 +133,6 @@
 			path = Pods;
 			sourceTree = "<group>";
 		};
-		461D31B2B7A548E5A3A0B3FC /* tr.lproj */ = {
-			isa = PBXGroup;
-			children = (
-				BAD47A703CFE430EB15B8E9B /* InfoPlist.strings */,
-			);
-			name = tr.lproj;
-			path = "";
-			sourceTree = "<group>";
-		};
 		453FB8FBA6F8ECA4CE056BA7 /* mg.lproj */ = {
 			isa = PBXGroup;
 			children = (
@@ -151,12 +142,12 @@
 			path = "";
 			sourceTree = "<group>";
 		};
-		D35A875CAEEC108947C847F6 /* uk.lproj */ = {
+		461D31B2B7A548E5A3A0B3FC /* tr.lproj */ = {
 			isa = PBXGroup;
 			children = (
-				A40305755C3CA21D8E5D53D6 /* InfoPlist.strings */,
+				BAD47A703CFE430EB15B8E9B /* InfoPlist.strings */,
 			);
-			name = uk.lproj;
+			name = tr.lproj;
 			path = "";
 			sourceTree = "<group>";
 		};
@@ -253,6 +244,15 @@
 			);
 			name = Supporting;
 			path = AffectionPlus/Supporting;
+			sourceTree = "<group>";
+		};
+		D35A875CAEEC108947C847F6 /* uk.lproj */ = {
+			isa = PBXGroup;
+			children = (
+				A40305755C3CA21D8E5D53D6 /* InfoPlist.strings */,
+			);
+			name = uk.lproj;
+			path = "";
 			sourceTree = "<group>";
 		};
 		EC08FEE183954AD28260CE01 /* de.lproj */ = {
@@ -499,7 +499,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = AffectionPlus/AffectionPlus.entitlements;
-				CURRENT_PROJECT_VERSION = 2026120811;
+				CURRENT_PROJECT_VERSION = 2026122210;
 				ENABLE_BITCODE = NO;
 				GCC_PREPROCESSOR_DEFINITIONS = (
 					"$(inherited)",
@@ -512,7 +512,7 @@
 					"@executable_path/Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 13.4;
-				MARKETING_VERSION = 1.2.0;
+				MARKETING_VERSION = 1.3.0;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-ObjC",
@@ -538,7 +538,7 @@
 				CODE_SIGN_ENTITLEMENTS = AffectionPlus/AffectionPlus.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Distribution";
 				CODE_SIGN_STYLE = Manual;
-				CURRENT_PROJECT_VERSION = 2026120811;
+				CURRENT_PROJECT_VERSION = 2026122210;
 				DEVELOPMENT_TEAM = 896HJK88A8;
 				INFOPLIST_FILE = AffectionPlus/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
@@ -547,7 +547,7 @@
 					"@executable_path/Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 13.4;
-				MARKETING_VERSION = 1.2.0;
+				MARKETING_VERSION = 1.3.0;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-ObjC",

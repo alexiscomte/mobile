@@ -45,6 +45,7 @@ function verifier(racine = path.resolve(__dirname, '..'), site = process.env.AP_
     assert.ok(registre.has('i/' + m[1]), 'Image non enregistrée : ' + url);
   };
   let pages = 0;
+  let webSeul = 0;
   for (const lg of LANGUES) {
     const idx = lire('c/' + lg + '-index.json');
     assert.ok(idx.pages.length > 0, 'Catalogue vide : ' + lg);
@@ -61,7 +62,14 @@ function verifier(racine = path.resolve(__dirname, '..'), site = process.env.AP_
       pages++;
     }
     for (const row of lire('s/' + lg + '.json')) {
-      assert.ok(adresses.has(row[0].split('#')[0]), 'Résultat de recherche absent hors ligne : ' + row[0]);
+      const page = row[0].split('#')[0];
+      if (adresses.has(page)) continue;
+      // Pages du site volontairement absentes de l'appli (test d'aura, test de QI et étude du site, quel chien, tests avant de payer :
+      // outils/gen/app_contenu.py, « web_seul ») : l'écran article propose alors « Voir la version en ligne ». Acceptées seulement si
+      // la page existe sur le site (contrôle fait sur la machine de préparation, où le site est présent).
+      assert.ok(sourceDisponible, 'Résultat de recherche absent hors ligne : ' + row[0]);
+      assert.ok(fs.existsSync(path.join(site, page)), 'Résultat de recherche vers une page inexistante : ' + row[0]);
+      webSeul++;
     }
     const quiz = lire('q/' + lg + '.json');
     for (const m of JSON.stringify(quiz).matchAll(/"(assets\/[^"\\]+\.(?:webp|png|jpe?g|svg|gif))"/g)) {
@@ -73,13 +81,13 @@ function verifier(racine = path.resolve(__dirname, '..'), site = process.env.AP_
       assert.deepEqual(idx, attendu, 'Catalogue différent du site : ' + lg);
     }
   }
-  return { pages, fichiers: registre.size, langues: LANGUES.length, siteCompare: !!sourceDisponible };
+  return { pages, webSeul, fichiers: registre.size, langues: LANGUES.length, siteCompare: !!sourceDisponible };
 }
 
 if (require.main === module) {
   try {
     const r = verifier();
-    console.log(`Contenu hors ligne vérifié : ${r.pages} pages, ${r.langues} langues, ${r.fichiers} ressources${r.siteCompare ? ', identiques aux exports du site' : ''}.`);
+    console.log(`Contenu hors ligne vérifié : ${r.pages} pages, ${r.langues} langues, ${r.fichiers} ressources${r.siteCompare ? ', identiques aux exports du site' : ''}${r.webSeul ? ', ' + r.webSeul + ' résultats de recherche vers des pages du site seulement' : ''}.`);
   } catch (e) {
     console.error('Contenu hors ligne incomplet : ' + e.message);
     process.exitCode = 1;
