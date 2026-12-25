@@ -1503,6 +1503,7 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/conseils-famille-phrases-de-parents-qui-blessent-v20261220-4-800.webp": require("../assets/embarque/i/photos/conseils-famille-phrases-de-parents-qui-blessent-v20261220-4-800.webp"),
   "i/photos/conseils-famille-phrases-de-parents-qui-blessent-v20261224-1-800.webp": require("../assets/embarque/i/photos/conseils-famille-phrases-de-parents-qui-blessent-v20261224-1-800.webp"),
   "i/photos/conseils-famille-phrases-de-parents-qui-blessent-v20261224-2-800.webp": require("../assets/embarque/i/photos/conseils-famille-phrases-de-parents-qui-blessent-v20261224-2-800.webp"),
+  "i/photos/conseils-famille-phrases-de-parents-qui-blessent-v20261225-1-800.webp": require("../assets/embarque/i/photos/conseils-famille-phrases-de-parents-qui-blessent-v20261225-1-800.webp"),
   "i/photos/conseils-famille-prenoms-choisir-prenom-bebe-1-800.webp": require("../assets/embarque/i/photos/conseils-famille-prenoms-choisir-prenom-bebe-1-800.webp"),
   "i/photos/conseils-famille-prenoms-choisir-prenom-bebe-2-800.webp": require("../assets/embarque/i/photos/conseils-famille-prenoms-choisir-prenom-bebe-2-800.webp"),
   "i/photos/conseils-famille-prenoms-prenom-personnalite-1-800.webp": require("../assets/embarque/i/photos/conseils-famille-prenoms-prenom-personnalite-1-800.webp"),
@@ -2229,6 +2230,9 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/se-connaitre-introverti-extraverti-ambiverti-v20261219-1-800.webp": require("../assets/embarque/i/photos/se-connaitre-introverti-extraverti-ambiverti-v20261219-1-800.webp"),
   "i/photos/se-connaitre-introverti-extraverti-ambiverti-v20261219-2-800.webp": require("../assets/embarque/i/photos/se-connaitre-introverti-extraverti-ambiverti-v20261219-2-800.webp"),
   "i/photos/se-connaitre-introverti-extraverti-ambiverti-v20261219-3-800.webp": require("../assets/embarque/i/photos/se-connaitre-introverti-extraverti-ambiverti-v20261219-3-800.webp"),
+  "i/photos/se-connaitre-maturite-emotionnelle-v20261225-1-800.webp": require("../assets/embarque/i/photos/se-connaitre-maturite-emotionnelle-v20261225-1-800.webp"),
+  "i/photos/se-connaitre-maturite-emotionnelle-v20261225-2-800.webp": require("../assets/embarque/i/photos/se-connaitre-maturite-emotionnelle-v20261225-2-800.webp"),
+  "i/photos/se-connaitre-maturite-emotionnelle-v20261225-3-800.webp": require("../assets/embarque/i/photos/se-connaitre-maturite-emotionnelle-v20261225-3-800.webp"),
   "i/photos/sexualite-aphrodisiaques-1-800.webp": require("../assets/embarque/i/photos/sexualite-aphrodisiaques-1-800.webp"),
   "i/photos/sexualite-aphrodisiaques-2-800.webp": require("../assets/embarque/i/photos/sexualite-aphrodisiaques-2-800.webp"),
   "i/photos/sexualite-aphrodisiaques-3-800.webp": require("../assets/embarque/i/photos/sexualite-aphrodisiaques-3-800.webp"),
@@ -2552,6 +2556,7 @@ export const REGISTRE: Record<string, number> = {
   "i/vignettes/picto-1ee2749ea944.svg": require("../assets/embarque/i/vignettes/picto-1ee2749ea944.svg.dat"),
   "i/vignettes/picto-1f488868424a.svg": require("../assets/embarque/i/vignettes/picto-1f488868424a.svg.dat"),
   "i/vignettes/picto-1fcf74d0fe3e.svg": require("../assets/embarque/i/vignettes/picto-1fcf74d0fe3e.svg.dat"),
+  "i/vignettes/picto-2118cd4ae7f5.svg": require("../assets/embarque/i/vignettes/picto-2118cd4ae7f5.svg.dat"),
   "i/vignettes/picto-21548b7e641f.svg": require("../assets/embarque/i/vignettes/picto-21548b7e641f.svg.dat"),
   "i/vignettes/picto-218551c887fa.svg": require("../assets/embarque/i/vignettes/picto-218551c887fa.svg.dat"),
   "i/vignettes/picto-235ee095974a.svg": require("../assets/embarque/i/vignettes/picto-235ee095974a.svg.dat"),
@@ -3180,4 +3185,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-24T20:31:05Z";
+export const VERSION_EMBARQUEE = "2026-12-25T10:20:08Z";
