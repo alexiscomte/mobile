@@ -1551,6 +1551,10 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/conseils-ghosting-4-800.webp": require("../assets/embarque/i/photos/conseils-ghosting-4-800.webp"),
   "i/photos/conseils-ghosting-5-800.webp": require("../assets/embarque/i/photos/conseils-ghosting-5-800.webp"),
   "i/photos/conseils-ghosting-6-800.webp": require("../assets/embarque/i/photos/conseils-ghosting-6-800.webp"),
+  "i/photos/conseils-hormones-et-cerveau-de-l-amour-v20261226-1-800.webp": require("../assets/embarque/i/photos/conseils-hormones-et-cerveau-de-l-amour-v20261226-1-800.webp"),
+  "i/photos/conseils-hormones-et-cerveau-de-l-amour-v20261226-2-800.webp": require("../assets/embarque/i/photos/conseils-hormones-et-cerveau-de-l-amour-v20261226-2-800.webp"),
+  "i/photos/conseils-hormones-et-cerveau-de-l-amour-v20261226-3-800.webp": require("../assets/embarque/i/photos/conseils-hormones-et-cerveau-de-l-amour-v20261226-3-800.webp"),
+  "i/photos/conseils-hormones-et-cerveau-de-l-amour-v20261226-4-800.webp": require("../assets/embarque/i/photos/conseils-hormones-et-cerveau-de-l-amour-v20261226-4-800.webp"),
   "i/photos/conseils-hygiene-de-vie-activite-physique-1-800.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-activite-physique-1-800.webp"),
   "i/photos/conseils-hygiene-de-vie-activite-physique-2-800.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-activite-physique-2-800.webp"),
   "i/photos/conseils-hygiene-de-vie-activite-physique-3-800.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-activite-physique-3-800.webp"),
@@ -2183,6 +2187,8 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/sante-troubles-erection-6-800.webp": require("../assets/embarque/i/photos/sante-troubles-erection-6-800.webp"),
   "i/photos/sante-troubles-erection-7-800.webp": require("../assets/embarque/i/photos/sante-troubles-erection-7-800.webp"),
   "i/photos/sante-troubles-erection-8-800.webp": require("../assets/embarque/i/photos/sante-troubles-erection-8-800.webp"),
+  "i/photos/sante-vaginisme-v20261226-1-800.webp": require("../assets/embarque/i/photos/sante-vaginisme-v20261226-1-800.webp"),
+  "i/photos/sante-vaginisme-v20261226-2-800.webp": require("../assets/embarque/i/photos/sante-vaginisme-v20261226-2-800.webp"),
   "i/photos/sante-varicocele-v20261224-1-800.webp": require("../assets/embarque/i/photos/sante-varicocele-v20261224-1-800.webp"),
   "i/photos/sante-varicocele-v20261224-1-de-800.webp": require("../assets/embarque/i/photos/sante-varicocele-v20261224-1-de-800.webp"),
   "i/photos/sante-varicocele-v20261224-1-en-800.webp": require("../assets/embarque/i/photos/sante-varicocele-v20261224-1-en-800.webp"),
@@ -2750,6 +2756,7 @@ export const REGISTRE: Record<string, number> = {
   "i/vignettes/picto-8f22da795641.svg": require("../assets/embarque/i/vignettes/picto-8f22da795641.svg.dat"),
   "i/vignettes/picto-8fe1355fb1f1.svg": require("../assets/embarque/i/vignettes/picto-8fe1355fb1f1.svg.dat"),
   "i/vignettes/picto-90c69ef6f936.svg": require("../assets/embarque/i/vignettes/picto-90c69ef6f936.svg.dat"),
+  "i/vignettes/picto-9137356c45aa.svg": require("../assets/embarque/i/vignettes/picto-9137356c45aa.svg.dat"),
   "i/vignettes/picto-91b265c7619c.svg": require("../assets/embarque/i/vignettes/picto-91b265c7619c.svg.dat"),
   "i/vignettes/picto-920dc0d30d91.svg": require("../assets/embarque/i/vignettes/picto-920dc0d30d91.svg.dat"),
   "i/vignettes/picto-92bfa340ec7e.svg": require("../assets/embarque/i/vignettes/picto-92bfa340ec7e.svg.dat"),
@@ -3219,4 +3226,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-26T10:25:01Z";
+export const VERSION_EMBARQUEE = "2026-12-26T16:37:10Z";
