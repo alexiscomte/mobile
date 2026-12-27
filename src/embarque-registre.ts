@@ -3346,4 +3346,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-27T13:32:41Z";
+export const VERSION_EMBARQUEE = "2026-12-27T13:34:48Z";
