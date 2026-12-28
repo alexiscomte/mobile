@@ -428,7 +428,7 @@ type Proprio = { id: string; a?: string; d?: Instantane };
 type Saisies = { profil: Record<string, unknown>; scores: Record<string, unknown>; favoris: unknown[]; compat: unknown[] };
 /** Données de l'appareil liées à une personne (synchronisées ou non), effacées quand elles appartiennent à un autre compte (plus apq:*,
  *  ap.sondage:* et ap.perso:*). */
-const DONNEES_PERSO = [K_PROFIL, K_FAVS, K_QDJ, K_JEU2, K_CT, K_PERSO_PROFIL, K_PERSO_QATTACH, K_PERSO_DUOS, K_SJ, K_SALE, K_ESSAI, K_BASE, K_EMPREINTE, 'ap.lettre', 'ap.messages'];
+const DONNEES_PERSO = [K_PROFIL, K_FAVS, K_QDJ, K_JEU2, K_CT, K_PERSO_PROFIL, K_PERSO_QATTACH, K_PERSO_DUOS, K_SJ, K_SALE, K_ESSAI, K_BASE, K_EMPREINTE, 'ap.lettre', 'ap.messages', 'ap.jeune', 'ap.jeune.suivi'];
 let proprioMem = '', proprioAdr = '';
 /** Empreinte de l'adresse d'un compte (jamais l'adresse en clair) ; '' sans adresse. Même calcul que compte.js idDe. */
 export function idDe(courriel: unknown): string { const s = String(courriel || '').trim().toLowerCase(); return s ? empreinte('ap:' + s) : ''; }

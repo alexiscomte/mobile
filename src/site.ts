@@ -81,7 +81,7 @@ var P=${pr},A=${ad},wo={};try{wo=JSON.parse(localStorage.getItem('ap.compte.prop
 var wp=typeof wo.id==='string'?wo.id:'',wa=typeof wo.a==='string'?wo.a:'',cp=P.indexOf('c:')===0,cw=wp.indexOf('c:')===0,fp=cp?A:P,fw=cw?wa:wp;
 var meme=P===wp||(P!==''&&wp!==''&&!(cp&&cw)&&fp!==''&&fp===fw);
 if(!meme){var ks=[];for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&(k.indexOf('apq:')===0||k.indexOf('ap.sondage:')===0)){ks.push(k);}}
-ks.concat(['ap.profil','ap.favoris','ap.qdj','ap.jeu2','ap.compat','ap.sondage.jeton','ap.compte.sale','ap.compte.essai','ap.compte.base','ap.compte.empreinte','ap.lettre','ap_naissance','ap.messages']).forEach(function(k){localStorage.removeItem(k);});
+ks.concat(['ap.profil','ap.favoris','ap.qdj','ap.jeu2','ap.compat','ap.sondage.jeton','ap.compte.sale','ap.compte.essai','ap.compte.base','ap.compte.empreinte','ap.lettre','ap_naissance','ap.messages','ap.jeune','ap.jeune.suivi']).forEach(function(k){localStorage.removeItem(k);});
 if(P){localStorage.setItem('ap.compte.proprio',JSON.stringify(cp&&A?{id:P,a:A}:{id:P}));}else{localStorage.removeItem('ap.compte.proprio');}}
 var n=${p};var a={};try{a=JSON.parse(localStorage.getItem('ap.profil')||'{}')||{};}catch(e){}
 var ch=false;for(var k in n){if(n[k]!==null&&n[k]!==undefined&&n[k]!==''&&JSON.stringify(a[k])!==JSON.stringify(n[k])){a[k]=n[k];ch=true;}}

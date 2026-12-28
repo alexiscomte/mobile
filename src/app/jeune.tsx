@@ -1,15 +1,18 @@
-// Fenêtre de jeûne intermittent, natif (français) : question de santé, horaires, première semaine. La réponse de santé n'est ni gardée
-// ni envoyée ; rien ne part vers le serveur. Textes repris de la page du site (outils/gen/jeune.py).
+// Fenêtre de jeûne intermittent, natif (français) : question de santé, horaires, première semaine, minuteur et repas
+// (components/jeune-suivi). Les horaires sont gardés sur l'appareil, jamais la réponse de santé ; rien ne part vers le serveur. Textes repris de la page du site (outils/gen/jeune.py).
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Stack, useRouter } from 'expo-router';
 import * as WebBrowser from 'expo-web-browser';
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { Bouton, Champ, Erreur, F, Note } from '@/components/form';
-import { premiereSemaine, type Experience, type Repas } from '@/moteur/jeune';
+import { Minuteur, RepasFaciles } from '@/components/jeune-suivi';
+import { premiereSemaine, type Experience, type Horaires, type Repas } from '@/moteur/jeune';
 import { page, url } from '@/site';
 import { COULEURS } from '@/theme';
 
+const CLE = 'ap.jeune';   // { r: horaires }, gardés une fois la fenêtre affichée
 const EXCLUS = ['moins de 18 ans, ou plus de 70 ans', 'grossesse, projet de grossesse ou allaitement', 'trouble du comportement alimentaire, actuel ou passé',
   'diabète, ou antécédents de malaises par manque de sucre', 'traitement quotidien, maladie du cœur, des reins ou du foie', 'poids déjà bas (IMC inférieur à 18,5)'];
 const REPAS: [Repas, string][] = [['matin', 'Le petit-déjeuner : je peux dîner tôt'], ['soir', 'Le dîner : je peux décaler le premier repas']];
@@ -42,11 +45,23 @@ export default function Jeune() {
   // le plan de quatre semaines est sur la page du site, vendu par achat intégré
   const planSemaines = () => router.push({ pathname: '/page', params: { url: url(page('jeune', 'fr').u), titre: '' } });
 
+  // horaires déjà donnés (donc question de santé déjà passée) : on retrouve sa fenêtre et son minuteur
+  useEffect(() => {
+    AsyncStorage.getItem(CLE).then((v) => {
+      const r = v ? (JSON.parse(v) as { r?: Horaires }).r : undefined;
+      if (!r || !REPAS.some(([k]) => k === r.repas) || !EXP.some(([k]) => k === r.exp)) return;
+      const s = premiereSemaine(r);
+      if (!s) return;
+      setLever(r.lever); setCoucher(r.coucher); setRepas(r.repas); setExp(r.exp); setRes(s); setSante('non');
+    }).catch(() => undefined);
+  }, []);
+
   const voir = () => {
     if (!repas || !exp) { setErreur('Répondez aux deux questions à choix.'); return; }
     const s = premiereSemaine({ lever, coucher, repas, exp });
     if (!s) { setErreur('Vérifiez vos horaires (par exemple 07:00) : entre le lever et le coucher, il faut de 14 à 20 heures.'); return; }
     setErreur(''); setRes(s);
+    AsyncStorage.setItem(CLE, JSON.stringify({ r: { lever, coucher, repas, exp } })).catch(() => undefined);
   };
   const changer = (f: () => void) => { f(); setRes(null); setErreur(''); };
 
@@ -71,6 +86,7 @@ export default function Jeune() {
           </View>
         ) : (
           <View>
+            {res ? null : (<>
             <Champ label="Heure de lever, un jour ordinaire" value={lever} onChangeText={(v) => changer(() => setLever(v))} keyboardType="numbers-and-punctuation" maxLength={5} />
             <Champ label="Heure de coucher" value={coucher} onChangeText={(v) => changer(() => setCoucher(v))} keyboardType="numbers-and-punctuation" maxLength={5} />
             <Text style={F.h3}>Quel repas vous tient le plus à cœur ?</Text>
@@ -79,6 +95,7 @@ export default function Jeune() {
             {EXP.map(([k, t]) => <Choix key={k} titre={t} actif={exp === k} onPress={() => changer(() => setExp(k))} />)}
             <Bouton titre="Voir ma fenêtre" onPress={voir} />
             <Erreur>{erreur}</Erreur>
+            </>)}
             {res ? (
               <View style={styles.carte} accessibilityLiveRegion="polite">
                 <Text style={F.h3} accessibilityRole="header">Votre fenêtre pour la première semaine</Text>
@@ -89,8 +106,11 @@ export default function Jeune() {
                 <Text style={styles.p}>• Hors de la fenêtre : eau, thé ou café sans sucre ni lait.</Text>
                 <Text style={styles.p}>• Ne mangez pas deux fois plus au dernier repas pour « tenir ».</Text>
                 <Text style={styles.p}>• Vertiges, maux de tête qui durent, anxiété : mangez, et arrêtez.</Text>
+                <Bouton titre="Changer mes horaires" onPress={() => setRes(null)} secondaire />
               </View>
             ) : null}
+            {res ? <Minuteur objectif={res.jeuner} /> : null}
+            {res ? <RepasFaciles sortes={res.sortes} heures={res.repas} /> : null}
           </View>
         )}
         {res ? <Bouton titre="Plan sur quatre semaines" onPress={planSemaines} /> : null}

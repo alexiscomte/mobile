@@ -1,0 +1,122 @@
+{
+ "t_h": "Mon minuteur",
+ "t_pret": "Touchez le bouton à la fin de votre dernier repas. Objectif du moment : {h} heures sans manger.",
+ "t_commencer": "J’ai fini de manger",
+ "t_deja": "J’ai fini plus tôt",
+ "t_corriger": "Corriger l’heure de début",
+ "t_valider": "Valider",
+ "t_manque": "Indiquez une heure.",
+ "t_aria": "Avancement du jeûne",
+ "t_reste": "Encore {reste} : vous pourrez manger vers {heure}. Si vous ne vous sentez pas bien, mangez maintenant.",
+ "t_atteint": "Objectif atteint : c’est l’heure de manger. Aller plus loin n’apporte rien ici.",
+ "t_manger": "Je mange maintenant",
+ "t_annuler": "Annuler ce jeûne",
+ "t_oubli": "Le minuteur tourne depuis plus de 24 heures : il a sans doute été oublié. Ce jeûne ne sera pas compté.",
+ "t_oubli_ok": "Remettre à zéro",
+ "t_note": "C’est noté. Bon appétit.",
+ "t_court": "Moins d’une heure : ce n’est pas compté.",
+ "t_efface": "C’est effacé.",
+ "t_sept": "Vos sept derniers jours",
+ "t_bilan": "{n} jeûnes notés, {moyenne} en moyenne. Objectif atteint : {tenus} sur {n}.",
+ "t_bilan1": "1 jeûne noté, {moyenne}.",
+ "t_tenu": "(objectif de {h} h atteint)",
+ "t_effacer": "Effacer mon suivi",
+ "t_effacer_sur": "Effacer tous les jeûnes notés sur cet appareil ?",
+ "t_prive": "Gardé sur cet appareil seulement. Nous ne suivons pas votre poids.",
+ "m_h": "Trois repas faciles",
+ "m_vers": "{nom}, vers {h}",
+ "m_noms": {
+  "matin": "Premier repas",
+  "midi": "Repas principal",
+  "leger": "Repas léger",
+  "soir": "Dernier repas"
+ },
+ "m_autre": "D’autres idées",
+ "m_note": "Des idées, pas des obligations. Adaptez les quantités à votre faim, et écartez ce qui vous est interdit ou provoque une allergie.",
+ "repas_idees": {
+  "matin": [
+   [
+    "Tartines de pain complet et fromage blanc.",
+    "Ajoutez un fruit frais et quelques noix. 5 minutes."
+   ],
+   [
+    "Flocons d’avoine au lait et à la pomme.",
+    "Chauffez 5 minutes avec la pomme en dés et un peu de cannelle."
+   ],
+   [
+    "Œufs brouillés et pain complet.",
+    "Deux œufs à feu doux, une tomate ou un fruit à côté. 10 minutes."
+   ],
+   [
+    "Yaourt nature, muesli sans sucre ajouté et poire.",
+    "Tout dans un bol. 3 minutes."
+   ],
+   [
+    "Tartine de houmous et crudités.",
+    "Pain complet, houmous, concombre ou carotte râpée. 5 minutes."
+   ]
+  ],
+  "midi": [
+   [
+    "Salade de lentilles, carottes et œuf dur.",
+    "Lentilles en bocal rincées, huile de colza, vinaigre. 10 minutes."
+   ],
+   [
+    "Semoule complète, pois chiches et légumes.",
+    "Légumes surgelés poêlés, pois chiches en bocal, cumin. 15 minutes."
+   ],
+   [
+    "Pâtes complètes, brocolis et thon.",
+    "Cuisez les brocolis avec les pâtes, ajoutez le thon et un filet d’huile d’olive. 15 minutes."
+   ],
+   [
+    "Riz complet, haricots rouges et maïs.",
+    "Tomates concassées, oignon, un peu de paprika. 15 minutes si le riz est déjà cuit."
+   ],
+   [
+    "Poulet, haricots verts et pommes de terre.",
+    "Pommes de terre à l’eau, haricots surgelés, poulet à la poêle. 25 minutes."
+   ]
+  ],
+  "leger": [
+   [
+    "Yaourt nature, fruit et noix.",
+    "Une petite poignée de noix sans sel suffit. 2 minutes."
+   ],
+   [
+    "Tartine de fromage et crudités.",
+    "Pain complet, fromage, radis ou carotte. 5 minutes."
+   ],
+   [
+    "Houmous et bâtonnets de légumes.",
+    "Avec une tranche de pain complet. 5 minutes."
+   ],
+   [
+    "Fromage blanc et compote sans sucre ajouté.",
+    "Ajoutez des flocons d’avoine si vous avez faim. 2 minutes."
+   ]
+  ],
+  "soir": [
+   [
+    "Soupe de légumes, œufs et pain complet.",
+    "Soupe maison ou du commerce peu salée, œufs mollets. 15 minutes."
+   ],
+   [
+    "Sardines, pommes de terre et salade verte.",
+    "Sardines en boîte, citron, pommes de terre à l’eau. 20 minutes."
+   ],
+   [
+    "Omelette aux champignons et salade.",
+    "Poêlez les champignons d’abord, servez avec du pain complet. 15 minutes."
+   ],
+   [
+    "Curry de pois chiches aux épinards.",
+    "Épinards surgelés, tomates concassées, curry, riz complet. 20 minutes."
+   ],
+   [
+    "Poisson au four et courgettes.",
+    "Filets surgelés, courgettes en rondelles, huile d’olive, 25 minutes au four, avec du riz ou du pain."
+   ]
+  ]
+ }
+}

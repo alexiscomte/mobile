@@ -245,7 +245,7 @@ export function ProfilProvider({ children }: { children: React.ReactNode }) {
     await oublierSynchro();   // les modifications non envoyées sont oubliées aussi : elles ne doivent pas vider le compte à la prochaine connexion
     profilRef.current = {}; extras.current = {}; favorisRef.current = [];
     setProfilEtat({}); setFavorisEtat([]);
-    await AsyncStorage.multiRemove([K.profil, K.favoris, 'ap.lettre']);   // ap.lettre : lettre d'un invité (lettre.ts, 07/10/2026)
+    await AsyncStorage.multiRemove([K.profil, K.favoris, 'ap.lettre', 'ap.jeune', 'ap.jeune.suivi']);   // ap.lettre : lettre d'un invité (lettre.ts, 07/10/2026)
   }, []);
 
   const valeur = useMemo<Etat>(() => ({ pret, profil, favoris, langue, compte, setProfil, fusionnerProfil, setFavoris, setLangue, effacer, recharger }),
