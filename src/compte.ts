@@ -35,6 +35,7 @@
 // Messagerie interne supprimée le 14/10/2026 (Alexis : contact par courriel, page Contact du site) : plus de compteurs messages_non_lus
 // ni a_valider dans « ap.compte » (ceux d'un ancien enregistrement sont ignorés par nettoyerCompte).
 // Ce module n'importe ni profil.tsx ni les écrans (pas de cycle) : il prévient le contexte par surCompte().
+import { tracerPaiement } from '@/trace';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { SITE } from './site';
 import { fusionnerCompat, K_CT } from './compat_tests';
@@ -222,6 +223,7 @@ export async function appelApi(chemin: string, corps?: unknown, methode?: string
     const o = j && typeof j === 'object' && !Array.isArray(j) ? (j as Record<string, unknown>) : { ok: false, erreur: 'reseau' };
     return { ...o, statut: r.status } as Reponse;
   } catch {
+    if (/intention|transaction/.test(chemin)) tracerPaiement('api', 'reseau', '', chemin);
     return { ok: false, erreur: 'reseau', statut: 0 };
   } finally {
     if (minuterie) clearTimeout(minuterie);

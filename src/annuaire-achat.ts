@@ -5,6 +5,7 @@ import { Linking, Platform } from 'react-native';
 
 import { envoyerTransaction, envoyerTransactionGoogle } from '@/annuaire-api';
 import { PRODUITS_ANNUAIRE } from '@/annuaire-produits';
+import { tracerPaiement } from '@/trace';
 
 export const ACHAT_POSSIBLE = Platform.OS === 'ios' || Platform.OS === 'android';
 export const PAGES_MAX = Math.max(...PRODUITS_ANNUAIRE.map((p) => p.pages));
@@ -65,6 +66,16 @@ export async function lireOffres(): Promise<Offre[]> {
 
 /** Lance l'achat ou le changement de formule : le résultat arrive par l'écoute (ouvrirAchats). jetonCompte = appAccountToken (iOS) / obfuscatedAccountId (Android). */
 export async function acheter(produit: string, jetonCompte: string, offerToken?: string): Promise<void> {
+  tracerPaiement('abonnement.demande', 'ok', produit);
+  try {
+    await executerAchat(produit, jetonCompte, offerToken);
+  } catch (e) {
+    tracerPaiement('abonnement.fin', String((e as { code?: string })?.code || 'exception'), produit, String((e as Error)?.message || e));
+    throw e;
+  }
+}
+
+async function executerAchat(produit: string, jetonCompte: string, offerToken?: string): Promise<void> {
   const { requestPurchase, getActiveSubscriptions } = await iap();
   if (Platform.OS === 'android') {
     let ancienToken: string | undefined;

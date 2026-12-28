@@ -5,6 +5,7 @@
 import { Platform } from 'react-native';
 
 import { appelApi, compteActuel } from '@/compte';
+import { tracerPaiement } from '@/trace';
 
 const PREFIXE = 'com.affectionplus.app.';
 /** Produits (affection/appli_achats_api.js) ; true : consommable (se rachète). */
@@ -38,10 +39,11 @@ export async function lireOffre(produit: string): Promise<Offre | null> {
     await m.initConnection();
     const liste = ((await m.fetchProducts({ skus: [PREFIXE + produit], type: 'in-app' })) || []) as ProduitStore[];
     const p = liste.find((x) => x.id === PREFIXE + produit);
-    if (!p || !p.displayPrice) return null;
+    if (!p || !p.displayPrice) { tracerPaiement('offre', 'introuvable', produit, `${liste.length} produit(s) rendus`); return null; }
     // Google Play ajoute le nom de l'appli entre parenthèses au titre
     return { titre: String(p.displayName || p.title || '').replace(/\s*\([^()]*\)$/, ''), texte: String(p.description || ''), prix: p.displayPrice };
-  } catch {
+  } catch (e) {
+    tracerPaiement('offre', 'erreur', produit, String((e as Error)?.message || e));
     return null;
   }
 }
@@ -83,7 +85,22 @@ export async function reprendre(produit: string): Promise<ResultatAchat | null> 
   }
 }
 
+const issueDe = (r: ResultatAchat) => (r.ok ? (r.deja ? 'deja' : 'ok') : r.annule ? 'annule' : r.enAttente ? 'attente'
+  : r.session ? 'session' : r.autreCompte ? 'autre_compte' : r.erreur || 'erreur');
+
 export async function acheter(produit: string): Promise<ResultatAchat> {
+  tracerPaiement('achat.demande', 'ok', produit);
+  try {
+    const r = await executerAchat(produit);
+    tracerPaiement('achat.fin', issueDe(r), produit);
+    return r;
+  } catch (e) {
+    tracerPaiement('achat.fin', 'exception', produit, String((e as Error)?.message || e));
+    return { ok: false, erreur: 'achat' };
+  }
+}
+
+async function executerAchat(produit: string): Promise<ResultatAchat> {
   if (!ACHAT_POSSIBLE || !produitConnu(produit)) return { ok: false, erreur: 'indisponible' };
   if (!compteActuel()) return { ok: false, session: true };
   if (achatEnCours) return { ok: false, erreur: 'en_cours' };

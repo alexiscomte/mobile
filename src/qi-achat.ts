@@ -7,6 +7,7 @@
 import { Platform } from 'react-native';
 
 import { appelApi, compteActuel } from '@/compte';
+import { tracerPaiement } from '@/trace';
 
 export const PRODUIT_QI = 'com.affectionplus.app.qi';
 export const ACHAT_POSSIBLE = Platform.OS === 'ios' || Platform.OS === 'android';
@@ -28,8 +29,11 @@ export async function lirePrixQi(): Promise<string> {
     const m = await iap();
     await m.initConnection();
     const liste = ((await m.fetchProducts({ skus: [PRODUIT_QI], type: 'in-app' })) || []) as { id: string; displayPrice?: string }[];
-    return String(liste.find((x) => x.id === PRODUIT_QI)?.displayPrice || '').trim();
-  } catch {
+    const prix = String(liste.find((x) => x.id === PRODUIT_QI)?.displayPrice || '').trim();
+    if (!prix) tracerPaiement('offre', 'introuvable', 'qi');
+    return prix;
+  } catch (e) {
+    tracerPaiement('offre', 'erreur', 'qi', String((e as Error)?.message || e));
     return '';
   }
 }
@@ -71,6 +75,13 @@ export async function reprendreQi(): Promise<ResultatQi | null> {
 
 /** Achat : intention serveur (compte connecté exigé), puis paiement par le magasin ; le résultat arrive par l'écoute de la transaction. */
 export async function acheterQi(): Promise<ResultatQi> {
+  tracerPaiement('achat.demande', 'ok', 'qi');
+  const r = await executerAchatQi();
+  tracerPaiement('achat.fin', r.ok ? (r.deja ? 'deja' : 'ok') : r.annule ? 'annule' : r.enAttente ? 'attente' : r.session ? 'session' : r.autreCompte ? 'autre_compte' : r.erreur || 'erreur', 'qi');
+  return r;
+}
+
+async function executerAchatQi(): Promise<ResultatQi> {
   if (!ACHAT_POSSIBLE) return { ok: false, erreur: 'indisponible' };
   if (!compteActuel()) return { ok: false, session: true, erreur: 'session' };
   if (achatEnCours) return { ok: false, erreur: 'en_cours' };

@@ -9,6 +9,7 @@ import { AppState } from 'react-native';
 
 import { TEXTES } from '@/i18n';
 import { majArrierePlan } from '@/moteur/contenu';
+import { surveillerAchats } from '@/trace';
 import { ProfilProvider, useProfil } from '@/profil';
 import { COULEURS, useCouleurs } from '@/theme';
 
@@ -22,6 +23,7 @@ function Pile() {
   const { pret, langue } = useProfil();
   const T = TEXTES[langue];
   useEffect(() => { if (pret) SplashScreen.hideAsync(); }, [pret]);
+  useEffect(() => { if (pret) surveillerAchats(); }, [pret]);   // journal des paiements : réponses du magasin
   // tout le contenu est embarqué dans l'appli : le réseau ne sert qu'à la mise à jour, discrète, une fois par jour
   useEffect(() => { if (pret) majArrierePlan(langue); }, [pret, langue]);
   // retour au premier plan : même vérification (au plus une fois par jour), pour que le contenu du site arrive le lendemain sans relancer

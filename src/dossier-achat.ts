@@ -4,6 +4,7 @@
 import { Platform } from 'react-native';
 
 import { creerIntention, envoyerApple, envoyerGoogle } from '@/dossiers-api';
+import { tracerPaiement } from '@/trace';
 
 export const PRODUIT_DOSSIER = 'com.affectionplus.app.dossier.unite';
 export const ACHAT_POSSIBLE = Platform.OS === 'ios' || Platform.OS === 'android';
@@ -41,11 +42,24 @@ export async function lirePrix(): Promise<string> {
   await initConnection();
   const l = ((await fetchProducts({ skus: [PRODUIT_DOSSIER], type: 'in-app' })) || []) as { id: string; displayPrice?: string }[];
   const p = l.find((x) => x.id === PRODUIT_DOSSIER);
+  if (!p || !p.displayPrice) tracerPaiement('offre', 'introuvable', 'dossier');
   return (p && p.displayPrice) || '';
 }
 
 /** Lance l'achat ; le résultat arrive par l'écoute. Rend le refus du serveur ('deja' : déjà autorisé, ne jamais faire payer). */
 export async function acheter(slug: string, langue: string): Promise<'lance' | 'deja' | 'session' | 'erreur' | 'bloque'> {
+  tracerPaiement('achat.demande', 'ok', 'dossier');
+  try {
+    const r = await executerAchat(slug, langue);
+    tracerPaiement('achat.fin', r, 'dossier');
+    return r;
+  } catch (e) {
+    tracerPaiement('achat.fin', 'exception', 'dossier', String((e as Error)?.message || e));
+    throw e;
+  }
+}
+
+async function executerAchat(slug: string, langue: string): Promise<'lance' | 'deja' | 'session' | 'erreur' | 'bloque'> {
   // un paiement déjà encaissé mais pas encore accepté par le serveur passe d'abord : jamais de second achat par-dessus
   if ((await reprendreDetail()).restants > 0) return 'bloque';
   const plateforme = Platform.OS === 'android' ? 'google' : 'apple';
