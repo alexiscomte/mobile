@@ -1,6 +1,8 @@
 /* global Buffer, __dirname */
 // Mises à jour de contenu sans nouvelle version (#162) : le moteur réel (src/maj/coeur.ts) contre un VRAI serveur HTTP local et de vrais
 // fichiers ; coupures de connexion, fichiers corrompus, état à moitié écrit, reprise, fichiers achetés, version minimale de l'appli.
+// journal des paiements (src/trace.ts) : sans effet dans les essais
+const TRACE = { tracerPaiement() {}, async surveillerAchats() {} };
 const assert = require('node:assert/strict');
 const crypto = require('node:crypto');
 const fs = require('node:fs');
@@ -16,7 +18,7 @@ function charger(fichier, modules = {}) {
   }).outputText;
   const exports = {};
   // même royaume que les essais (comparaisons d'objets exactes) ; seules les dépendances déclarées sont fournies
-  new Function('exports', 'require', source)(exports, (n) => { assert.ok(modules[n], 'dépendance : ' + n); return modules[n]; });
+  new Function('exports', 'require', source)(exports, (n) => { if (n === '@/trace') return TRACE; assert.ok(modules[n], 'dépendance : ' + n); return modules[n]; });
   return exports;
 }
 const M = charger('maj/coeur.ts');

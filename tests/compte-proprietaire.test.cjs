@@ -4,6 +4,8 @@
 // la vue web (src/site.ts) tournent sous Node ; seuls le stockage natif et la frontière HTTP sont remplacés. Aucun compte réel touché ;
 // adresses et numéros fictifs (example.test). Mêmes règles que compte.js du site : un changement d'adresse ne remplace AUCUNE donnée locale,
 // un autre compte reste un autre compte, un ancien propriétaire (empreinte d'adresse) est migré sans rien effacer.
+// journal des paiements (src/trace.ts) : sans effet dans les essais
+const TRACE = { tracerPaiement() {}, async surveillerAchats() {} };
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -22,7 +24,7 @@ const SOURCE_COMPTE = transpiler('compte.ts'), SOURCE_CT = transpiler('compat_te
 function charger(source, modules, globaux = {}) {
   const sortie = {};
   const noms = Object.keys(globaux);
-  new Function('exports', 'require', ...noms, source)(sortie, (n) => { assert.ok(modules[n], 'dépendance connue : ' + n); return modules[n]; }, ...noms.map((n) => globaux[n]));
+  new Function('exports', 'require', ...noms, source)(sortie, (n) => { if (n === '@/trace') return TRACE; assert.ok(modules[n], 'dépendance connue : ' + n); return modules[n]; }, ...noms.map((n) => globaux[n]));
   return sortie;
 }
 

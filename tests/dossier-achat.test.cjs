@@ -1,4 +1,6 @@
 const assert = require('node:assert/strict');
+// journal des paiements (src/trace.ts) : sans effet dans les essais
+const TRACE = { tracerPaiement() {}, async surveillerAchats() {} };
 const fs = require('node:fs');
 const path = require('node:path');
 const test = require('node:test');
@@ -26,6 +28,7 @@ function client(plateforme, o = {}) {
       envoyerApple: async (j) => { a.apple.push(j); return o.reponse || { ok: true, statut: 200 }; },
       envoyerGoogle: async (j) => { a.google.push(j); return o.reponse || { ok: true, statut: 200 }; },
     };
+    if (m === '@/trace') return TRACE;
     if (m === 'expo-iap') return iap;
     throw new Error('module ' + m);
   };

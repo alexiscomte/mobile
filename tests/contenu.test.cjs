@@ -1,4 +1,6 @@
 /* global __dirname */
+// journal des paiements (src/trace.ts) : sans effet dans les essais
+const TRACE = { tracerPaiement() {}, async surveillerAchats() {} };
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -43,7 +45,7 @@ function moteur({ fichiers = { 'c/fr-index.json': indexAppli, 'c/fr-guides.json'
   };
   const exports = {};
   const appels = [];
-  const req = (n) => { assert.ok(modules[n], 'dépendance native connue : ' + n); return modules[n]; };
+  const req = (n) => { if (n === '@/trace') return TRACE; assert.ok(modules[n], 'dépendance native connue : ' + n); return modules[n]; };
   new Function('exports', 'require', 'fetch', source)(exports, req, (u) => { appels.push(u); return (fetch || (() => { throw new Error('requête inattendue'); }))(u); });
   return { api: exports, service, appels, publier: () => abonnes.forEach((f) => f()), supprime: () => supprime };
 }

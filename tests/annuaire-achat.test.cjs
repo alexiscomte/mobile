@@ -1,4 +1,6 @@
 const assert = require('node:assert/strict');
+// journal des paiements (src/trace.ts) : sans effet dans les essais
+const TRACE = { tracerPaiement() {}, async surveillerAchats() {} };
 const fs = require('node:fs');
 const path = require('node:path');
 const test = require('node:test');
@@ -90,7 +92,7 @@ function creerClient(plateforme, options = {}) {
   const exports = {};
   const fn = vm.runInThisContext('(function (exports, require) {\n' + sourceAchat + '\n})', { filename: 'annuaire-achat.ts' });
   fn(exports, (nom) => {
-    assert.ok(modules[nom], 'module connu : ' + nom);
+    if (nom === '@/trace') return TRACE; assert.ok(modules[nom], 'module connu : ' + nom);
     return modules[nom];
   });
   return { achat: exports, appels, iapMock };

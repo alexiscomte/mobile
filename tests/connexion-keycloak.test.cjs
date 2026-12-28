@@ -4,6 +4,8 @@
 // Authentification TOUJOURS fraîche (relecture du 23/11/2026) : prompt=login à chaque connexion, « Créer un compte » → prompt=create +
 // max_age=0, réseau social → kc_idp_hint + prompt=login ; plus de paramètre propre à l'ancien fournisseur (ecran, fournisseurs).
 // src/connexion.ts est transpilé et exécuté avec de faux modules (aucun réseau).
+// journal des paiements (src/trace.ts) : sans effet dans les essais
+const TRACE = { tracerPaiement() {}, async surveillerAchats() {} };
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -32,7 +34,7 @@ function charger(os = 'android', { retour = { type: 'cancel', params: {} }, echa
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true },
   }).outputText;
   const exp = {};
-  new Function('exports', 'require', js)(exp, (n) => { assert.ok(modules[n], 'dépendance connue : ' + n); return modules[n]; });
+  new Function('exports', 'require', js)(exp, (n) => { if (n === '@/trace') return TRACE; assert.ok(modules[n], 'dépendance connue : ' + n); return modules[n]; });
   return { exp, appels, echanges, connexions };
 }
 

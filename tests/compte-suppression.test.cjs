@@ -1,4 +1,6 @@
 const assert = require('node:assert/strict');
+// journal des paiements (src/trace.ts) : sans effet dans les essais
+const TRACE = { tracerPaiement() {}, async surveillerAchats() {} };
 const fs = require('node:fs');
 const path = require('node:path');
 const test = require('node:test');
@@ -34,7 +36,7 @@ function client(reponse, statut = 200) {
   const exports = {};
   vm.runInNewContext(source, {
     exports, setTimeout, clearTimeout, AbortController,
-    require: (nom) => { assert.ok(modules[nom], 'dépendance connue : ' + nom); return modules[nom]; },
+    require: (nom) => { if (nom === '@/trace') return TRACE; assert.ok(modules[nom], 'dépendance connue : ' + nom); return modules[nom]; },
     fetch: async (url, options) => {
       assert.equal(url, 'https://compte.example/api/compte/supprimer');
       assert.equal(options.headers.Authorization, 'Bearer session-test');

@@ -6,6 +6,8 @@
 // à l'ancienne forme (rien à envoyer). Les deux sessions de départ n'ont pas de numéro côté page.
 // Ce contrôle a besoin du dépôt du site et de jsdom (outils de test du dépôt « claude »), à côté de ce dépôt ; sinon il est ignoré (AP_DEPOT_SITE et
 // AP_JSDOM peuvent donner d'autres chemins). Aucun réseau : le serveur du compte est un faux ; temps accéléré par 20 dans la page, qui attend ses minuteries.
+// journal des paiements (src/trace.ts) : sans effet dans les essais
+const TRACE = { tracerPaiement() {}, async surveillerAchats() {} };
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -25,7 +27,7 @@ function transpiler(fichier) {
 function charger(source, modules, globaux = {}) {
   const sortie = {};
   const noms = Object.keys(globaux);
-  new Function('exports', 'require', ...noms, source)(sortie, (n) => { assert.ok(modules[n], 'dépendance connue : ' + n); return modules[n]; }, ...noms.map((n) => globaux[n]));
+  new Function('exports', 'require', ...noms, source)(sortie, (n) => { if (n === '@/trace') return TRACE; assert.ok(modules[n], 'dépendance connue : ' + n); return modules[n]; }, ...noms.map((n) => globaux[n]));
   return sortie;
 }
 

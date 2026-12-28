@@ -5,6 +5,8 @@
 // 2. Isolement strict `ap.perso:*` vis-à-vis de `apq:` dans compte.ts, quiz.tsx et personnalite.tsx.
 // 3. Routage `nav.ts` (9 langues solo + Duo ?duo=/#duo=, redirections 301, articles éditoriaux préservés).
 // 4. Conformité native (zéro lien Stripe, zéro marque déposée interdite, déclaration dans _layout.tsx).
+// journal des paiements (src/trace.ts) : sans effet dans les essais
+const TRACE = { tracerPaiement() {}, async surveillerAchats() {} };
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -27,7 +29,7 @@ function charger(source, modules, globaux = {}) {
   new Function('exports', 'require', ...noms, source)(
     sortie,
     (n) => {
-      assert.ok(modules[n], 'dépendance connue : ' + n);
+      if (n === '@/trace') return TRACE; assert.ok(modules[n], 'dépendance connue : ' + n);
       return modules[n];
     },
     ...noms.map((n) => globaux[n]),

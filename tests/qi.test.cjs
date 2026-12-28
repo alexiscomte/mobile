@@ -5,6 +5,8 @@
 // - src/qi/qi_gen.js : copie conforme du site (comparée au fichier du site s'il est présent)
 // - src/nav.ts : la page du test ouvre l'écran natif, le comparatif reste une page web
 // - src/qi/qi.json : neuf langues, mêmes clés, aucun prix écrit
+// journal des paiements (src/trace.ts) : sans effet dans les essais
+const TRACE = { tracerPaiement() {}, async surveillerAchats() {} };
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -37,6 +39,7 @@ function banc(plateforme, o = {}) {
   const reponses = o.reponses || {};
   const req = (m) => {
     if (m === 'react-native') return { Platform: { OS: plateforme } };
+    if (m === '@/trace') return TRACE;
     if (m === 'expo-iap') return iap;
     if (m === '@/compte') return {
       compteActuel: () => (o.sansCompte ? null : { session: 's' }),

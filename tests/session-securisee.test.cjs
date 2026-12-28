@@ -4,6 +4,8 @@
 // gardées en clair par la version précédente ; session refusée (401) = retour à l'état déconnecté ; déconnexion révoquée sur le serveur ;
 // refus de connexion du serveur (compte suspendu, adresse à confirmer…) traduits en messages clairs dans les neuf langues.
 // Le vrai compte.ts et le vrai connexion.ts tournent sous Node ; seuls le stockage natif, le coffre et la frontière HTTP sont remplacés.
+// journal des paiements (src/trace.ts) : sans effet dans les essais
+const TRACE = { tracerPaiement() {}, async surveillerAchats() {} };
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -20,7 +22,7 @@ const COMPTE = transpiler('compte.ts'), CONNEXION = transpiler('connexion.ts');
 function charger(js, modules, globaux = {}) {
   const exp = {};
   const noms = ['exports', 'require', ...Object.keys(globaux)];
-  new Function(...noms, js)(exp, (n) => { assert.ok(modules[n], 'dépendance connue : ' + n); return modules[n]; }, ...Object.values(globaux));
+  new Function(...noms, js)(exp, (n) => { if (n === '@/trace') return TRACE; assert.ok(modules[n], 'dépendance connue : ' + n); return modules[n]; }, ...Object.values(globaux));
   return exp;
 }
 
