@@ -3360,4 +3360,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-28T20:45:23Z";
+export const VERSION_EMBARQUEE = "2026-12-28T21:25:02Z";
