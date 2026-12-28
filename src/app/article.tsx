@@ -6,6 +6,7 @@
 // (résultat de recherche d'une section, lien d'une autre page, ancienne fiche redirigée par la table « r » de l'index) ; l'écran ouvre
 // la page puis défile jusqu'à l'élément de cet id, et le sommaire de la page (« #regimes-matrimoniaux ») fait défiler sans changer
 // d'écran. Le défilement suit les changements de hauteur (images) jusqu'à ce que le lecteur fasse défiler lui-même.
+import pagesPayantes from '@/pages_payantes.json';
 import { Redirect, Stack, useLocalSearchParams, useRouter } from 'expo-router';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Linking, Pressable, ScrollView, Share, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
@@ -47,6 +48,8 @@ const SONDAGES = (sondages as { sondages: { id: string; u: Record<string, string
 // éléments de bloc qui peuvent porter l'id visé par une ancre (sections des grosses pages droits, titres, FAQ, sources, sommaire)
 const BLOCS_ANCRE = ['section', 'h2', 'h3', 'h4', 'nav', 'details', 'p', 'ol', 'ul', 'table', 'figure', 'article'];
 
+const PAYANTES = new Set<string>(pagesPayantes);
+
 export default function EcranArticle() {
   const { u } = useLocalSearchParams<{ u: string }>();
   const choix = choixDepuisUrl(u || '');
@@ -55,6 +58,8 @@ export default function EcranArticle() {
   const qi = qiDepuisUrl(u || '');
   if (qi === 'test') return <Redirect href={'/qi' as never} />;
   if (qi === 'etude') return <Redirect href={{ pathname: '/page', params: { url: url(String(u).split('#')[0]), titre: '' } }} />;
+  // tests et programmes payants (28/12/2026) : la lecture hors ligne n'a pas le test, donc ni son rapport ni l'achat ; la page du site, elle, les a
+  if (PAYANTES.has(String(u).split('#')[0])) return <Redirect href={{ pathname: '/page', params: { url: url(String(u).split('#')[0]), titre: '' } }} />;
   return <AffichageArticle />;
 }
 
