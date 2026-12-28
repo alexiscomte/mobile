@@ -1,10 +1,11 @@
 // Une page du site, en mode application, par-dessus les onglets : titre dans la barre, partage, retour dans l'historique de la vue web.
 // Partage (09/10/2026) : l'icône « partager » du site (components/pouce.tsx IconePartage) en haut de l'écran, dans la barre de titre, ouvre le
 // partage natif ; la page du site garde en haut son pouce (barre du fil d'Ariane) et cache son propre bouton de partage en mode application.
-import { Stack, useLocalSearchParams, useNavigation, useRouter } from 'expo-router';
+import { Stack, useFocusEffect, useLocalSearchParams, useNavigation, useRouter } from 'expo-router';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Platform, Pressable, Share, StyleSheet } from 'react-native';
 
+import { prendreAchat } from '@/achat';
 import { IconePartage } from '@/components/pouce';
 import { VueSite, type VueSiteRef } from '@/components/vue-site';
 import { TEXTES } from '@/i18n';
@@ -13,7 +14,7 @@ import { SITE, urlPropre } from '@/site';
 
 export default function PageSite() {
   const { url, titre, apres } = useLocalSearchParams<{ url?: string; titre?: string; apres?: string }>();
-  const { langue } = useProfil();
+  const { langue, compte } = useProfil();
   const T = TEXTES[langue];
   const router = useRouter();
   const navigation = useNavigation();
@@ -29,6 +30,14 @@ export default function PageSite() {
     });
     return retirer;
   }, [navigation]);
+
+  // retour de l'écran d'achat : la page ouvre le contenu ; connexion faite entre-temps : la page est rechargée avec la session
+  const compteDeLaPage = useRef(compte?.courriel);
+  useFocusEffect(useCallback(() => {
+    if (!prendreAchat()) return;
+    if (compteDeLaPage.current === compte?.courriel) vue.current?.achatFait();
+    else { compteDeLaPage.current = compte?.courriel; vue.current?.recharger(); }
+  }, [compte?.courriel]));
 
   const partager = useCallback(() => {
     const u = urlPropre(urlCourante);

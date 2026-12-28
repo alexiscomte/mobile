@@ -8,7 +8,9 @@ import { qiDepuisUrl } from '../nav';
 import { adopterCompte, memeProprioPage, proprioLocal, proprioLocalAdresse } from '../compte';
 import { TEXTES } from '../i18n';
 import { profilPourSite, useProfil } from '../profil';
-import { INJECTION_APRES, estExterne, injectionAvant, lireMessage } from '../site';
+import { ACHAT_POSSIBLE } from '../achat';
+import qiJson from '../qi/qi.json';
+import { INJECTION_APRES, estExterne, injectionAvant, lireAchat, lireMessage } from '../site';
 import { COULEURS } from '../theme';
 
 type Props = {
@@ -19,7 +21,7 @@ type Props = {
   onNavigation?: (peutRevenir: boolean, url: string) => void;
 };
 
-export type VueSiteRef = { revenir: () => boolean; recharger: () => void };
+export type VueSiteRef = { revenir: () => boolean; recharger: () => void; achatFait: () => void };
 
 const APRES: Record<string, string> = {
   espace: `setTimeout(function(){try{window.ESPACE&&window.ESPACE.ouvrir();}catch(e){}},900);`,
@@ -36,14 +38,20 @@ export const VueSite = React.forwardRef<VueSiteRef, Props>(function VueSite({ ur
   const [cle, setCle] = useState(0);
   // propriétaire des données de l'appli (appareil partagé, 08/10/2026 ; « c:<id> » du compte depuis le lot 7, avec l'empreinte de son adresse) :
   // la page efface les données d'un autre propriétaire avant tout
-  const avant = injectionAvant(profilPourSite(profil), favoris, compte, proprioLocal(), proprioLocalAdresse());
+  // achat intégré (28/12/2026) : les pages affichent un bouton (sans prix ni carte) qui ouvre app/achat.tsx
+  const libelle = (qiJson as unknown as { langues: Record<string, { ui: { acheter: string } }> }).langues[langue]?.ui.acheter;
+  const avant = (ACHAT_POSSIBLE && libelle ? `window.apAchatNatif=${JSON.stringify({ libelle })};` : '')
+    + injectionAvant(profilPourSite(profil), favoris, compte, proprioLocal(), proprioLocalAdresse());
 
   React.useImperativeHandle(ref, () => ({
     revenir: () => { if (peutRevenir.current && web.current) { web.current.goBack(); return true; } return false; },
     recharger: () => { setErreur(false); setCle((k) => k + 1); },
+    achatFait: () => { web.current?.injectJavaScript('window.apAppli&&window.apAppli.fin();true;'); },
   }), []);
 
   const surMessage = useCallback((e: WebViewMessageEvent) => {
+    const produit = lireAchat(e.nativeEvent.data);
+    if (produit) { router.push({ pathname: '/achat', params: { produit } } as never); return; }
     const m = lireMessage(e.nativeEvent.data);
     if (!m) return;
     // appareil partagé (08/10/2026) : une page chargée avec les données d'un autre propriétaire (avant une connexion qui les a remplacées
@@ -53,7 +61,7 @@ export const VueSite = React.forwardRef<VueSiteRef, Props>(function VueSite({ ur
     try { if (meme && m.favoris) setFavoris(JSON.parse(m.favoris)); } catch { /* favoris illisibles */ }
     if (m.compteChange) adopterCompte(m.compte ?? null).catch(() => undefined);   // connexion ou déconnexion faite dans la page
     if (m.titre && onTitre) onTitre(m.titre.replace(/\s*[—-]\s*AffectionPlus\s*$/, ''));
-  }, [fusionnerProfil, setFavoris, onTitre]);
+  }, [fusionnerProfil, setFavoris, onTitre, router]);
 
   const surNavigation = useCallback((n: WebViewNavigation) => {
     peutRevenir.current = n.canGoBack;

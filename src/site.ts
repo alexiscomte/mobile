@@ -121,6 +121,16 @@ document.addEventListener('visibilitychange',function(){if(document.hidden){envo
 
 export type MessageSite = { type: 'etat'; profil: string | null; favoris: string | null; compte?: string | null; proprio?: string; proprioA?: string; compteChange?: boolean; titre: string; url: string };
 
+/** Demande d'achat d'une page (site.js, apAppli) : identifiant du produit, sinon null. */
+export function lireAchat(brut: string): string | null {
+  try {
+    const m = JSON.parse(brut);
+    return m && m.type === 'achat' && typeof m.produit === 'string' && /^[a-z0-9]{1,30}$/.test(m.produit) ? m.produit : null;
+  } catch {
+    return null;
+  }
+}
+
 export function lireMessage(brut: string): MessageSite | null {
   try {
     const m = JSON.parse(brut);

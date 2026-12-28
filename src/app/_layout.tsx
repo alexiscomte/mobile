@@ -58,6 +58,7 @@ function Pile() {
       <Stack.Screen name="maternite" options={{ title: '' }} />
       <Stack.Screen name="callisthenie" options={{ title: '' }} />
       <Stack.Screen name="jeune" options={{ title: '' }} />
+      <Stack.Screen name="achat" options={{ title: '' }} />
       <Stack.Screen name="comparateur" options={{ title: '' }} />
       <Stack.Screen name="distance" options={{ title: '' }} />
       <Stack.Screen name="pension" options={{ title: '' }} />

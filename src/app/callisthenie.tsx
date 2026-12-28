@@ -1,6 +1,6 @@
 // Plan d'entraînement callisthénique, natif : dix questions, puis le programme et les repères d'alimentation du site
 // (moteur src/moteur/callisthenie.ts = assets/js/callisthenie.js du site, textes outils_txt.json).
-import { Stack } from 'expo-router';
+import { Stack, useRouter } from 'expo-router';
 import React, { useMemo, useState } from 'react';
 import { Pressable, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
 
@@ -10,7 +10,7 @@ import { Assiette } from '@/components/schemas';
 import { EXERCICES } from '@/images';
 import { consigne, dp, fmt, nom, nutrition, plan, QS, reposCle, textesCal, type Plan, type Reponses, type TextesCal } from '@/moteur/callisthenie';
 import { useProfil } from '@/profil';
-import { page } from '@/site';
+import { page, url } from '@/site';
 import { COULEURS } from '@/theme';
 
 function Choix({ titre, actif, onPress }: { titre: string; actif: boolean; onPress: () => void }) {
@@ -50,6 +50,7 @@ function texteDuPlan(r: Reponses, T: TextesCal, P: Plan): string {
 
 export default function Callisthenie() {
   const { langue } = useProfil();
+  const router = useRouter();
   const T = textesCal(langue);
   const [etape, setEtape] = useState(0);
   const [r, setR] = useState<Reponses>({});
@@ -169,6 +170,7 @@ export default function Callisthenie() {
             <Text style={styles.p}>{T.nut.timing}</Text>
             <Text style={styles.h3}>{T.nut.sommeil_titre}</Text><Text style={styles.p}>{T.nut.sommeil[r.sommeil!]}</Text>
             <View style={styles.avert}><Text style={styles.avertTxt}>{T.avert}</Text></View>
+            {langue === 'fr' ? <Bouton titre="Programme de huit semaines" onPress={() => router.push({ pathname: '/page', params: { url: url(page('callisthenie', 'fr').u), titre: '' } })} /> : null}
             <Bouton titre={T.ui.imprimer} onPress={() => { Share.share({ message: texteDuPlan(r, T, P) }).catch(() => undefined); }} />
             <Bouton titre={T.ui.recommencer} onPress={recommencer} secondaire />
           </View>

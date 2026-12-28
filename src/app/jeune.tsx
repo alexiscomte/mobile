@@ -1,13 +1,13 @@
 // Fenêtre de jeûne intermittent, natif (français) : question de santé, horaires, première semaine. La réponse de santé n'est ni gardée
 // ni envoyée ; rien ne part vers le serveur. Textes repris de la page du site (outils/gen/jeune.py).
-import { Stack } from 'expo-router';
+import { Stack, useRouter } from 'expo-router';
 import * as WebBrowser from 'expo-web-browser';
 import React, { useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { Bouton, Champ, Erreur, F, Note } from '@/components/form';
 import { premiereSemaine, type Experience, type Repas } from '@/moteur/jeune';
-import { page } from '@/site';
+import { page, url } from '@/site';
 import { COULEURS } from '@/theme';
 
 const EXCLUS = ['moins de 18 ans, ou plus de 70 ans', 'grossesse, projet de grossesse ou allaitement', 'trouble du comportement alimentaire, actuel ou passé',
@@ -38,6 +38,9 @@ export default function Jeune() {
   const [exp, setExp] = useState<Experience | ''>('');
   const [res, setRes] = useState<ReturnType<typeof premiereSemaine>>(null);
   const [erreur, setErreur] = useState('');
+  const router = useRouter();
+  // le plan de quatre semaines est sur la page du site, vendu par achat intégré
+  const planSemaines = () => router.push({ pathname: '/page', params: { url: url(page('jeune', 'fr').u), titre: '' } });
 
   const voir = () => {
     if (!repas || !exp) { setErreur('Répondez aux deux questions à choix.'); return; }
@@ -90,6 +93,7 @@ export default function Jeune() {
             ) : null}
           </View>
         )}
+        {res ? <Bouton titre="Plan sur quatre semaines" onPress={planSemaines} /> : null}
         <Note>Information générale, pas un suivi médical. Le jeûne intermittent ne fait pas mieux qu’une réduction classique des calories.</Note>
         {SOURCES.map(([t, u]) => (
           <Pressable key={u} onPress={() => WebBrowser.openBrowserAsync(u)} accessibilityRole="link" style={styles.source}>
