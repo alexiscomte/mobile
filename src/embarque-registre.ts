@@ -1724,6 +1724,12 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/conseils-mariage-mariage-homosexuel-6-800.webp": require("../assets/embarque/i/photos/conseils-mariage-mariage-homosexuel-6-800.webp"),
   "i/photos/conseils-mariage-mariage-homosexuel-7-800.webp": require("../assets/embarque/i/photos/conseils-mariage-mariage-homosexuel-7-800.webp"),
   "i/photos/conseils-mariage-organiser-son-mariage-1-800.webp": require("../assets/embarque/i/photos/conseils-mariage-organiser-son-mariage-1-800.webp"),
+  "i/photos/conseils-mariage-pacs-concubinage-sans-testament-v20261228-1-800.webp": require("../assets/embarque/i/photos/conseils-mariage-pacs-concubinage-sans-testament-v20261228-1-800.webp"),
+  "i/photos/conseils-mariage-pacs-concubinage-sans-testament-v20261228-2-800.webp": require("../assets/embarque/i/photos/conseils-mariage-pacs-concubinage-sans-testament-v20261228-2-800.webp"),
+  "i/photos/conseils-mariage-pacs-concubinage-sans-testament-v20261228-3-800.webp": require("../assets/embarque/i/photos/conseils-mariage-pacs-concubinage-sans-testament-v20261228-3-800.webp"),
+  "i/photos/conseils-mariage-pacs-concubinage-sans-testament-v20261228-4-800.webp": require("../assets/embarque/i/photos/conseils-mariage-pacs-concubinage-sans-testament-v20261228-4-800.webp"),
+  "i/photos/conseils-mariage-pacs-concubinage-sans-testament-v20261228c-1-800.webp": require("../assets/embarque/i/photos/conseils-mariage-pacs-concubinage-sans-testament-v20261228c-1-800.webp"),
+  "i/photos/conseils-mariage-pacs-concubinage-sans-testament-v20261228c-2-800.webp": require("../assets/embarque/i/photos/conseils-mariage-pacs-concubinage-sans-testament-v20261228c-2-800.webp"),
   "i/photos/conseils-mariage-quel-regime-matrimonial-1-800.webp": require("../assets/embarque/i/photos/conseils-mariage-quel-regime-matrimonial-1-800.webp"),
   "i/photos/conseils-mariage-regimes-matrimoniaux-1-800.webp": require("../assets/embarque/i/photos/conseils-mariage-regimes-matrimoniaux-1-800.webp"),
   "i/photos/conseils-mariage-regimes-matrimoniaux-2-800.webp": require("../assets/embarque/i/photos/conseils-mariage-regimes-matrimoniaux-2-800.webp"),
@@ -1978,8 +1984,9 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/sante-anatomie-3-800.webp": require("../assets/embarque/i/photos/sante-anatomie-3-800.webp"),
   "i/photos/sante-anatomie-4-800.webp": require("../assets/embarque/i/photos/sante-anatomie-4-800.webp"),
   "i/photos/sante-anatomie-sexe-feminin-1-800.webp": require("../assets/embarque/i/photos/sante-anatomie-sexe-feminin-1-800.webp"),
-  "i/photos/sante-anatomie-sexe-feminin-2-800.webp": require("../assets/embarque/i/photos/sante-anatomie-sexe-feminin-2-800.webp"),
   "i/photos/sante-anatomie-sexe-feminin-3-800.webp": require("../assets/embarque/i/photos/sante-anatomie-sexe-feminin-3-800.webp"),
+  "i/photos/sante-anatomie-sexe-feminin-v20261226c-1-800.webp": require("../assets/embarque/i/photos/sante-anatomie-sexe-feminin-v20261226c-1-800.webp"),
+  "i/photos/sante-anatomie-sexe-feminin-v20261226c-2-800.webp": require("../assets/embarque/i/photos/sante-anatomie-sexe-feminin-v20261226c-2-800.webp"),
   "i/photos/sante-anatomie-sexe-masculin-1-800.webp": require("../assets/embarque/i/photos/sante-anatomie-sexe-masculin-1-800.webp"),
   "i/photos/sante-anatomie-sexe-masculin-2-800.webp": require("../assets/embarque/i/photos/sante-anatomie-sexe-masculin-2-800.webp"),
   "i/photos/sante-anatomie-sexe-masculin-3-800.webp": require("../assets/embarque/i/photos/sante-anatomie-sexe-masculin-3-800.webp"),
@@ -2734,6 +2741,7 @@ export const REGISTRE: Record<string, number> = {
   "i/vignettes/picto-28b1a8f3a0a1.svg": require("../assets/embarque/i/vignettes/picto-28b1a8f3a0a1.svg.dat"),
   "i/vignettes/picto-292a594577e1.svg": require("../assets/embarque/i/vignettes/picto-292a594577e1.svg.dat"),
   "i/vignettes/picto-2931fba9c2e1.svg": require("../assets/embarque/i/vignettes/picto-2931fba9c2e1.svg.dat"),
+  "i/vignettes/picto-29f399c4fca7.svg": require("../assets/embarque/i/vignettes/picto-29f399c4fca7.svg.dat"),
   "i/vignettes/picto-2aa173c0dfd6.svg": require("../assets/embarque/i/vignettes/picto-2aa173c0dfd6.svg.dat"),
   "i/vignettes/picto-2b2f19d106b8.svg": require("../assets/embarque/i/vignettes/picto-2b2f19d106b8.svg.dat"),
   "i/vignettes/picto-2b3233a5cc2c.svg": require("../assets/embarque/i/vignettes/picto-2b3233a5cc2c.svg.dat"),
@@ -3352,4 +3360,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-28T10:43:11Z";
+export const VERSION_EMBARQUEE = "2026-12-28T20:36:19Z";
