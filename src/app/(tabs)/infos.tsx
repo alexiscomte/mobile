@@ -28,6 +28,7 @@ const OUTILS: { cle: Cle; sf: string; route?: string; image?: Img }[] = [
   { cle: 'ovulation', sf: 'calendar.badge.clock', route: '/ovulation', image: VIGNETTES.ovulation },
   { cle: 'maternite', sf: 'cross.case.fill', route: '/maternite', image: VIGNETTES.maternite },
   { cle: 'callisthenie', sf: 'figure.strengthtraining.traditional', route: '/callisthenie', image: VIGNETTES.callisthenie },
+  { cle: 'jeune', sf: 'clock.arrow.circlepath', route: '/jeune' },
   { cle: 'compteur', sf: 'heart.circle.fill', route: '/compteur', image: VIGNETTES.compteur },
   { cle: 'epoux', sf: 'textformat.abc', route: '/epoux', image: VIGNETTES.epoux },
   { cle: 'garde', sf: 'calendar', route: '/garde', image: VIGNETTES.garde },
@@ -104,7 +105,7 @@ export default function Infos() {
         : null}
       {!enRecherche ? <Titre>{T.vosOutils}</Titre> : null}
       {!enRecherche
-        ? OUTILS.map(({ cle, sf, route, image }) => {
+        ? OUTILS.filter(({ cle }) => cle !== 'jeune' || langue === 'fr').map(({ cle, sf, route, image }) => {
             const p = page(cle, langue);
             const aller = route ? () => router.push(route as never) : () => router.push({ pathname: '/article', params: { u: p.u } });
             return <Ligne key={cle} titre={p.t} texte={p.d} sf={sf} image={image} onPress={aller} />;
