@@ -16,6 +16,9 @@ import { useCouleurs } from '@/theme';
 // mêmes messages d'achat que le test de QI (onze langues)
 const TEXTES_ACHAT = qiJson as unknown as { langues: Record<Langue, { ui: Record<string, string> }> };
 
+// « Acheter » seul : ces produits sont des rapports, mais aussi des programmes et des tirages
+const ACHETER: Record<string, string> = { fr: 'Acheter', en: 'Buy', de: 'Kaufen', es: 'Comprar', it: 'Acquista', pt: 'Comprar', nl: 'Kopen', pl: 'Kup', tr: 'Satın al', uk: 'Купити', mg: 'Vidiana' };
+
 export default function Achat() {
   const { produit = '' } = useLocalSearchParams<{ produit?: string }>();
   const { langue, compte } = useProfil();
@@ -70,7 +73,7 @@ export default function Achat() {
       ) : null}
       {compte ? (
         <>
-          {offre !== undefined ? <Bouton titre={offre ? `${U.acheter} — ${offre.prix}` : U.indispo} disabled={occupe || !offre} onPress={payer} /> : null}
+          {offre !== undefined ? <Bouton titre={offre ? `${ACHETER[langue] || ACHETER.en} — ${offre.prix}` : U.indispo} disabled={occupe || !offre} onPress={payer} /> : null}
           {offre === null ? <Note>{U.plus_tard}</Note> : null}
           <Bouton secondaire titre={U.restaurer} disabled={occupe} onPress={retrouver} />
         </>
