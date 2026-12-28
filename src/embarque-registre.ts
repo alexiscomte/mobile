@@ -2040,6 +2040,8 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/sante-contraception-symptothermie-2-800.webp": require("../assets/embarque/i/photos/sante-contraception-symptothermie-2-800.webp"),
   "i/photos/sante-contraception-urgence-1-800.webp": require("../assets/embarque/i/photos/sante-contraception-urgence-1-800.webp"),
   "i/photos/sante-contraception-urgence-2-800.webp": require("../assets/embarque/i/photos/sante-contraception-urgence-2-800.webp"),
+  "i/photos/sante-cycle-menstruel-atlas-endometre-800.webp": require("../assets/embarque/i/photos/sante-cycle-menstruel-atlas-endometre-800.webp"),
+  "i/photos/sante-cycle-menstruel-atlas-uterus-800.webp": require("../assets/embarque/i/photos/sante-cycle-menstruel-atlas-uterus-800.webp"),
   "i/photos/sante-cycle-menstruel-cycle-800.webp": require("../assets/embarque/i/photos/sante-cycle-menstruel-cycle-800.webp"),
   "i/photos/sante-cycle-menstruel-douleurs-800.webp": require("../assets/embarque/i/photos/sante-cycle-menstruel-douleurs-800.webp"),
   "i/photos/sante-cycle-menstruel-protections-800.webp": require("../assets/embarque/i/photos/sante-cycle-menstruel-protections-800.webp"),
@@ -3360,4 +3362,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-28T21:25:02Z";
+export const VERSION_EMBARQUEE = "2026-12-28T21:45:39Z";
