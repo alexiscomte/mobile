@@ -2039,6 +2039,11 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/sante-cycle-menstruel-reperes-800.webp": require("../assets/embarque/i/photos/sante-cycle-menstruel-reperes-800.webp"),
   "i/photos/sante-cycle-menstruel-spm-800.webp": require("../assets/embarque/i/photos/sante-cycle-menstruel-spm-800.webp"),
   "i/photos/sante-cycle-menstruel-union-europeenne-1-800.webp": require("../assets/embarque/i/photos/sante-cycle-menstruel-union-europeenne-1-800.webp"),
+  "i/photos/sante-deprime-ou-paresseux-v20261228-1-800.webp": require("../assets/embarque/i/photos/sante-deprime-ou-paresseux-v20261228-1-800.webp"),
+  "i/photos/sante-deprime-ou-paresseux-v20261228-2-800.webp": require("../assets/embarque/i/photos/sante-deprime-ou-paresseux-v20261228-2-800.webp"),
+  "i/photos/sante-deprime-ou-paresseux-v20261228-3-800.webp": require("../assets/embarque/i/photos/sante-deprime-ou-paresseux-v20261228-3-800.webp"),
+  "i/photos/sante-deprime-ou-paresseux-v20261228c-1-800.webp": require("../assets/embarque/i/photos/sante-deprime-ou-paresseux-v20261228c-1-800.webp"),
+  "i/photos/sante-deprime-ou-paresseux-v20261228c-2-800.webp": require("../assets/embarque/i/photos/sante-deprime-ou-paresseux-v20261228c-2-800.webp"),
   "i/photos/sante-douleurs-rapports-1-800.webp": require("../assets/embarque/i/photos/sante-douleurs-rapports-1-800.webp"),
   "i/photos/sante-douleurs-rapports-2-800.webp": require("../assets/embarque/i/photos/sante-douleurs-rapports-2-800.webp"),
   "i/photos/sante-drogues-1-800.webp": require("../assets/embarque/i/photos/sante-drogues-1-800.webp"),
@@ -2407,6 +2412,7 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/sexualite-ce-qui-se-passe-dans-le-corps-pendant-l-amour-v20261227-2-800.webp": require("../assets/embarque/i/photos/sexualite-ce-qui-se-passe-dans-le-corps-pendant-l-amour-v20261227-2-800.webp"),
   "i/photos/sexualite-ce-qui-se-passe-dans-le-corps-pendant-l-amour-v20261227-3-800.webp": require("../assets/embarque/i/photos/sexualite-ce-qui-se-passe-dans-le-corps-pendant-l-amour-v20261227-3-800.webp"),
   "i/photos/sexualite-ce-qui-se-passe-dans-le-corps-pendant-l-amour-v20261227-4-800.webp": require("../assets/embarque/i/photos/sexualite-ce-qui-se-passe-dans-le-corps-pendant-l-amour-v20261227-4-800.webp"),
+  "i/photos/sexualite-ce-qui-se-passe-dans-le-corps-pendant-l-amour-v20261228c-1-800.webp": require("../assets/embarque/i/photos/sexualite-ce-qui-se-passe-dans-le-corps-pendant-l-amour-v20261228c-1-800.webp"),
   "i/photos/sexualite-consentement-1-800.webp": require("../assets/embarque/i/photos/sexualite-consentement-1-800.webp"),
   "i/photos/sexualite-consentement-esclavage-1-800.webp": require("../assets/embarque/i/photos/sexualite-consentement-esclavage-1-800.webp"),
   "i/photos/sexualite-consentement-esclavage-2-800.webp": require("../assets/embarque/i/photos/sexualite-consentement-esclavage-2-800.webp"),
@@ -3346,4 +3352,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-27T14:53:56Z";
+export const VERSION_EMBARQUEE = "2026-12-28T10:43:11Z";
