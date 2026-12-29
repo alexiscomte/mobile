@@ -1612,6 +1612,12 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/conseils-garde-enfants-3-800.webp": require("../assets/embarque/i/photos/conseils-garde-enfants-3-800.webp"),
   "i/photos/conseils-garde-enfants-4-800.webp": require("../assets/embarque/i/photos/conseils-garde-enfants-4-800.webp"),
   "i/photos/conseils-garde-enfants-cout-garde-enfant-1-800.webp": require("../assets/embarque/i/photos/conseils-garde-enfants-cout-garde-enfant-1-800.webp"),
+  "i/photos/conseils-gaslighting-dans-le-couple-v20261229-1-800.webp": require("../assets/embarque/i/photos/conseils-gaslighting-dans-le-couple-v20261229-1-800.webp"),
+  "i/photos/conseils-gaslighting-dans-le-couple-v20261229-2-800.webp": require("../assets/embarque/i/photos/conseils-gaslighting-dans-le-couple-v20261229-2-800.webp"),
+  "i/photos/conseils-gaslighting-dans-le-couple-v20261229-3-800.webp": require("../assets/embarque/i/photos/conseils-gaslighting-dans-le-couple-v20261229-3-800.webp"),
+  "i/photos/conseils-gaslighting-dans-le-couple-v20261229-4-800.webp": require("../assets/embarque/i/photos/conseils-gaslighting-dans-le-couple-v20261229-4-800.webp"),
+  "i/photos/conseils-gaslighting-dans-le-couple-v20261229c-1-800.webp": require("../assets/embarque/i/photos/conseils-gaslighting-dans-le-couple-v20261229c-1-800.webp"),
+  "i/photos/conseils-gaslighting-dans-le-couple-v20261229c-2-800.webp": require("../assets/embarque/i/photos/conseils-gaslighting-dans-le-couple-v20261229c-2-800.webp"),
   "i/photos/conseils-ghosting-1-800.webp": require("../assets/embarque/i/photos/conseils-ghosting-1-800.webp"),
   "i/photos/conseils-ghosting-2-800.webp": require("../assets/embarque/i/photos/conseils-ghosting-2-800.webp"),
   "i/photos/conseils-ghosting-3-800.webp": require("../assets/embarque/i/photos/conseils-ghosting-3-800.webp"),
@@ -3362,4 +3368,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-28T21:45:39Z";
+export const VERSION_EMBARQUEE = "2026-12-29T10:25:29Z";
