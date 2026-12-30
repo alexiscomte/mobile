@@ -2148,6 +2148,10 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/sante-effets-solitude-sante-v20261224-2-800.webp": require("../assets/embarque/i/photos/sante-effets-solitude-sante-v20261224-2-800.webp"),
   "i/photos/sante-effets-solitude-sante-v20261224-3-800.webp": require("../assets/embarque/i/photos/sante-effets-solitude-sante-v20261224-3-800.webp"),
   "i/photos/sante-effets-solitude-sante-v20261224-4-800.webp": require("../assets/embarque/i/photos/sante-effets-solitude-sante-v20261224-4-800.webp"),
+  "i/photos/sante-ejaculation-mecanisme-1-800.webp": require("../assets/embarque/i/photos/sante-ejaculation-mecanisme-1-800.webp"),
+  "i/photos/sante-ejaculation-mecanisme-2-800.webp": require("../assets/embarque/i/photos/sante-ejaculation-mecanisme-2-800.webp"),
+  "i/photos/sante-ejaculation-mecanisme-3-800.webp": require("../assets/embarque/i/photos/sante-ejaculation-mecanisme-3-800.webp"),
+  "i/photos/sante-ejaculation-mecanisme-4-800.webp": require("../assets/embarque/i/photos/sante-ejaculation-mecanisme-4-800.webp"),
   "i/photos/sante-ejaculation-precoce-1-800.webp": require("../assets/embarque/i/photos/sante-ejaculation-precoce-1-800.webp"),
   "i/photos/sante-endometriose-1-800.webp": require("../assets/embarque/i/photos/sante-endometriose-1-800.webp"),
   "i/photos/sante-endometriose-2-800.webp": require("../assets/embarque/i/photos/sante-endometriose-2-800.webp"),
@@ -2798,6 +2802,7 @@ export const REGISTRE: Record<string, number> = {
   "i/vignettes/picto-3d711da0f24f.svg": require("../assets/embarque/i/vignettes/picto-3d711da0f24f.svg.dat"),
   "i/vignettes/picto-3d99ede53848.svg": require("../assets/embarque/i/vignettes/picto-3d99ede53848.svg.dat"),
   "i/vignettes/picto-3e042cc9552d.svg": require("../assets/embarque/i/vignettes/picto-3e042cc9552d.svg.dat"),
+  "i/vignettes/picto-3f8f660acb5d.svg": require("../assets/embarque/i/vignettes/picto-3f8f660acb5d.svg.dat"),
   "i/vignettes/picto-3fb62f31784d.svg": require("../assets/embarque/i/vignettes/picto-3fb62f31784d.svg.dat"),
   "i/vignettes/picto-41da16b09e39.svg": require("../assets/embarque/i/vignettes/picto-41da16b09e39.svg.dat"),
   "i/vignettes/picto-423cf757eec0.svg": require("../assets/embarque/i/vignettes/picto-423cf757eec0.svg.dat"),
@@ -3381,4 +3386,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-30T10:25:03Z";
+export const VERSION_EMBARQUEE = "2026-12-30T22:48:52Z";
