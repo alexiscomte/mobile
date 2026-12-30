@@ -1357,6 +1357,7 @@ export const REGISTRE: Record<string, number> = {
   "i/noces/zinc.webp": require("../assets/embarque/i/noces/zinc.webp"),
   "i/noces/zircon.webp": require("../assets/embarque/i/noces/zircon.webp"),
   "i/photos/a-propos-1-800.webp": require("../assets/embarque/i/photos/a-propos-1-800.webp"),
+  "i/photos/a-propos-2-1200.webp": require("../assets/embarque/i/photos/a-propos-2-1200.webp"),
   "i/photos/a-propos-2-800.webp": require("../assets/embarque/i/photos/a-propos-2-800.webp"),
   "i/photos/amour16-hero-1200.webp": require("../assets/embarque/i/photos/amour16-hero-1200.webp"),
   "i/photos/animal-archetype-hero-1200.webp": require("../assets/embarque/i/photos/animal-archetype-hero-1200.webp"),
@@ -1371,7 +1372,9 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/astrologie-lune-1-800.webp": require("../assets/embarque/i/photos/astrologie-lune-1-800.webp"),
   "i/photos/astrologie-lune-2-800.webp": require("../assets/embarque/i/photos/astrologie-lune-2-800.webp"),
   "i/photos/astrologie-tarot-1-800.webp": require("../assets/embarque/i/photos/astrologie-tarot-1-800.webp"),
+  "i/photos/astrologie-theme-astral-1-1200.webp": require("../assets/embarque/i/photos/astrologie-theme-astral-1-1200.webp"),
   "i/photos/astrologie-theme-astral-1-800.webp": require("../assets/embarque/i/photos/astrologie-theme-astral-1-800.webp"),
+  "i/photos/chien-hero-1200.webp": require("../assets/embarque/i/photos/chien-hero-1200.webp"),
   "i/photos/conditions-1-800.webp": require("../assets/embarque/i/photos/conditions-1-800.webp"),
   "i/photos/confidentialite-1-800.webp": require("../assets/embarque/i/photos/confidentialite-1-800.webp"),
   "i/photos/confidentialite-2-800.webp": require("../assets/embarque/i/photos/confidentialite-2-800.webp"),
@@ -1632,6 +1635,7 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/conseils-hygiene-de-vie-activite-physique-1-800.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-activite-physique-1-800.webp"),
   "i/photos/conseils-hygiene-de-vie-activite-physique-2-800.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-activite-physique-2-800.webp"),
   "i/photos/conseils-hygiene-de-vie-activite-physique-3-800.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-activite-physique-3-800.webp"),
+  "i/photos/conseils-hygiene-de-vie-alimentation-1-1200.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-alimentation-1-1200.webp"),
   "i/photos/conseils-hygiene-de-vie-alimentation-1-800.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-alimentation-1-800.webp"),
   "i/photos/conseils-hygiene-de-vie-alimentation-2-800.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-alimentation-2-800.webp"),
   "i/photos/conseils-hygiene-de-vie-belles-dents-1-800.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-belles-dents-1-800.webp"),
@@ -1642,6 +1646,7 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/conseils-hygiene-de-vie-belles-dents-6-800.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-belles-dents-6-800.webp"),
   "i/photos/conseils-hygiene-de-vie-belles-dents-7-800.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-belles-dents-7-800.webp"),
   "i/photos/conseils-hygiene-de-vie-belles-dents-union-europeenne-1-800.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-belles-dents-union-europeenne-1-800.webp"),
+  "i/photos/conseils-hygiene-de-vie-plan-callisthenique-1-1200.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-plan-callisthenique-1-1200.webp"),
   "i/photos/conseils-hygiene-de-vie-plan-callisthenique-1-800.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-plan-callisthenique-1-800.webp"),
   "i/photos/conseils-hygiene-de-vie-plan-callisthenique-2-800.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-plan-callisthenique-2-800.webp"),
   "i/photos/conseils-hygiene-de-vie-sommeil-1-800.webp": require("../assets/embarque/i/photos/conseils-hygiene-de-vie-sommeil-1-800.webp"),
@@ -1944,6 +1949,7 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/conseils-voyage-voyage-de-noces-1-800.webp": require("../assets/embarque/i/photos/conseils-voyage-voyage-de-noces-1-800.webp"),
   "i/photos/conseils-voyage-voyage-de-noces-2-800.webp": require("../assets/embarque/i/photos/conseils-voyage-voyage-de-noces-2-800.webp"),
   "i/photos/contact-1-800.webp": require("../assets/embarque/i/photos/contact-1-800.webp"),
+  "i/photos/index-1-1200.webp": require("../assets/embarque/i/photos/index-1-1200.webp"),
   "i/photos/index-1-800.webp": require("../assets/embarque/i/photos/index-1-800.webp"),
   "i/photos/nom-origine-hero-1200.webp": require("../assets/embarque/i/photos/nom-origine-hero-1200.webp"),
   "i/photos/perso-bie-facettes-800.webp": require("../assets/embarque/i/photos/perso-bie-facettes-800.webp"),
@@ -3368,4 +3374,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-29T10:25:29Z";
+export const VERSION_EMBARQUEE = "2026-12-30T08:06:49Z";
