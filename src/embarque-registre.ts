@@ -2493,6 +2493,13 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/sexualite-pornographie-et-couple-4-800.webp": require("../assets/embarque/i/photos/sexualite-pornographie-et-couple-4-800.webp"),
   "i/photos/sexualite-pornographie-et-couple-5-800.webp": require("../assets/embarque/i/photos/sexualite-pornographie-et-couple-5-800.webp"),
   "i/photos/sexualite-pratiques-intimes-1-800.webp": require("../assets/embarque/i/photos/sexualite-pratiques-intimes-1-800.webp"),
+  "i/photos/sexualite-qui-fait-le-premier-pas-v20261230-1-800.webp": require("../assets/embarque/i/photos/sexualite-qui-fait-le-premier-pas-v20261230-1-800.webp"),
+  "i/photos/sexualite-qui-fait-le-premier-pas-v20261230-2-800.webp": require("../assets/embarque/i/photos/sexualite-qui-fait-le-premier-pas-v20261230-2-800.webp"),
+  "i/photos/sexualite-qui-fait-le-premier-pas-v20261230-3-800.webp": require("../assets/embarque/i/photos/sexualite-qui-fait-le-premier-pas-v20261230-3-800.webp"),
+  "i/photos/sexualite-qui-fait-le-premier-pas-v20261230-4-800.webp": require("../assets/embarque/i/photos/sexualite-qui-fait-le-premier-pas-v20261230-4-800.webp"),
+  "i/photos/sexualite-qui-fait-le-premier-pas-v20261230c-1-800.webp": require("../assets/embarque/i/photos/sexualite-qui-fait-le-premier-pas-v20261230c-1-800.webp"),
+  "i/photos/sexualite-qui-fait-le-premier-pas-v20261230c-2-800.webp": require("../assets/embarque/i/photos/sexualite-qui-fait-le-premier-pas-v20261230c-2-800.webp"),
+  "i/photos/sexualite-qui-fait-le-premier-pas-v20261230c-3-800.webp": require("../assets/embarque/i/photos/sexualite-qui-fait-le-premier-pas-v20261230c-3-800.webp"),
   "i/photos/sexualite-sexualite-et-age-1-800.webp": require("../assets/embarque/i/photos/sexualite-sexualite-et-age-1-800.webp"),
   "i/photos/tarot-hero-1200.webp": require("../assets/embarque/i/photos/tarot-hero-1200.webp"),
   "i/photos/tarot/l-amoureux-600.webp": require("../assets/embarque/i/photos/tarot/l-amoureux-600.webp"),
@@ -3374,4 +3381,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-30T08:06:49Z";
+export const VERSION_EMBARQUEE = "2026-12-30T10:25:03Z";
