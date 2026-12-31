@@ -2060,6 +2060,9 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/sante-cycle-menstruel-reperes-800.webp": require("../assets/embarque/i/photos/sante-cycle-menstruel-reperes-800.webp"),
   "i/photos/sante-cycle-menstruel-spm-800.webp": require("../assets/embarque/i/photos/sante-cycle-menstruel-spm-800.webp"),
   "i/photos/sante-cycle-menstruel-union-europeenne-1-800.webp": require("../assets/embarque/i/photos/sante-cycle-menstruel-union-europeenne-1-800.webp"),
+  "i/photos/sante-cycle-menstruel-v20261231-1-800.webp": require("../assets/embarque/i/photos/sante-cycle-menstruel-v20261231-1-800.webp"),
+  "i/photos/sante-cycle-menstruel-v20261231-2-800.webp": require("../assets/embarque/i/photos/sante-cycle-menstruel-v20261231-2-800.webp"),
+  "i/photos/sante-cycle-menstruel-v20261231-3-800.webp": require("../assets/embarque/i/photos/sante-cycle-menstruel-v20261231-3-800.webp"),
   "i/photos/sante-deprime-ou-paresseux-v20261228-1-800.webp": require("../assets/embarque/i/photos/sante-deprime-ou-paresseux-v20261228-1-800.webp"),
   "i/photos/sante-deprime-ou-paresseux-v20261228-2-800.webp": require("../assets/embarque/i/photos/sante-deprime-ou-paresseux-v20261228-2-800.webp"),
   "i/photos/sante-deprime-ou-paresseux-v20261228-3-800.webp": require("../assets/embarque/i/photos/sante-deprime-ou-paresseux-v20261228-3-800.webp"),
@@ -3386,4 +3389,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2026-12-30T22:48:52Z";
+export const VERSION_EMBARQUEE = "2026-12-31T10:27:20Z";
