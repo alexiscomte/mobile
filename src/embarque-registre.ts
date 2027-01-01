@@ -2170,6 +2170,9 @@ export const REGISTRE: Record<string, number> = {
   "i/photos/sante-excision-mgf-4-800.webp": require("../assets/embarque/i/photos/sante-excision-mgf-4-800.webp"),
   "i/photos/sante-excision-mgf-5-800.webp": require("../assets/embarque/i/photos/sante-excision-mgf-5-800.webp"),
   "i/photos/sante-grossesse-1-800.webp": require("../assets/embarque/i/photos/sante-grossesse-1-800.webp"),
+  "i/photos/sante-grossesse-5-effets-surprenants-sur-le-corps-v20270101-1-800.webp": require("../assets/embarque/i/photos/sante-grossesse-5-effets-surprenants-sur-le-corps-v20270101-1-800.webp"),
+  "i/photos/sante-grossesse-5-effets-surprenants-sur-le-corps-v20270101-2-800.webp": require("../assets/embarque/i/photos/sante-grossesse-5-effets-surprenants-sur-le-corps-v20270101-2-800.webp"),
+  "i/photos/sante-grossesse-5-effets-surprenants-sur-le-corps-v20270101-3-800.webp": require("../assets/embarque/i/photos/sante-grossesse-5-effets-surprenants-sur-le-corps-v20270101-3-800.webp"),
   "i/photos/sante-ist-chlamydiose-1-800.webp": require("../assets/embarque/i/photos/sante-ist-chlamydiose-1-800.webp"),
   "i/photos/sante-ist-chlamydiose-2-800.webp": require("../assets/embarque/i/photos/sante-ist-chlamydiose-2-800.webp"),
   "i/photos/sante-ist-chlamydiose-3-800.webp": require("../assets/embarque/i/photos/sante-ist-chlamydiose-3-800.webp"),
@@ -3389,4 +3392,4 @@ export const REGISTRE: Record<string, number> = {
   "v/zm.js": require("../assets/embarque/v/zm.dat"),
   "v/zw.js": require("../assets/embarque/v/zw.dat"),
 };
-export const VERSION_EMBARQUEE = "2027-01-01T04:45:21Z";
+export const VERSION_EMBARQUEE = "2027-01-01T10:25:11Z";
